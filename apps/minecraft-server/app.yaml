@@ -1,0 +1,15 @@
+name: Minecraft Server
+description: Run a minecraft server
+category: gaming
+icon: logo.jpg
+version: latest
+arch:
+- arm64
+- amd64
+source: https://github.com/itzg/docker-minecraft-server
+website: https://docker-minecraft-server.readthedocs.io/en/latest/
+env:
+  MC_VERSION:
+    label: Minecraft version
+    hint: The version of Minecraft to use, leave empty for latest
+    required: false

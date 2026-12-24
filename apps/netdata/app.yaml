@@ -1,0 +1,14 @@
+name: Netdata
+description: Open-source, real-time, performance and health monitoring.
+category: utilities
+icon: logo.jpg
+version: v2.13.1
+arch:
+- arm64
+- amd64
+source: https://github.com/netdata/netdata
+website: https://www.netdata.cloud/
+expose:
+  service: netdata
+  port: 19999
+  hostname: netdata

@@ -1,0 +1,33 @@
+name: Docmost
+description: An open-source collaborative wiki and documentation software
+category: data
+icon: logo.jpg
+version: 0.98.2
+arch:
+- arm64
+- amd64
+source: https://github.com/docmost/docmost
+website: https://docmost.com/
+expose:
+  service: docmost
+  port: 3000
+  hostname: docmost
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  DOCMOST_APP_SECRET:
+    label: App Secret
+    secret: 64
+    required: false
+  DOCMOST_PG_PASSWORD:
+    label: Postgres database password
+    secret: 32
+    required: false

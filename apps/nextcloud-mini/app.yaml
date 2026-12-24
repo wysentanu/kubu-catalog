@@ -1,0 +1,32 @@
+name: Nextcloud Mini
+description: A safe home for all your data.
+category: data
+icon: logo.jpg
+version: 35.0.4
+arch:
+- arm64
+- amd64
+source: https://github.com/nextcloud/server
+website: https://nextcloud.com
+expose:
+  service: nextcloud-mini
+  port: 80
+  hostname: nextcloud-mini
+env:
+  NEXTCLOUD_MINI_ADMIN_PASSWORD:
+    label: Nextcloud password
+    hint: The password which you will use to sign in to nextcloud.
+    required: true
+    type: password
+  NEXTCLOUD_MINI_ADMIN_USER:
+    label: Nextcloud user
+    hint: The username which you will use to sign in to nextcloud.
+    required: true
+  NEXTCLOUD_MINI_DB_PASSWORD:
+    label: Nextcloud database password
+    secret: 32
+    required: false
+  NEXTCLOUD_MINI_TRUSTED_DOMAINS:
+    label: Nextcloud trusted domains
+    hint: Add all of your trusted domains separated by a space.
+    required: false

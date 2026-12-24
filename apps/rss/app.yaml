@@ -1,0 +1,13 @@
+name: RSS
+description: A simple, opinionated, RSS feed aggregator.
+category: utilities
+icon: logo.jpg
+version: v2.2.6
+arch:
+- arm64
+- amd64
+source: https://github.com/ssddanbrown/rss
+expose:
+  service: rss
+  port: 80
+  hostname: rss

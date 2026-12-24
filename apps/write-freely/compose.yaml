@@ -1,0 +1,10 @@
+services:
+  write-freely:
+    image: nephatrine/write-freely:0.17
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ}
+      PUID: '1000'
+      PGID: '1000'
+    volumes:
+    - ${APP_DATA_DIR}/data/config:/mnt/config

@@ -1,0 +1,14 @@
+name: Ghost Development
+description: Ghost - Turn your audience into a business.
+category: social
+icon: logo.jpg
+version: 5.130.6
+arch:
+- arm64
+- amd64
+source: https://github.com/TryGhost/Ghost
+website: https://ghost.org
+expose:
+  service: ghost-dev
+  port: 2368
+  hostname: ghost-dev

@@ -1,0 +1,14 @@
+name: Home Assistant
+description: Open source home automation that puts local control and privacy first
+category: automation
+icon: logo.jpg
+version: 2026.12.3
+arch:
+- arm64
+- amd64
+source: https://github.com/home-assistant/core
+website: https://www.home-assistant.io/
+expose:
+  service: homeassistant-1
+  port: 8123
+  hostname: homeassistant-1

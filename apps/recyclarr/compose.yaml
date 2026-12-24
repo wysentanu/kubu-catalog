@@ -1,0 +1,10 @@
+services:
+  recyclarr:
+    image: ghcr.io/recyclarr/recyclarr:8.8.1
+    restart: unless-stopped
+    user: ${TIPI_UID}:${TIPI_GID}
+    environment:
+      RECYCLARR_CREATE_CONFIG: ${RECYCLARR_CREATE_CONFIG-true}
+      TZ: ${TZ}
+    volumes:
+    - ${APP_DATA_DIR}/data/config:/config

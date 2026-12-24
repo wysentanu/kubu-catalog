@@ -1,0 +1,14 @@
+name: SABnzbd
+description: Sabnzbd makes Usenet as simple and streamlined as possible by automating everything we can
+category: media
+icon: logo.jpg
+version: 5.2.0
+arch:
+- arm64
+- amd64
+source: https://github.com/sabnzbd/sabnzbd
+website: https://sabnzbd.org/
+expose:
+  service: sabnzbd
+  port: 8080
+  hostname: sabnzbd

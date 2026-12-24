@@ -1,0 +1,14 @@
+name: Grocy
+description: ERP beyond your fridge
+category: automation
+icon: logo.jpg
+version: 4.8.0
+arch:
+- arm64
+- amd64
+source: https://github.com/grocy/grocy
+website: https://grocy.info/
+expose:
+  service: grocy
+  port: 80
+  hostname: grocy

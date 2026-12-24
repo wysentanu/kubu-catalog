@@ -1,0 +1,27 @@
+name: Peppermint
+description: An open source ticket management & help desk solution.
+category: utilities
+icon: logo.jpg
+version: latest
+arch:
+- amd64
+- arm64
+source: https://github.com/Peppermint-Lab/peppermint
+expose:
+  service: peppermint
+  port: 3000
+  hostname: peppermint
+env:
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  PEPPERMINT_DB_PASSWORD:
+    label: Peppermint DB Password
+    secret: 32
+    required: false
+  PEPPERMINT_DOMAIN_API:
+    label: API URL
+    hint: Can be an exposable domiain like peppermintapi.example.com or peppermintapi.tipi.local
+    required: true

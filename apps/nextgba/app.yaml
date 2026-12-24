@@ -1,0 +1,13 @@
+name: NextGBA
+description: Gameboy in your browser
+category: gaming
+icon: logo.jpg
+version: 0.1.0
+arch:
+- arm64
+- amd64
+source: https://github.com/nicotsx/nextgba
+expose:
+  service: nextgba
+  port: 3000
+  hostname: nextgba

@@ -1,0 +1,25 @@
+name: ViewTube
+description: The open source, privacy-conscious way to enjoy your favorite YouTube content.
+category: media
+icon: logo.jpg
+version: 0.17.0
+arch:
+- arm64
+- amd64
+source: https://github.com/ViewTube/viewtube
+website: https://viewtube.wiki/
+expose:
+  service: viewtube
+  port: 8066
+  hostname: viewtube
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false

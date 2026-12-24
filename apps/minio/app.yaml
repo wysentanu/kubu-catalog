@@ -1,0 +1,35 @@
+name: Minio (SILO)
+description: High Performance Object Storage.
+category: development
+icon: logo.jpg
+version: latest
+arch:
+- arm64
+- amd64
+source: https://github.com/pgsty/silo
+website: https://silo.pigsty.io/
+expose:
+  service: minio
+  port: 9001
+  hostname: minio
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  MINIO_API_URL:
+    label: S3 API URL (when exposed)
+    required: false
+  MINIO_ROOT_PASSWORD:
+    label: Root password
+    required: true
+    type: password
+  MINIO_ROOT_USER:
+    label: Root username
+    required: true

@@ -1,0 +1,24 @@
+services:
+  send:
+    image: registry.gitlab.com/timvisee/send:latest
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      BASE_URL: ${APP_PROTOCOL:-http}://${APP_DOMAIN}
+      REDIS_HOST: send-redis
+      MAX_FILE_SIZE: '2147483648'
+      FILE_DIR: /uploads
+    volumes:
+    - ${APP_DATA_DIR}/data/uploads:/uploads
+    depends_on:
+    - send-redis
+  send-redis:
+    image: redis:alpine
+    restart: unless-stopped
+    volumes:
+    - ${APP_DATA_DIR}/data/redis:/data
+    healthcheck:
+      test: redis-cli ping
+      interval: 5s
+      timeout: 3s
+      retries: 30

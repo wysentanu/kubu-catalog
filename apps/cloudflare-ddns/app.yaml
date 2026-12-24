@@ -1,0 +1,17 @@
+name: Cloudflare DDNS
+description: Update DNS records on Cloudflare.
+category: network
+icon: logo.jpg
+version: 3.3.0
+arch:
+- arm64
+- amd64
+source: https://github.com/joshuaavalon/docker-cloudflare
+env:
+  CF_DNS__AUTH__SCOPED_TOKEN:
+    label: Token
+    required: true
+    type: password
+  CF_DNS__DOMAINS_0__NAME:
+    label: Domain
+    required: true

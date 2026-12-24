@@ -1,0 +1,42 @@
+name: Planka
+description: Free open source kanban board for workgroups.
+category: development
+icon: logo.jpg
+version: 1.26.3
+arch:
+- arm64
+- amd64
+source: https://github.com/plankanban/planka
+website: https://docs.planka.cloud/
+expose:
+  service: planka
+  port: 1337
+  hostname: planka
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  PLANKA_ADMIN_EMAIL:
+    label: Admin email
+    required: true
+  PLANKA_ADMIN_NAME:
+    label: Admin name
+    required: true
+  PLANKA_ADMIN_PASSWORD:
+    label: Admin password
+    required: true
+    type: password
+  PLANKA_ADMIN_USERNAME:
+    label: Admin username
+    required: true
+  PLANKA_SECRET_KEY:
+    label: Planka Secret Key
+    secret: 32
+    required: false

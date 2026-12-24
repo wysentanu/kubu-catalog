@@ -1,0 +1,25 @@
+name: Wireguard
+description: VPN server for your homeserver.
+category: network
+icon: logo.jpg
+version: 15.5.0
+arch:
+- arm64
+- amd64
+source: https://github.com/wg-easy/wg-easy
+website: https://wg-easy.github.io/wg-easy/latest/
+expose:
+  service: wg-easy
+  port: 51821
+  hostname: wg-easy-1
+env:
+  WIREGUARD_DISABLE_IPV6:
+    label: Disable IPv6
+    required: false
+    type: boolean
+  WIREGUARD_INSECURE:
+    label: Allow non-secured HTTP access
+    hint: Only activate if you need to access the dashboard through IP:PORT
+    default: 'false'
+    required: false
+    type: boolean

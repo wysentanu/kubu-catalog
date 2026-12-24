@@ -1,0 +1,12 @@
+name: Hello World
+description: Hello World web server in under 2 MB
+category: utilities
+icon: logo.jpg
+version: latest
+arch:
+- amd64
+source: https://github.com/crccheck/docker-hello-world
+expose:
+  service: hello-world
+  port: 8000
+  hostname: hello-world

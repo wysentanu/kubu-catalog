@@ -1,0 +1,13 @@
+name: Spoolman
+description: Keep track of your inventory of 3D-printer filament spools
+category: utilities
+icon: logo.jpg
+version: 0.27.1
+arch:
+- arm64
+- amd64
+source: https://github.com/Donkie/Spoolman
+expose:
+  service: spoolman
+  port: 8000
+  hostname: spoolman

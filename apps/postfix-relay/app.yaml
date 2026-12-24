@@ -1,0 +1,39 @@
+name: Postfix Mail Relay
+description: Simple SMTP relay for environments where you may have private servers with no Internet connection.
+category: utilities
+icon: logo.jpg
+version: 1.4.0
+arch:
+- amd64
+source: https://github.com/shamil/docker-postfix-relay
+env:
+  RELAY_ACCEPTED_NETWORKS:
+    label: Accepted Networks
+    hint: Space delimited list of networks to accept mail from.
+    required: false
+  RELAY_SMTP_HOST:
+    label: SMTP Host
+    hint: External relay DNS name.
+    required: true
+  RELAY_SMTP_LOGIN:
+    label: SMTP Login
+    hint: Login to connect to the external relay.
+    required: true
+  RELAY_SMTP_PASSWORD:
+    label: SMTP Password
+    hint: Password to connect to the external relay.
+    required: true
+    type: password
+  RELAY_SMTP_PORT:
+    label: SMTP Port
+    hint: External relay TCP port.
+    required: false
+    type: number
+  RELAY_TLS_VERIFY:
+    label: TLS Verify
+    hint: 'Trust level for checking remote side cert: http://www.postfix.org/postconf.5.html#smtp_tls_security_level'
+    required: false
+  RELAY_USE_TLS:
+    label: Use TLS
+    hint: Remote require tls.
+    required: false

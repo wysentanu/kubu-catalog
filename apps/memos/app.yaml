@@ -1,0 +1,14 @@
+name: Memos
+description: Memo hub for knowledge management and collaboration.
+category: utilities
+icon: logo.jpg
+version: 26.11.3
+arch:
+- arm64
+- amd64
+source: https://github.com/usememos/memos
+website: https://usememos.com/
+expose:
+  service: memos
+  port: 5230
+  hostname: memos

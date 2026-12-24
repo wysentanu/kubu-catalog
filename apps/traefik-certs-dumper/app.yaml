@@ -1,0 +1,9 @@
+name: Traefik Certs Dumper
+description: Dumps Let's Encrypt certificates of a specified domain which Traefik stores in acme.json.
+category: utilities
+icon: logo.jpg
+version: 1.6.1
+arch:
+- arm64
+- amd64
+source: https://github.com/kereis/traefik-certs-dumper

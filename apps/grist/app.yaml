@@ -1,0 +1,28 @@
+name: Grist
+description: Grist is the evolution of spreadsheets.
+category: utilities
+icon: logo.jpg
+version: 1.7.23
+arch:
+- arm64
+- amd64
+source: https://github.com/gristlabs/grist-core
+website: https://www.getgrist.com/
+expose:
+  service: grist
+  port: 8484
+  hostname: grist
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  GRIST_SANDBOX_FLAVOR:
+    label: GRIST_SANDBOX_FLAVOR
+    required: true

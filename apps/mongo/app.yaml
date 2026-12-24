@@ -1,0 +1,18 @@
+name: MongoDB
+description: MongoDB is an open-source NoSQL database
+category: development
+icon: logo.jpg
+version: 7.0.50
+arch:
+- arm64
+- amd64
+source: https://github.com/mongodb/mongo
+website: https://www.mongodb.com/
+env:
+  MONGO_INITDB_ROOT_PASSWORD:
+    label: Admin Password
+    required: true
+    type: password
+  MONGO_INITDB_ROOT_USERNAME:
+    label: Admin Username
+    required: true

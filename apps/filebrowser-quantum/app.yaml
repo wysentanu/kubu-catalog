@@ -1,0 +1,14 @@
+name: FileBrowser Quantum
+description: Access your homeserver files from your browser
+category: utilities
+icon: logo.jpg
+version: 2.1-stable
+arch:
+- arm64
+- amd64
+source: https://github.com/gtsteffaniak/filebrowser
+website: https://filebrowserquantum.com
+expose:
+  service: filebrowser-quantum
+  port: 80
+  hostname: filebrowser-quantum

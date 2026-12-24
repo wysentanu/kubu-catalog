@@ -1,0 +1,46 @@
+services:
+  sftpgo:
+    image: drakkan/sftpgo:v2.8.0-alpine
+    restart: unless-stopped
+    user: root
+    environment:
+      SFTPGO_HTTPD__BINDINGS__0__PORT: ${SFTPGO_BINDING_PORT-8080}
+      SFTPGO_GRACE_TIME: ${SFTPGO_GRACE_TIME-5}
+      SFTPGO_MINIO_SHA256_SIMD: '1'
+      SFTPGO_DATA_PROVIDER__CREATE_DEFAULT_ADMIN: ${SFTPGO_CREATE_DEFAULT_ADMIN-1}
+      SFTPGO_DEFAULT_ADMIN_USERNAME: ${SFTPGO_ADMIN_USERNAME}
+      SFTPGO_DEFAULT_ADMIN_PASSWORD: ${SFTPGO_ADMIN_PASSWORD}
+      SFTPGO_DATA_PROVIDER__DRIVER: postgresql
+      SFTPGO_DATA_PROVIDER__NAME: sftpgo
+      SFTPGO_DATA_PROVIDER__HOST: sftpgo-db
+      SFTPGO_DATA_PROVIDER__PORT: '5432'
+      SFTPGO_DATA_PROVIDER__USERNAME: sftpgo
+      SFTPGO_DATA_PROVIDER__PASSWORD: ${SFTPGO_DATABASE_PASSWORD-sftpgo}
+    volumes:
+    - ${APP_DATA_DIR}/data/config:/var/lib/sftpgo
+    - ${APP_DATA_DIR}/data/files:/srv/sftpgo/data
+    - ${APP_DATA_DIR}/data/backups:/srv/sftpgo/backups
+    depends_on:
+      sftpgo-db:
+        condition: service_healthy
+    healthcheck:
+      test: wget --no-verbose --tries=1 --spider http://localhost:${SFTPGO_BINDING_PORT-8080}/healthz
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+  sftpgo-db:
+    image: postgres:17.2-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_PASSWORD: ${SFTPGO_DATABASE_PASSWORD-sftpgo}
+      POSTGRES_USER: sftpgo
+      POSTGRES_DB: sftpgo
+      PGUSER: sftpgo
+    volumes:
+    - ${APP_DATA_DIR}/db:/var/lib/postgresql/data
+    healthcheck:
+      test: pg_isready -d sftpgo
+      interval: 10s
+      timeout: 5s
+      retries: 5

@@ -1,0 +1,29 @@
+name: 2FAuth
+description: Manage your Two-Factor Authentication codes.
+category: security
+icon: logo.jpg
+version: 9.1.0
+arch:
+- arm64
+- amd64
+source: https://github.com/Bubka/2FAuth
+website: https://docs.2fauth.app/
+expose:
+  service: 2fauth
+  port: 8000
+  hostname: 2fauth
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  TWOFAUTH_APP_KEY:
+    label: TWOFAUTH_APP_KEY
+    secret: 32
+    required: false

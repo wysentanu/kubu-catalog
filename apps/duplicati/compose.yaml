@@ -1,0 +1,13 @@
+services:
+  duplicati:
+    image: lscr.io/linuxserver/duplicati:2.4.1
+    restart: unless-stopped
+    environment:
+      PUID: '0'
+      PGID: '0'
+      TZ: ${TZ}
+      SETTINGS_ENCRYPTION_KEY: ${DUPLICATI_ENCRYPTION_KEY}
+    volumes:
+    - ${APP_DATA_DIR}/data/duplicati-config:/config
+    - ${ROOT_FOLDER_HOST}:/backups/runtipi-folder
+    - /home:/source

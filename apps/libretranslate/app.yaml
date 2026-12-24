@@ -1,0 +1,14 @@
+name: LibreTranslate
+description: Free and Open Source Machine Translation API. 100% self-hosted, offline capable and easy to setup.
+category: utilities
+icon: logo.jpg
+version: v1.11.0
+arch:
+- arm64
+- amd64
+source: https://github.com/LibreTranslate/LibreTranslate
+website: https://docs.libretranslate.com/
+expose:
+  service: libretranslate
+  port: 5000
+  hostname: libretranslate

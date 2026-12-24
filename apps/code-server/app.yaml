@@ -1,0 +1,22 @@
+name: Code Server
+description: VS Code in the browser
+category: development
+icon: logo.jpg
+version: 4.151.0
+arch:
+- arm64
+- amd64
+source: https://github.com/coder/code-server
+expose:
+  service: code-server
+  port: 8443
+  hostname: code-server
+env:
+  CODESERVER_PASSWORD:
+    label: Password
+    required: true
+    type: password
+  CODESERVER_SUDO_PASSWORD:
+    label: Sudo Password
+    required: false
+    type: password

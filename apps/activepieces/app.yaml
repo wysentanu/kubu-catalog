@@ -1,0 +1,41 @@
+name: Activepieces
+description: True zapier alternative.
+category: automation
+icon: logo.jpg
+version: 0.95.0
+arch:
+- arm64
+- amd64
+source: https://github.com/activepieces/activepieces
+website: https://www.activepieces.com/
+expose:
+  service: activepieces
+  port: 80
+  hostname: activepieces
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  AP_API_KEY:
+    label: Activepieces api key.
+    secret: 32
+    required: false
+  AP_ENCRYPTION_KEY:
+    label: Activepieces encryption key.
+    secret: 32
+    required: false
+  AP_JWT_SECRET:
+    label: Activepieces jwt secret.
+    secret: 32
+    required: false
+  AP_POSTGRES_PASSWORD:
+    label: Activepieces postgres password.
+    secret: 32
+    required: false

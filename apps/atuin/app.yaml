@@ -1,0 +1,21 @@
+name: Atuin Server
+description: Magical Shell History
+category: utilities
+icon: logo.jpg
+version: 18.29.0
+arch:
+- amd64
+- arm64
+source: https://github.com/atuinsh/atuin
+website: https://atuin.sh
+env:
+  ATUIN_ALLOW_REGISTRATION:
+    label: Allow User Registrastion
+    hint: Set it to true intially to create the first user
+    default: 'true'
+    required: false
+    type: boolean
+  ATUIN_DB_PASSWORD:
+    label: Atuin DB Password
+    secret: 32
+    required: false

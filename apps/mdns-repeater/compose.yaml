@@ -1,0 +1,8 @@
+services:
+  mdns-repeater:
+    image: angelnu/mdns_repeater:latest
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      hostNIC: ${MDNS_HOST_NIC}
+      dockerNIC: ${MDNS_DOCKER_NIC}

@@ -1,0 +1,47 @@
+name: gandi-livedns
+description: Update your Gandi DNS zone records with your WAN IP
+category: network
+icon: logo.jpg
+version: latest
+arch:
+- amd64
+source: https://github.com/jbbodart/gandi-livedns
+website: http://doc.livedns.gandi.net/
+env:
+  GANDI_LIVEDNS_DOMAIN:
+    label: Domain
+    hint: Your Gandi domain name
+    required: true
+  GANDI_LIVEDNS_FORCE_IPV4:
+    label: Force the IPv4 address to be used in DNS A records
+    hint: Leave empty for default yes
+    required: false
+  GANDI_LIVEDNS_FORCE_IPV6:
+    label: Force the IPv6 address to be used in DNS A records
+    hint: Leave empty for default no
+    required: false
+  GANDI_LIVEDNS_PAT:
+    label: Gandi Personal Access Token
+    required: true
+  GANDI_LIVEDNS_RECORD_LIST:
+    label: Record list
+    hint: DNS records separated by ;
+    required: true
+  GANDI_LIVEDNS_REFRESH_INTERVAL:
+    label: Refresh interval in seconds
+    hint: Leave empty for default 600
+    required: false
+    type: number
+  GANDI_LIVEDNS_SET_IPV4:
+    label: Update A record (yes/no)
+    hint: Leave empty for default yes
+    required: false
+  GANDI_LIVEDNS_SET_IPV6:
+    label: Update AAAA record (yes/no)
+    hint: Leave empty for default no
+    required: false
+  GANDI_LIVEDNS_TTL:
+    label: TTL in seconds
+    hint: Leave empty for default 300
+    required: false
+    type: number

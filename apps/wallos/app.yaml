@@ -1,0 +1,14 @@
+name: Wallos
+description: Open-Source Personal Subscription Tracker
+category: finance
+icon: logo.jpg
+version: 6.2.0
+arch:
+- amd64
+- arm64
+source: https://github.com/ellite/Wallos
+website: https://wallosapp.com/
+expose:
+  service: wallos
+  port: 80
+  hostname: wallos

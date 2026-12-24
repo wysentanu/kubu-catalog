@@ -1,0 +1,47 @@
+name: LibrePhotos
+description: Complete photo management service
+category: photography
+icon: logo.jpg
+version: 2023w48
+arch:
+- arm64
+- amd64
+source: https://github.com/LibrePhotos/librephotos
+website: https://docs.librephotos.com/
+expose:
+  service: librephotos
+  port: 80
+  hostname: librephotos
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PORT:
+    label: App Port
+    default: '8132'
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  LIBREPHOTOS_DB_PASSWORD:
+    label: DB password
+    secret: 32
+    required: false
+  LIBREPHOTOS_EMAIL:
+    label: LibrePhotos admin email
+    required: true
+  LIBREPHOTOS_PASSWORD:
+    label: LibrePhotos admin password
+    required: true
+    type: password
+  LIBREPHOTOS_SECRET_KEY:
+    label: Secret key
+    secret: 32
+    required: false
+  LIBREPHOTOS_USERNAME:
+    label: LibrePhotos admin username
+    required: true

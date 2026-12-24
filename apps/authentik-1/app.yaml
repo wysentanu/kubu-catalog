@@ -1,0 +1,23 @@
+name: Authentik
+description: The authentication glue you need.
+category: development
+icon: logo.jpg
+version: 2026.11.1
+arch:
+- arm64
+- amd64
+source: https://github.com/goauthentik/authentik
+website: https://goauthentik.io/
+expose:
+  service: authentik-1
+  port: 9000
+  hostname: authentik-1
+env:
+  AUTHENTIK_DB_PASSWORD:
+    label: AUTHENTIK_DB_PASSWORD
+    secret: 40
+    required: false
+  AUTHENTIK_SECRET_KEY:
+    label: AUTHENTIK_SECRET_KEY
+    secret: 50
+    required: false

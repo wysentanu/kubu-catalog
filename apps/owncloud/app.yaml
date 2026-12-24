@@ -1,0 +1,31 @@
+name: Owncloud
+description: 'A personal cloud which runs on your own server. '
+category: data
+icon: logo.jpg
+version: 11.1.0
+arch:
+- arm64
+- amd64
+source: https://github.com/owncloud/core
+website: https://owncloud.com/
+expose:
+  service: owncloud
+  port: 8080
+  hostname: owncloud
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  OWNCLOUD_DB_PASSWORD:
+    label: OWNCLOUD_DB_PASSWORD
+    secret: 32
+    required: false
+  OWNCLOUD_PASSWORD:
+    label: Owncloud password
+    required: true
+    type: password
+  OWNCLOUD_USERNAME:
+    label: Owncloud username
+    required: true

@@ -1,0 +1,27 @@
+name: CTFd
+description: Cyber Security Training made simple.
+category: utilities
+icon: logo.jpg
+version: 3.8.9
+arch:
+- arm64
+- amd64
+source: https://github.com/CTFd/CTFd
+website: https://ctfd.io/
+expose:
+  service: ctfd
+  port: 8000
+  hostname: ctfd
+env:
+  CTFD_MYSQL_DB_PASSWORD:
+    label: CTFD_MYSQL_DB_PASSWORD
+    secret: 32
+    required: false
+  CTFD_MYSQL_ROOT_PASSWORD:
+    label: CTFD_MYSQL_ROOT_PASSWORD
+    secret: 32
+    required: false
+  CTFD_SECRET_KEY:
+    label: CTFD_SECRET_KEY
+    secret: 32
+    required: false

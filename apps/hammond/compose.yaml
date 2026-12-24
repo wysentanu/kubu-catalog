@@ -1,0 +1,17 @@
+services:
+  hammond:
+    image: alfhou/hammond:v0.0.24
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ}
+    volumes:
+    - ${APP_DATA_DIR}/data/config:/config
+    - ${APP_DATA_DIR}/data/assets:/assets
+    - /etc/timezone:/etc/timezone:ro
+    - /etc/localtime:/etc/localtime:ro
+    healthcheck:
+      test: wget --no-verbose --tries=1 --spider http://localhost:3000
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s

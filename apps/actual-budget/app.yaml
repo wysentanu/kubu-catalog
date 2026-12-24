@@ -1,0 +1,14 @@
+name: Actual
+description: Local-first OpenSource Budget tool
+category: finance
+icon: logo.jpg
+version: 26.12.0
+arch:
+- arm64
+- amd64
+source: https://github.com/actualbudget/actual
+website: https://actualbudget.org/
+expose:
+  service: actual-budget
+  port: 5006
+  hostname: actual-budget

@@ -1,0 +1,23 @@
+name: WordPress
+description: Popular CMS for websites and blogs
+category: social
+icon: logo.jpg
+version: 7.2.0
+arch:
+- amd64
+- arm64
+source: https://github.com/WordPress/WordPress
+website: https://wordpress.org
+expose:
+  service: wordpress
+  port: 80
+  hostname: wordpress
+env:
+  DB_PASSWORD:
+    label: Database Password
+    secret: 32
+    required: false
+  DB_ROOT_PASSWORD:
+    label: Database Root Password
+    secret: 32
+    required: false

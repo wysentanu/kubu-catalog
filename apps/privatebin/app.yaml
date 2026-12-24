@@ -1,0 +1,14 @@
+name: PrivateBin
+description: A minimalist, open source online pastebin where the server has zero knowledge of pasted data. Data is encrypted/decrypted in the browser using 256 bits AES.
+category: utilities
+icon: logo.jpg
+version: 2.1.1
+arch:
+- arm64
+- amd64
+source: https://github.com/PrivateBin/PrivateBin
+website: https://privatebin.info/
+expose:
+  service: privatebin
+  port: 8080
+  hostname: privatebin

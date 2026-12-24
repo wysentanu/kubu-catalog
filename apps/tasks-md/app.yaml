@@ -1,0 +1,17 @@
+name: Tasks.md
+description: A self-hosted, file based task management board.
+category: development
+icon: logo.jpg
+version: 3.3.0
+arch:
+- arm64
+- amd64
+source: https://github.com/BaldissaraMatheus/Tasks.md
+expose:
+  service: tasks-md
+  port: 8080
+  hostname: tasks-md
+env:
+  TASKS_MD_TITLE:
+    label: Board Title
+    required: true

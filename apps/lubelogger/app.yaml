@@ -1,0 +1,106 @@
+name: LubeLogger
+description: Vehicle Maintenance and Fuel Mileage Tracker.
+category: utilities
+icon: logo.jpg
+version: v1.7.5
+arch:
+- arm64
+- amd64
+source: https://github.com/hargata/lubelog
+website: https://lubelogger.com/
+expose:
+  service: lubelogger
+  port: 8080
+  hostname: lubelogger
+env:
+  LUBELOGGER_ALLOWED_FILE_EXTENSIONS:
+    label: Allowed File Extensions
+    hint: Allowed file extensions for document uploads, use '*' to allow all file types.
+    default: pdf
+    required: false
+  LUBELOGGER_CUSTOM_LOGO_URL:
+    label: Custom Logo URL
+    hint: Custom Logo URL.
+    required: false
+  LUBELOGGER_EMAIL_FROM:
+    label: Email > From
+    required: false
+  LUBELOGGER_EMAIL_PASSWORD:
+    label: Email > Password
+    required: false
+  LUBELOGGER_EMAIL_PORT:
+    label: Email > Port
+    default: '587'
+    required: false
+  LUBELOGGER_EMAIL_SERVER:
+    label: Email > Server
+    hint: Email SMTP settings used only for configuring multiple users(to send their registration token and forgot password tokens).
+    required: false
+  LUBELOGGER_EMAIL_USERNAME:
+    label: Email > Username
+    required: false
+  LUBELOGGER_EMAIL_USE_SSL:
+    label: Email > Use SSL ?
+    required: false
+    type: boolean
+  LUBELOGGER_ENABLE_AUTH:
+    label: Auth > Enable ?
+    hint: Allows users to configure whether if authentication is enabled via environment variable.
+    default: 'false'
+    required: false
+    type: boolean
+  LUBELOGGER_LOCALE:
+    label: Locale and Language Settings
+    hint: Affect how numbers, currencies, and dates are formatted.
+    default: en_US.UTF-8
+    required: false
+  LUBELOGGER_MOTD:
+    label: Message of the Day
+    hint: Message of The Day displayed in Login page if configured.
+    required: false
+  LUBELOGGER_OPENID_AUTH_URL:
+    label: Auth > OpenID > Authorization URL
+    hint: Authorization URL to the Provider's Login Page
+    required: false
+  LUBELOGGER_OPENID_CLIENT_ID:
+    label: Auth > OpenID > Client ID
+    hint: Client Id to Authenticate with the Provider
+    required: false
+  LUBELOGGER_OPENID_CLIENT_SECRET:
+    label: Auth > OpenID > Client Secret
+    hint: Client Secret to Authenticate with the Provider
+    required: false
+  LUBELOGGER_OPENID_NAME:
+    label: Auth > OpenID > Name
+    hint: Name of the OpenID Connect Provider
+    required: false
+  LUBELOGGER_OPENID_REDIRECT_URL:
+    label: Auth > OpenID > Redirect URL
+    hint: https://<yourlubeloggerdomain.com>/Login/RemoteAuth(must be HTTPS)
+    required: false
+  LUBELOGGER_OPENID_SCOPE:
+    label: Auth > OpenID > Scope
+    hint: The scope for retrieving the user's email claim(usually it's just 'email')
+    required: false
+  LUBELOGGER_OPENID_TOKEN_URL:
+    label: Auth > OpenID > Token URL
+    hint: URL to retrieve user JWT from the Provider
+    required: false
+  LUBELOGGER_OPENID_VALIDATE_STATE:
+    label: Auth > OpenID > Validate State
+    hint: 'true/false(default: false) - whether LubeLogger should validate state.'
+    default: 'false'
+    required: false
+    type: boolean
+  LUBELOGGER_PASSWORD_HASH:
+    label: Auth > Password Hash
+    hint: SHA256 Hash of the root password.
+    required: false
+  LUBELOGGER_USERNAME_HASH:
+    label: Auth > Username Hash
+    hint: SHA256 Hash of the root username.
+    required: false
+  LUBELOGGER_WEBHOOK_URL:
+    label: WebHook URL
+    hint: WebHook URL
+    required: false

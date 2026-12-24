@@ -1,0 +1,13 @@
+services:
+  zerotier:
+    image: zerotier/zerotier:1.14.2
+    restart: unless-stopped
+    command: ${NETWORK_ID}
+    network_mode: host
+    devices:
+    - /dev/net/tun
+    cap_add:
+    - NET_ADMIN
+    - SYS_ADMIN
+    healthcheck:
+      test: 'true'

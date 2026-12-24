@@ -1,0 +1,25 @@
+name: SeedSync
+description: SeedSync is a tool to sync the files on a remote Linux server.
+category: utilities
+icon: logo.jpg
+version: 0.8.6
+arch:
+- amd64
+- arm64
+source: https://github.com/ipsingh06/seedsync
+website: https://ipsingh06.github.io/seedsync/
+expose:
+  service: seedsync
+  port: 8800
+  hostname: seedsync
+env:
+  SEEDSYNC_PGID:
+    label: GUID
+    hint: Ensure any volume directories on the host are owned by the same group you specify
+    required: false
+    type: number
+  SEEDSYNC_PUID:
+    label: UID
+    hint: Ensure any volume directories on the host are owned by the same user you specify
+    required: false
+    type: number

@@ -1,0 +1,8 @@
+services:
+  maintainerr:
+    image: ghcr.io/maintainerr/maintainerr:3.34.0
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ}
+    volumes:
+    - ${APP_DATA_DIR}/data/config:/opt/data

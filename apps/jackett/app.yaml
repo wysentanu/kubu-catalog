@@ -1,0 +1,13 @@
+name: Jackett
+description: 'API Support for your favorite torrent trackers '
+category: media
+icon: logo.jpg
+version: latest
+arch:
+- arm64
+- amd64
+source: https://github.com/Jackett/Jackett
+expose:
+  service: jackett
+  port: 9117
+  hostname: jackett

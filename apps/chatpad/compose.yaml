@@ -1,0 +1,4 @@
+services:
+  chatpad:
+    image: ghcr.io/deiucanta/chatpad:latest
+    restart: unless-stopped

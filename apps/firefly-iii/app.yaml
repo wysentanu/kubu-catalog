@@ -1,0 +1,39 @@
+name: Firefly III
+description: 'Firefly III: a personal finances manager '
+category: finance
+icon: logo.jpg
+version: version-6
+arch:
+- arm64
+- amd64
+source: https://github.com/firefly-iii/firefly-iii
+website: https://www.firefly-iii.org/
+expose:
+  service: firefly-iii
+  port: 8080
+  hostname: firefly-iii
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_KEY:
+    label: Random key
+    secret: 32
+    required: false
+  APP_PORT:
+    label: App Port
+    default: '8115'
+    required: false
+  EMAIL:
+    label: Your email
+    required: true
+  MYSQL_PASSWORD:
+    label: Database password
+    secret: 32
+    required: false
+  STATIC_CRON_TOKEN:
+    label: Random key
+    secret: 32
+    required: false

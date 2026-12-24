@@ -1,0 +1,19 @@
+name: Forgejo
+description: Beyond coding. We forge. · Lightweight and performant · Guaranteed 100% Free Software
+category: development
+icon: logo.jpg
+version: 17.0.4
+arch:
+- arm64
+- amd64
+source: https://codeberg.org/forgejo/forgejo/
+website: https://forgejo.org/
+expose:
+  service: forgejo
+  port: 3000
+  hostname: forgejo
+env:
+  FORGEJO_DB_PASSWORD:
+    label: FORGEJO_DB_PASSWORD
+    secret: 32
+    required: false

@@ -1,0 +1,22 @@
+name: Transmission
+description: Fast, easy, and free BitTorrent client
+category: utilities
+icon: logo.jpg
+version: 4.1.5
+arch:
+- arm64
+- amd64
+source: https://github.com/transmission/transmission
+website: https://transmissionbt.com/
+expose:
+  service: transmission
+  port: 9091
+  hostname: transmission
+env:
+  TRANSMISSION_PASSWORD:
+    label: Password
+    required: true
+    type: password
+  TRANSMISSION_USERNAME:
+    label: Username
+    required: true

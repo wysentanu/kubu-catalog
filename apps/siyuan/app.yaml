@@ -1,0 +1,20 @@
+name: SiYuan
+description: SiYuan is a privacy-first personal knowledge management system.
+category: utilities
+icon: logo.jpg
+version: v3.9.0
+arch:
+- arm64
+- amd64
+source: https://github.com/siyuan-note/siyuan
+website: https://b3log.org/siyuan/en/
+expose:
+  service: siyuan
+  port: 6806
+  hostname: siyuan
+env:
+  SIYUAN_ACCESS_AUTH_CODE:
+    label: Access Auth Code
+    hint: Please be sure to modify, otherwise anyone can read and write your data.
+    required: true
+    type: password

@@ -1,0 +1,23 @@
+name: Tandoor
+description: Recipe collection manager.
+category: data
+icon: logo.jpg
+version: 2.7.11
+arch:
+- arm64
+- amd64
+source: https://github.com/TandoorRecipes/recipes
+website: https://docs.tandoor.dev/
+expose:
+  service: tandoor
+  port: 80
+  hostname: tandoor
+env:
+  TANDOOR_POSTGRESS_PASSWORD:
+    label: Postgress Password
+    secret: 32
+    required: false
+  TANDOOR_SECRET_KEY:
+    label: Tandoor Secret Key
+    secret: 32
+    required: false

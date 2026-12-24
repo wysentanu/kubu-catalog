@@ -1,0 +1,24 @@
+name: Plex
+description: Stream Movies & TV Shows
+category: media
+icon: logo.jpg
+version: 1.43.6
+arch:
+- arm64
+- amd64
+source: https://github.com/plexinc/pms-docker
+expose:
+  service: plex
+  port: 32400
+  hostname: plex
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false

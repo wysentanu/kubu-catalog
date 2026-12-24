@@ -1,0 +1,10 @@
+services:
+  glances:
+    image: nicolargo/glances:4.5.3.2-full
+    restart: unless-stopped
+    pid: host
+    environment:
+      TZ: ${TZ}
+      GLANCES_OPT: -w
+    volumes:
+    - /var/run/docker.sock:/var/run/docker.sock:ro

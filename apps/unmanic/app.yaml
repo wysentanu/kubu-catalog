@@ -1,0 +1,14 @@
+name: Unmanic
+description: Unmanic - Library Optimiser.
+category: utilities
+icon: logo.jpg
+version: staging
+arch:
+- arm64
+- amd64
+source: https://github.com/Unmanic/unmanic
+website: https://docs.unmanic.app/
+expose:
+  service: unmanic
+  port: 8888
+  hostname: unmanic

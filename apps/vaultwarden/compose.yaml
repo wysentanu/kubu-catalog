@@ -1,0 +1,9 @@
+services:
+  vaultwarden:
+    image: vaultwarden/server:1.38.0
+    restart: unless-stopped
+    environment:
+      WEBSOCKET_ENABLED: 'true'
+      ADMIN_TOKEN: ${VAULTWARDEN_ADMIN_PASSWORD}
+    volumes:
+    - ${APP_DATA_DIR}/data:/data

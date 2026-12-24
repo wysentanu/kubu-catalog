@@ -1,0 +1,14 @@
+name: ChangeDetection
+description: Website change detection.
+category: utilities
+icon: logo.jpg
+version: 0.71.4
+arch:
+- arm64
+- amd64
+source: https://github.com/dgtlmoon/changedetection.io
+website: https://changedetection.io/
+expose:
+  service: changedetection
+  port: 5000
+  hostname: changedetection

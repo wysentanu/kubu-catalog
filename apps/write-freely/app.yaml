@@ -1,0 +1,14 @@
+name: Write-Freely
+description: Markdown-based publishing platform.
+category: social
+icon: logo.jpg
+version: '0.17'
+arch:
+- amd64
+- arm64
+source: https://hub.docker.com/r/nephatrine/write-freely
+website: https://writefreely.org/
+expose:
+  service: write-freely
+  port: 8080
+  hostname: write-freely

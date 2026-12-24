@@ -1,0 +1,23 @@
+name: Zipline
+description: 'A ShareX/file upload server that is easy to use, packed with features, and with an easy setup!  '
+category: media
+icon: logo.jpg
+version: 4.8.5
+arch:
+- arm64
+- amd64
+source: https://github.com/diced/zipline
+website: https://zipline.diced.sh
+expose:
+  service: zipline
+  port: 3000
+  hostname: zipline-1
+env:
+  ZIPLINE_CORE_SECRET:
+    label: ZIPLINE_CORE_SECRET
+    secret: 32
+    required: false
+  ZIPLINE_DB_PASSWORD:
+    label: ZIPLINE_DB_PASSWORD
+    secret: 32
+    required: false

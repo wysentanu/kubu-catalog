@@ -1,0 +1,10 @@
+name: Lodestone Core
+description: Server hosting tool for Minecraft and other multiplayers.
+category: gaming
+icon: logo.jpg
+version: 0.5.1
+arch:
+- arm64
+- amd64
+source: https://github.com/Lodestone-Team/lodestone_core
+website: https://lodestone.cc

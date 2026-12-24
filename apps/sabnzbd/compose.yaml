@@ -1,0 +1,11 @@
+services:
+  sabnzbd:
+    image: lscr.io/linuxserver/sabnzbd:5.2.0
+    restart: unless-stopped
+    environment:
+      PUID: '1000'
+      PGID: '1000'
+      TZ: ${TZ}
+    volumes:
+    - ${APP_DATA_DIR}/data/config:/config
+    - ${ROOT_FOLDER_HOST}/media/usenet:/media/usenet

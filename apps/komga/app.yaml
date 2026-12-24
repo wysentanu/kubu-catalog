@@ -1,0 +1,14 @@
+name: Komga
+description: A media server for your comics, mangas, BDs, magazines and eBooks.
+category: media
+icon: logo.jpg
+version: 1.30.3
+arch:
+- arm64
+- amd64
+source: https://github.com/gotson/komga
+website: https://komga.org/
+expose:
+  service: komga
+  port: 25600
+  hostname: komga

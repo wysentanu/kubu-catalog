@@ -1,0 +1,33 @@
+name: flatnotes
+description: A self-hosted, database-less note taking web app
+category: utilities
+icon: logo.jpg
+version: v5.5.5
+arch:
+- arm64
+- amd64
+source: https://github.com/Dullage/flatnotes
+website: https://demo.flatnotes.io/
+expose:
+  service: flatnotes
+  port: 8080
+  hostname: flatnotes
+env:
+  FLATNOTES_AUTH_TYPE:
+    label: Flatnotes Auth Type
+    hint: Either `password` or `totp` for 2FA
+    required: true
+  FLATNOTES_PASSWORD:
+    label: Flatnotes Password
+    required: true
+  FLATNOTES_SECRET_KEY:
+    label: FLATNOTES_SECRET_KEY
+    secret: 32
+    required: false
+  FLATNOTES_TOTP_KEY:
+    label: FLATNOTES_TOTP_KEY
+    secret: 32
+    required: false
+  FLATNOTES_USERNAME:
+    label: Flatnotes Username
+    required: true

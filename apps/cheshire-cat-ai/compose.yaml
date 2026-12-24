@@ -1,0 +1,11 @@
+services:
+  cheshire-cat-ai:
+    image: ghcr.io/cheshire-cat-ai/core:1.9.2
+    restart: unless-stopped
+    environment:
+      PYTHONUNBUFFERED: '1'
+      WATCHFILES_FORCE_POLLING: 'true'
+    volumes:
+    - ${APP_DATA_DIR}/data/static:/app/cat/static
+    - ${APP_DATA_DIR}/data/plugins:/app/cat/plugins
+    - ${APP_DATA_DIR}/data/data:/app/cat/data

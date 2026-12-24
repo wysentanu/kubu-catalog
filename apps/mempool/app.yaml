@@ -1,0 +1,37 @@
+name: Mempool
+description: Bitcoin mempool visualizer and blockchain explorer
+category: finance
+icon: logo.jpg
+version: v3.3.3
+arch:
+- amd64
+- arm64
+source: https://github.com/mempool/mempool
+website: https://mempool.space/
+expose:
+  service: mempool
+  port: 8080
+  hostname: mempool
+env:
+  BITCOIND_DIR:
+    label: Custom Bitcoin data folder location (for .cookie file)
+    hint: Default, tipi bitcoin folder
+    required: true
+  CORE_RPC_HOST:
+    label: Custom Bitcoin node host address
+    hint: Default, tipi bitcoin host
+    required: false
+  ELECTRUM_HOST:
+    label: Custom Electrs host address
+    hint: Default, tipi electrs host
+    required: false
+  ELECTRUM_PORT:
+    label: Custom Electrs host port
+    hint: Default, tipi electrs host
+    default: '50001'
+    required: false
+    type: number
+  MEMPOOL_DB_PASSWORD:
+    label: Mempool DB password
+    secret: 32
+    required: false

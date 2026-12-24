@@ -1,0 +1,64 @@
+name: Rallly
+description: Scheduling and collaboration tool
+category: utilities
+icon: logo.jpg
+version: 4.18.0
+arch:
+- amd64
+source: https://github.com/lukevella/rallly
+website: https://rallly.co
+expose:
+  service: rallly
+  port: 3000
+  hostname: rallly
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  RALLLY_ALLOWED_EMAILS:
+    label: Allowed Emails
+    hint: Comma separated list of email addresses that are allowed to register and login. You can use wildcard syntax to match a range of email addresses.
+    required: false
+  RALLLY_DB_PASSWORD:
+    label: Database Password
+    secret: 32
+    required: false
+  RALLLY_NOREPLY_EMAIL:
+    label: NoReply Email
+    required: false
+  RALLLY_SECRET_KEY:
+    label: Secret key for User session
+    secret: 32
+    required: false
+  RALLLY_SMTP_HOST:
+    label: SMTP Host
+    required: true
+  RALLLY_SMTP_PORT:
+    label: SMTP Port
+    required: true
+    type: number
+  RALLLY_SMTP_PWD:
+    label: SMTP Password
+    required: false
+    type: password
+  RALLLY_SMTP_SECURE:
+    label: SMTP Secure
+    required: false
+    type: boolean
+  RALLLY_SMTP_TLS_ENABLED:
+    label: SMTP Enable TLS
+    required: false
+    type: boolean
+  RALLLY_SMTP_USER:
+    label: SMTP User
+    required: false
+  RALLLY_SUPPORT_EMAIL:
+    label: Support Email
+    required: true

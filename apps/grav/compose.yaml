@@ -1,0 +1,10 @@
+services:
+  grav:
+    image: lscr.io/linuxserver/grav:2.2.48
+    restart: unless-stopped
+    environment:
+      PUID: '1000'
+      PGID: '1000'
+      TZ: ${TZ}
+    volumes:
+    - ${APP_DATA_DIR}/data/grav-comfig:/config

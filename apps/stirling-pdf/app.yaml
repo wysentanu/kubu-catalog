@@ -1,0 +1,19 @@
+name: Stirling-PDF
+description: Powerful locally hosted web based PDF manipulation tool.
+category: data
+icon: logo.jpg
+version: 3.6.2
+arch:
+- arm64
+- amd64
+source: https://github.com/Stirling-Tools/Stirling-PDF
+website: https://stirling.com/
+expose:
+  service: stirling-pdf
+  port: 8080
+  hostname: stirling-pdf
+env:
+  STIRLING_PDF_DOCKER_ENABLE_SECURITY:
+    label: Docker > Enable Security
+    required: false
+    type: boolean

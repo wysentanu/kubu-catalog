@@ -1,0 +1,31 @@
+services:
+  logto:
+    image: svhd/logto:1.47.0
+    restart: unless-stopped
+    entrypoint:
+    - sh
+    - -c
+    - npm run cli db seed -- --swe && npm start
+    environment:
+      NODE_ENV: production
+      TRUST_PROXY_HEADER: '1'
+      DB_URL: postgres://tipi:${LOGTO_DB_PASSWORD}@logto-db:5432/logto
+      ENDPOINT: https://${APP_DOMAIN}
+      ADMIN_ENDPOINT: https://${LOGTO_ADMIN_URL}
+    depends_on:
+      logto-db:
+        condition: service_healthy
+  logto-db:
+    image: postgres:14
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: tipi
+      POSTGRES_PASSWORD: ${LOGTO_DB_PASSWORD}
+      POSTGRES_DB: logto
+    volumes:
+    - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: pg_isready
+      interval: 10s
+      timeout: 5s
+      retries: 5

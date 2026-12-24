@@ -1,0 +1,19 @@
+name: Notemark
+description: Lighting fast web-based Markdown notes app.
+category: utilities
+icon: logo.jpg
+version: 0.19.5
+arch:
+- arm64
+- amd64
+source: https://github.com/enchant97/note-mark/
+website: https://notemark.docs.enchantedcode.co.uk/
+expose:
+  service: notemark-proxy
+  port: 80
+  hostname: notemark
+env:
+  NOTEMARK_SERVICE_SECRET:
+    label: Notemark secret
+    secret: 32
+    required: false

@@ -1,0 +1,15 @@
+name: Beszel Agent
+description: Agent software for Beszel.
+category: utilities
+icon: logo.jpg
+version: 0.21.2
+arch:
+- arm64
+- amd64
+source: https://github.com/henrygd/beszel
+website: https://beszel.dev/
+env:
+  BESZEL_AGENT_KEY:
+    label: Beszel key
+    hint: The key beszel provides when you add a new server.
+    required: true

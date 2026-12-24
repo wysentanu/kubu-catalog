@@ -1,0 +1,14 @@
+name: Olivetin
+description: Give safe and simple access to predefined shell commands from a web interface.
+category: utilities
+icon: logo.jpg
+version: latest
+arch:
+- arm64
+- amd64
+source: https://github.com/OliveTin/OliveTin
+website: https://www.olivetin.app/
+expose:
+  service: olivetin
+  port: 1337
+  hostname: olivetin

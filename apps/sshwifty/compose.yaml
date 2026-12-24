@@ -1,0 +1,5 @@
+services:
+  sshwifty:
+    image: niruix/sshwifty:0.4.15-beta-release
+    restart: unless-stopped
+    privileged: true

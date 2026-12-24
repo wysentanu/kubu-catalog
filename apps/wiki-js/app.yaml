@@ -1,0 +1,26 @@
+name: Wiki.js
+description: A modern and powerful wiki app built on Node.js
+category: media
+icon: logo.jpg
+version: 3.11.0
+arch:
+- arm64
+- amd64
+source: https://github.com/requarks/wiki
+website: https://js.wiki/
+expose:
+  service: wiki-js
+  port: 3000
+  hostname: wiki-js
+env:
+  WIKI_JS_ADMIN_EMAIL:
+    label: Admin email
+    required: true
+  WIKI_JS_ADMIN_PASSWORD:
+    label: Admin password
+    required: true
+    type: password
+  WIKI_JS_DB_PASS:
+    label: WIKI_JS_DB_PASS
+    secret: 32
+    required: false

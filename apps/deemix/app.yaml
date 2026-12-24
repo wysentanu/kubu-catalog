@@ -1,0 +1,14 @@
+name: Deemix
+description: deemix is a barebone deezer downloader library built from the ashes of Deezloader Remix.
+category: media
+icon: logo.jpg
+version: latest
+arch:
+- arm64
+- amd64
+source: https://gitlab.com/Bockiii/deemix-docker
+website: https://deemix.app/
+expose:
+  service: deemix
+  port: 6595
+  hostname: deemix

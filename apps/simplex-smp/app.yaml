@@ -1,0 +1,19 @@
+name: SimpleX SMP
+description: A reference implementation of the SimpleX Messaging Protocol for simplex queues over public networks.
+category: social
+icon: logo.jpg
+version: v7.1.0
+arch:
+- amd64
+source: https://github.com/simplex-chat/simplexmq
+website: https://simplex.chat/
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  SIMPLEX_SMP_PASSWORD:
+    label: SMP Password
+    required: true
+    type: password

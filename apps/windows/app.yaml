@@ -1,0 +1,33 @@
+name: Windows
+description: Full windows vm in your browser
+category: utilities
+icon: logo.jpg
+version: '6.06'
+arch:
+- arm64
+- amd64
+source: https://github.com/dockur/windows/
+expose:
+  service: windows
+  port: 8006
+  hostname: windows
+env:
+  WINDOWS_CPU_CORES:
+    label: CPU Cores
+    hint: CPU cores to asign to the VM
+    required: true
+    type: number
+  WINDOWS_DISK_SIZE_GB:
+    label: Disk Size
+    hint: Disk size for the VM, it will be used dynamically (in gigabytes)
+    required: true
+    type: number
+  WINDOWS_RAM_GB:
+    label: RAM
+    hint: RAM to asign to the VM (in gigabytes)
+    required: true
+    type: number
+  WINDOWS_VERSION:
+    label: Windows Version
+    hint: The windows version to use
+    required: true

@@ -1,0 +1,39 @@
+name: Movary
+description: 'Movary is a self-hosted web application to track and rate your watched movies. '
+category: media
+icon: logo.jpg
+version: 0.84.2
+arch:
+- amd64
+source: https://github.com/leepeuker/movary
+expose:
+  service: movary
+  port: 80
+  hostname: movary
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  MOVARY_JELLYFIN_IDENTIFIER:
+    label: Jellyfin Identifier
+    secret: 32
+    required: false
+  MOVARY_MYSQL_PASSWORD:
+    label: MySQL Password
+    secret: 32
+    required: false
+  MOVARY_PLEX_IDENTIFIER:
+    label: Plex Identifier
+    secret: 32
+    required: false
+  MOVARY_TMDB_API_KEY:
+    label: The MovieDB API Key
+    hint: Get from https://www.themoviedb.org/settings/api
+    required: true

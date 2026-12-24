@@ -1,0 +1,23 @@
+name: Eclipse Mosquitto
+description: The MQTT protocol provides a lightweight method of carrying out messaging using a publish/subscribe model.
+category: utilities
+icon: logo.jpg
+version: 2.0.23
+arch:
+- arm64
+- amd64
+source: https://github.com/eclipse/mosquitto/
+website: https://mosquitto.org/
+expose:
+  service: mosquitto-management-center
+  port: 8088
+  hostname: eclipse-mosquitto
+env:
+  CEDALO_MC_PASSWORD:
+    label: Cedalo Management Center Password
+    required: true
+    type: password
+  MQTT_ADMIN_PASSWORD:
+    label: MQTT Broker Admin Password
+    required: true
+    type: password

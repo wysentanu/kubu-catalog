@@ -1,0 +1,49 @@
+name: Ghost Production
+description: Ghost - Turn your audience into a business.
+category: social
+icon: logo.jpg
+version: 5.130.6
+arch:
+- arm64
+- amd64
+source: https://github.com/TryGhost/Ghost
+website: https://ghost.org
+expose:
+  service: ghost
+  port: 2368
+  hostname: ghost
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  GHOST_DATABASE_PASSWORD:
+    label: Ghost Database password
+    secret: 20
+    required: false
+  GHOST_MAIL_HOST:
+    label: SMTP Host
+    hint: Your SMTP Server
+    required: false
+  GHOST_MAIL_PASSWORD:
+    label: SMTP Password
+    hint: Your SMTP Server Password
+    required: false
+  GHOST_MAIL_PORT:
+    label: SMTP Port
+    hint: Your SMTP Port
+    required: false
+  GHOST_MAIL_SERVICE:
+    label: Mail Service name
+    hint: The name of your mail service (ie. Google)
+    required: false
+  GHOST_MAIL_USER:
+    label: SMTP Username
+    hint: Your SMTP Server User/Username
+    required: false

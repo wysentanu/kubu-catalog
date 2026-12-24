@@ -1,0 +1,39 @@
+services:
+  linkstack:
+    image: linkstackorg/linkstack:latest
+    restart: unless-stopped
+    command:
+    - -c
+    - |-
+      cp -n -r /htdocs/database/ /data/database
+       cp -n /htdocs/.env /data/.env
+       cp -n -r /htdocs/assets/images /data/images
+       cp -n -r /htdocs/themes /data/themes
+       cp -n -r /htdocs/assets/img /data/img
+       chown -R apache:apache /data
+       rm -rf /htdocs/database/
+       rm /htdocs/.env
+       rm -rf /htdocs/assets/images
+       rm -rf /htdocs/themes
+       rm -rf /htdocs/assets/img
+       sed -i 's/FORCE_HTTPS=false/FORCE_HTTPS=true/g' /data/.env
+       ln -s /data/database /htdocs/database
+       ln -s /data/.env /htdocs/.env
+       ln -s /data/images /htdocs/assets/images
+       ln -s /data/themes /htdocs/themes
+       ln -s /data/img/ /htdocs/assets/img
+       cd /htdocs
+       exec /usr/local/bin/docker-entrypoint.sh server
+    entrypoint: /bin/sh
+    hostname: linkstack
+    environment:
+      TZ: ${TZ}
+      HTTP_SERVER_NAME: ${APP_DOMAIN}
+      HTTPS_SERVER_NAME: ${APP_DOMAIN}
+      LOG_LEVEL: info
+      PHP_MEMORY_LIMIT: 256M
+      UPLOAD_MAX_FILESIZE: 8M
+      DB_CONNECTION: sqlite
+      FORCE_HTTPS: 'false'
+    volumes:
+    - ${APP_DATA_DIR}/data/linkstack:/data

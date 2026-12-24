@@ -1,0 +1,48 @@
+services:
+  penpot:
+    image: penpotapp/frontend:latest
+    restart: unless-stopped
+    environment:
+      PENPOT_FLAGS: enable-registration enable-login-with-password
+    volumes:
+    - ${APP_DATA_DIR}/data/assets:/opt/data/assets
+    depends_on:
+    - penpot-backend
+    - penpot-exporter
+  penpot-backend:
+    image: penpotapp/backend:latest
+    restart: unless-stopped
+    environment:
+      PENPOT_FLAGS: enable-registration enable-login-with-password disable-email-verification
+      PENPOT_PUBLIC_URI: ${APP_PROTOCOL:-http}://${APP_DOMAIN}
+      PENPOT_DATABASE_URI: postgresql://penpot-postgres/penpot
+      PENPOT_DATABASE_USERNAME: tipi
+      PENPOT_DATABASE_PASSWORD: ${PENPOT_POSTGRES_PASSWORD}
+      PENPOT_REDIS_URI: redis://penpot-redis/0
+      PENPOT_ASSETS_STORAGE_BACKEND: assets-fs
+      PENPOT_STORAGE_ASSETS_FS_DIRECTORY: /opt/data/assets
+      PENPOT_TELEMETRY_ENABLED: 'false'
+    volumes:
+    - ${APP_DATA_DIR}/data/assets:/opt/data/assets
+    depends_on:
+    - penpot-postgres
+    - penpot-redis
+  penpot-exporter:
+    image: penpotapp/exporter:latest
+    restart: unless-stopped
+    environment:
+      PENPOT_PUBLIC_URI: http://penpot
+      PENPOT_REDIS_URI: redis://penpot-redis/0
+  penpot-postgres:
+    image: postgres:14
+    restart: unless-stopped
+    environment:
+      POSTGRES_INITDB_ARGS: --data-checksums
+      POSTGRES_DB: penpot
+      POSTGRES_USER: tipi
+      POSTGRES_PASSWORD: ${PENPOT_POSTGRES_PASSWORD}
+    volumes:
+    - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data
+  penpot-redis:
+    image: redis:7
+    restart: unless-stopped

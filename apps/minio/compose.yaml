@@ -1,0 +1,12 @@
+services:
+  minio:
+    image: pgsty/silo:latest
+    restart: unless-stopped
+    command: server --console-address :9001 /data
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+      MINIO_BROWSER_REDIRECT_URL: ${APP_PROTOCOL:-http}://${APP_DOMAIN}
+      MINIO_DOMAIN: ${APP_DOMAIN}
+    volumes:
+    - ${APP_DATA_DIR}/data/minio/data:/data

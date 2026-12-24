@@ -1,0 +1,31 @@
+name: Ghostfolio
+description: Open Source Wealth Management Software.
+category: finance
+icon: logo.jpg
+version: 3.108.0
+arch:
+- arm64
+- amd64
+source: https://github.com/ghostfolio/ghostfolio
+website: https://ghostfol.io
+expose:
+  service: ghostfolio
+  port: 3333
+  hostname: ghostfolio
+env:
+  GHOSTFOLIO_ACCESS_TOKEN_SALT:
+    label: Access token salt
+    secret: 32
+    required: false
+  GHOSTFOLIO_DB_PASSWORD:
+    label: Database password
+    secret: 32
+    required: false
+  GHOSTFOLIO_JWT_SECRET_KEY:
+    label: JSON Web Tokens secret key
+    secret: 32
+    required: false
+  GHOSTFOLIO_REDIS_PASSWORD:
+    label: Redis password
+    secret: 32
+    required: false

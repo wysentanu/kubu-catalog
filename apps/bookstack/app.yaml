@@ -1,0 +1,38 @@
+name: Bookstack
+description: BookStack is a self-hosted platform for organising and storing information.
+category: data
+icon: logo.jpg
+version: 26.12.20261215
+arch:
+- arm64
+- amd64
+source: https://github.com/BookStackApp/BookStack
+website: https://www.bookstackapp.com/
+expose:
+  service: bookstack
+  port: 80
+  hostname: bookstack
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_KEY:
+    label: App key
+    hint: https://github.com/linuxserver/docker-bookstack?tab=readme-ov-file#parameters
+    secret: 32
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  BOOKSTACK_DB_PASS:
+    label: Database password
+    secret: 32
+    required: false
+  ROOT_ACCESS_PASSWORD:
+    label: Root access password
+    secret: 32
+    required: false

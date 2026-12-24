@@ -1,0 +1,23 @@
+name: Monica
+description: A Personal Relationship Management tool to help you document your social life.
+category: data
+icon: logo.jpg
+version: 4.1.2
+arch:
+- arm64
+- amd64
+source: https://github.com/monicahq/monica
+website: https://monicahq.com/
+expose:
+  service: monica
+  port: 80
+  hostname: monica
+env:
+  MONICA_APP_KEY:
+    label: Application key
+    secret: 32
+    required: false
+  MONICA_DB_PASS:
+    label: Database password
+    secret: 30
+    required: false

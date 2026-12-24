@@ -1,0 +1,14 @@
+name: Chatpad AI
+description: Not just another ChatGPT user-interface!
+category: ai
+icon: logo.jpg
+version: latest
+arch:
+- arm64
+- amd64
+source: https://github.com/deiucanta/chatpad
+website: https://chatpad.ai/
+expose:
+  service: chatpad
+  port: 80
+  hostname: chatpad

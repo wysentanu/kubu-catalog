@@ -1,0 +1,23 @@
+name: HomeBox
+description: Inventory and organization system.
+category: utilities
+icon: logo.jpg
+version: 0.27.1
+arch:
+- arm64
+- amd64
+source: https://github.com/sysadminsmedia/homebox
+website: https://homebox.sysadminsmedia.com/
+expose:
+  service: homebox
+  port: 7745
+  hostname: homebox
+env:
+  HBOX_AUTH_API_KEY_PEPPER:
+    label: HBOX_AUTH_API_KEY_PEPPER
+    secret: 32
+    required: false
+  HBOX_OPTIONS_ALLOW_REGISTRATION:
+    label: Allow Users Registration
+    hint: true or false if you want to allow self registration.
+    required: true

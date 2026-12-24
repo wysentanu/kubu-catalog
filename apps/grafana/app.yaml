@@ -1,0 +1,14 @@
+name: Grafana
+description: The open and composable observability and data visualization platform.
+category: data
+icon: logo.jpg
+version: 13.0.2
+arch:
+- arm64
+- amd64
+source: https://github.com/grafana/grafana
+website: https://grafana.com/
+expose:
+  service: grafana
+  port: 3000
+  hostname: grafana

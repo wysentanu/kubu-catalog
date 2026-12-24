@@ -1,0 +1,23 @@
+name: Pinchflat
+description: Your next YouTube media manager
+category: media
+icon: logo.jpg
+version: v2025.6.6
+arch:
+- arm64
+- amd64
+source: https://github.com/kieraneglin/pinchflat
+expose:
+  service: pinchflat
+  port: 8945
+  hostname: pinchflat
+env:
+  PINCHFLAT_BASIC_AUTH_PASSWORD:
+    label: Basic Auth Password
+    hint: if not set, no basic auth is used
+    required: false
+    type: password
+  PINCHFLAT_BASIC_AUTH_USERNAME:
+    label: Basic Auth Username
+    hint: if not set, no basic auth is used
+    required: false

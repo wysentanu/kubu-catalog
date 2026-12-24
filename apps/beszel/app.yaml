@@ -1,0 +1,14 @@
+name: Beszel
+description: Lightweight server monitoring.
+category: utilities
+icon: logo.jpg
+version: 0.21.2
+arch:
+- arm64
+- amd64
+source: https://github.com/henrygd/beszel
+website: https://beszel.dev/
+expose:
+  service: beszel
+  port: 8090
+  hostname: beszel

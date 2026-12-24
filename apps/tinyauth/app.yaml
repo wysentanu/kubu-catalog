@@ -1,0 +1,49 @@
+name: Tinyauth
+description: The tiniest authentication and authorization server you have ever seen.
+category: security
+icon: logo.jpg
+version: v5.2.0
+arch:
+- arm64
+- amd64
+source: https://github.com/tinyauthapp/tinyauth
+website: https://tinyauth.app
+expose:
+  service: tinyauth
+  port: 3000
+  hostname: tinyauth
+env:
+  TINYAUTH_APP_TITLE:
+    label: Title
+    hint: Set a custom title for the login screen, e.g. 'My Homelab'.
+    required: false
+  TINYAUTH_APP_URL:
+    label: App URL
+    hint: The URL Tinyauth will use to redirect you to the login screen and back, this needs to match with the local domain or the expose domain, e.g. 'https://tinyauth.example.com'.
+    required: true
+  TINYAUTH_GITHUB_CLIENT_ID:
+    label: GitHub Client ID
+    hint: Fill this with your GitHub client ID if you want to enable GitHub login.
+    required: false
+  TINYAUTH_GITHUB_CLIENT_SECRET:
+    label: GitHub Client Secret
+    hint: Fill this with your GitHub client secret if you want to enable GitHub login.
+    required: false
+    type: password
+  TINYAUTH_GOOGLE_CLIENT_ID:
+    label: Google Client ID
+    hint: Fill this with your Google client ID if you want to enable Google login.
+    required: false
+  TINYAUTH_GOOGLE_CLIENT_SECRET:
+    label: Google Client Secret
+    hint: Fill this with your Google client secret if you want to enable Google login.
+    required: false
+    type: password
+  TINYAUTH_OAUTH_WHITELIST:
+    label: OAuth Whitelist
+    hint: A comma separated list of emails that are allowed to use the OAuth login, leave empty to allow all emails.
+    required: false
+  TINYAUTH_USERS:
+    label: Users
+    hint: A comma separated list of users in the format username:hash (bcrypt hash), make sure to use double dollar signs ($$) in the bcrypt hash to escape them.
+    required: true

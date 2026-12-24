@@ -1,0 +1,19 @@
+name: Duplicati
+description: Store securely encrypted backups in the cloud!
+category: data
+icon: logo.jpg
+version: 2.4.1
+arch:
+- arm64
+- amd64
+source: https://github.com/linuxserver/docker-duplicati
+website: https://duplicati.com
+expose:
+  service: duplicati
+  port: 8200
+  hostname: duplicati
+env:
+  DUPLICATI_ENCRYPTION_KEY:
+    label: Encryption Key
+    secret: 32
+    required: false

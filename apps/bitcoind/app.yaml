@@ -1,0 +1,50 @@
+name: Bitcoin
+description: Bitcoin core node
+category: finance
+icon: logo.jpg
+version: '28.0'
+arch:
+- amd64
+- arm64
+source: https://github.com/lncm/docker-bitcoind
+env:
+  BITCOIND_BLOCK_FILTER:
+    label: Enable block filter index
+    hint: Enabled by default
+    required: false
+  BITCOIND_BLOOM_FILTERS:
+    label: Enable peer bloom filters
+    hint: Enabled by default
+    required: false
+  BITCOIND_DB_CACHE:
+    label: DB Cache Size (In mb)
+    hint: Set database cache size in megabytes; machines sync faster with a larger cache. Recommend setting as high as possible based upon machine's available RAM. Default 450 Mb.
+    required: false
+    type: number
+  BITCOIND_LISTEN:
+    label: Listen for Incoming Connections
+    hint: Accept incoming connections from peers.
+    required: false
+  BITCOIND_MAXPEERS:
+    label: Max Peer Connections
+    hint: Maintain at most N connections to peers. Leave empty for default 125.
+    required: false
+    type: number
+  BITCOIND_MAX_MEMPOOL:
+    label: Max Mempool Size (In mb)
+    hint: Keep the transaction memory pool below <n> megabytes. Default 300 Mb.
+    required: false
+    type: number
+  BITCOIND_PRUNING:
+    label: Reduce storage requirements by enabling pruning (deleting) of old blocks
+    hint: 'default: 0 = disable pruning blocks, 1 = allow manual pruning via RPC, >=550 = automatically prune block files to stay under the specified target size in MiB'
+    required: false
+    type: number
+  BITCOIND_SERVER:
+    label: Accept JSON-RPC requests
+    hint: Allows you to use bitcoin-cli to communicate with the node
+    required: false
+  BITCOIND_TXINDEX:
+    label: Enable txindex
+    hint: Enabled by default
+    required: false

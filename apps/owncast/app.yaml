@@ -1,0 +1,14 @@
+name: Owncast
+description: ' Take control over your live stream video by running it yourself. Streaming + chat out of the box. '
+category: media
+icon: logo.jpg
+version: 0.3.0
+arch:
+- arm64
+- amd64
+source: https://github.com/owncast/owncast
+website: https://owncast.online/
+expose:
+  service: owncast
+  port: 8080
+  hostname: owncast

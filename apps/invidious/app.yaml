@@ -1,0 +1,42 @@
+name: Invidious
+description: An alternative front-end to YouTube
+category: media
+icon: logo.jpg
+version: master
+arch:
+- arm64
+- amd64
+source: https://github.com/iv-org/invidious
+website: https://invidious.io/
+expose:
+  service: invidious
+  port: 3000
+  hostname: invidious
+env:
+  APP_PORT:
+    label: App Port
+    default: '8095'
+    required: false
+  INVIDIOUS_COMPANION_KEY:
+    label: Companion key
+    secret: 16
+    required: false
+  INVIDIOUS_DOMAIN:
+    label: Domain
+    hint: The domain or IP you use to access the instance
+    required: false
+  INVIDIOUS_EXTERNAL_PORT:
+    label: External port
+    hint: External port for access from proxy (default 8095)
+    required: false
+    type: number
+  INVIDIOUS_HMAC_KEY:
+    label: HMAC key
+    secret: 20
+    required: false
+  INVIDIOUS_HTTPS_ONLY:
+    label: https only
+    hint: Force access from HTTPS only
+    default: 'false'
+    required: false
+    type: boolean

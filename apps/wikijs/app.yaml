@@ -1,0 +1,19 @@
+name: WikiJS (old)
+description: Migration required!
+category: media
+icon: logo.jpg
+version: 3.11.0
+arch:
+- arm64
+- amd64
+source: https://github.com/requarks/wiki
+website: https://js.wiki/
+expose:
+  service: wikijs
+  port: 3000
+  hostname: wikijs
+env:
+  WIKI_JS_DB_PASS:
+    label: WIKI_JS_DB_PASS
+    secret: 32
+    required: false

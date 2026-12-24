@@ -1,0 +1,19 @@
+name: Kasm Workspaces
+description: Container streaming platform.
+category: utilities
+icon: logo.jpg
+version: 1.120.20221218
+arch:
+- arm64
+- amd64
+source: https://github.com/kasmtech
+website: https://www.kasmweb.com/
+expose:
+  service: kasm-workspaces
+  port: 8744
+  hostname: kasm-workspaces
+env:
+  APP_PORT:
+    label: App Port
+    default: '8744'
+    required: false

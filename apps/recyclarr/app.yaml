@@ -1,0 +1,10 @@
+name: Recyclarr
+description: Sync TRaSH Guides.
+category: media
+icon: logo.jpg
+version: 8.8.1
+arch:
+- arm64
+- amd64
+source: https://github.com/recyclarr/recyclarr
+website: https://recyclarr.dev

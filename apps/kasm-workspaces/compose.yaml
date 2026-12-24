@@ -1,0 +1,9 @@
+services:
+  kasm-workspaces:
+    image: lscr.io/linuxserver/kasm:1.120.20221218
+    restart: unless-stopped
+    privileged: true
+    environment:
+      KASM_PORT: ${APP_PORT}
+    volumes:
+    - ${APP_DATA_DIR}/data:/opt

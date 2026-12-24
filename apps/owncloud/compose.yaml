@@ -1,0 +1,58 @@
+services:
+  owncloud:
+    image: owncloud/server:11.1.0
+    restart: unless-stopped
+    environment:
+      OWNCLOUD_DOMAIN: ${APP_DOMAIN}
+      OWNCLOUD_TRUSTED_DOMAINS: ${APP_DOMAIN}
+      OWNCLOUD_DB_TYPE: mysql
+      OWNCLOUD_DB_NAME: owncloud
+      OWNCLOUD_DB_USERNAME: tipi
+      OWNCLOUD_DB_PASSWORD: ${OWNCLOUD_DB_PASSWORD}
+      OWNCLOUD_DB_HOST: owncloud-db
+      OWNCLOUD_ADMIN_USERNAME: ${OWNCLOUD_USERNAME}
+      OWNCLOUD_ADMIN_PASSWORD: ${OWNCLOUD_PASSWORD}
+      OWNCLOUD_MYSQL_UTF8MB4: 'true'
+      OWNCLOUD_REDIS_ENABLED: 'true'
+      OWNCLOUD_REDIS_HOST: owncloud-redis
+    volumes:
+    - ${APP_DATA_DIR}/data/owncloud:/mnt/data
+    depends_on:
+    - owncloud-db
+    - owncloud-redis
+    healthcheck:
+      test: /usr/bin/healthcheck
+      interval: 30s
+      timeout: 10s
+      retries: 5
+  owncloud-db:
+    image: mariadb:10.6
+    restart: unless-stopped
+    command:
+    - --max-allowed-packet=128M
+    - --innodb-log-file-size=64M
+    environment:
+      MYSQL_ROOT_PASSWORD: ${OWNCLOUD_DB_PASSWORD}
+      MYSQL_USER: tipi
+      MYSQL_PASSWORD: ${OWNCLOUD_DB_PASSWORD}
+      MYSQL_DATABASE: owncloud
+    volumes:
+    - ${APP_DATA_DIR}/data/mysql:/var/lib/mysql
+    healthcheck:
+      test: mysqladmin ping -u root --password=${OWNCLOUD_DB_PASSWORD}
+      interval: 10s
+      timeout: 5s
+      retries: 5
+  owncloud-redis:
+    image: redis:6
+    restart: unless-stopped
+    command:
+    - --databases
+    - '1'
+    volumes:
+    - ${APP_DATA_DIR}/data/redis:/data
+    healthcheck:
+      test: redis-cli ping
+      interval: 10s
+      timeout: 5s
+      retries: 5

@@ -1,0 +1,13 @@
+name: Excalidraw
+description: Online whiteboard collaboration made easy
+category: utilities
+icon: logo.jpg
+version: latest
+arch:
+- amd64
+source: https://github.com/excalidraw/excalidraw
+website: https://excalidraw.com/
+expose:
+  service: excalidraw
+  port: 80
+  hostname: excalidraw

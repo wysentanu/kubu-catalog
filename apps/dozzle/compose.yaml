@@ -1,0 +1,11 @@
+services:
+  dozzle:
+    image: amir20/dozzle:v11.6.4
+    restart: unless-stopped
+    environment:
+      DOZZLE_NO_ANALYTICS: ${DOZZLE_NO_ANALYTICS:-true}
+      DOZZLE_AUTH_PROVIDER: ${DOZZLE_AUTH_PROVIDER:-none}
+      DOZZLE_ENABLE_ACTIONS: ${DOZZLE_ENABLE_ACTIONS:-true}
+    volumes:
+    - /var/run/docker.sock:/var/run/docker.sock
+    - ${APP_DATA_DIR}/data:/data

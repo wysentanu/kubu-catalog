@@ -1,0 +1,14 @@
+name: Prowlarr
+description: A torrent/usenet indexer manager/proxy
+category: media
+icon: logo.jpg
+version: 3.2.1
+arch:
+- arm64
+- amd64
+source: https://github.com/Prowlarr/Prowlarr/
+website: https://prowlarr.com/
+expose:
+  service: prowlarr
+  port: 9696
+  hostname: prowlarr

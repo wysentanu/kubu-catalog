@@ -1,0 +1,22 @@
+name: Electrs
+description: Electrum server
+category: finance
+icon: logo.jpg
+version: v0.12.0
+arch:
+- amd64
+- arm64
+source: https://github.com/romanz/electrs
+expose:
+  service: electrs
+  port: 3006
+  hostname: electrs
+env:
+  BITCOIND_DIR:
+    label: Bitcoin data folder location (for .cookie file)
+    hint: Default, tipi bitcoin folder
+    required: false
+  BITCOIND_HOST:
+    label: Bitcoin node host address
+    hint: Default, tipi bitcoin host
+    required: false

@@ -1,0 +1,14 @@
+name: Draw.io
+description: Diagramming and whiteboarding app.
+category: utilities
+icon: logo.jpg
+version: 33.0.7
+arch:
+- arm64
+- amd64
+source: https://github.com/jgraph/drawio
+website: https://www.drawio.com/
+expose:
+  service: drawio
+  port: 8080
+  hostname: drawio

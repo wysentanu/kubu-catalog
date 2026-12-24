@@ -1,0 +1,34 @@
+services:
+  rallly:
+    image: lukevella/rallly:4.18.0
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgres://tipi:${RALLLY_DB_PASSWORD}@rallly_db:5432/rallly
+      SECRET_PASSWORD: ${RALLLY_SECRET_KEY}
+      NEXT_PUBLIC_BASE_URL: ${APP_PROTOCOL:-http}://${APP_DOMAIN}
+      NOREPLY_EMAIL: ${RALLLY_NOREPLY_EMAIL}
+      SUPPORT_EMAIL: ${RALLLY_SUPPORT_EMAIL}
+      SMTP_HOST: ${RALLLY_SMTP_HOST}
+      SMTP_PORT: ${RALLLY_SMTP_PORT}
+      SMTP_SECURE: ${RALLLY_SMTP_SECURE}
+      SMTP_USER: ${RALLLY_SMTP_USER}
+      SMTP_PWD: ${RALLLY_SMTP_PWD}
+      SMTP_TLS_ENABLED: ${RALLLY_SMTP_TLS_ENABLED}
+      ALLOWED_EMAILS: ${RALLLY_ALLOWED_EMAILS}
+    depends_on:
+      rallly_db:
+        condition: service_healthy
+  rallly_db:
+    image: postgres:14
+    restart: unless-stopped
+    environment:
+      POSTGRES_PASSWORD: ${RALLLY_DB_PASSWORD}
+      POSTGRES_DB: rallly
+      POSTGRES_USER: tipi
+    volumes:
+    - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
+    healthcheck:
+      test: pg_isready -d $$POSTGRES_DB -U $$POSTGRES_USER
+      interval: 5s
+      timeout: 5s
+      retries: 5

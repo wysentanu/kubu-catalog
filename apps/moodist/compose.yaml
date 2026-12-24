@@ -1,0 +1,6 @@
+services:
+  moodist:
+    image: ghcr.io/remvze/moodist:v3.1.1
+    restart: unless-stopped
+    volumes:
+    - /etc/localtime:/etc/localtime:ro

@@ -1,0 +1,28 @@
+name: HedgeDoc
+description: A Collaborative Markdown and Note Taking App
+category: media
+icon: logo.jpg
+version: 1.12.3
+arch:
+- arm64
+- amd64
+source: https://github.com/hedgedoc/hedgedoc
+website: https://hedgedoc.org/
+expose:
+  service: hedgedoc
+  port: 3000
+  hostname: hedgedoc
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  HEDGEDOC_ADDPORT:
+    label: Add port to URL
+    hint: Set as false if you are exposing app, otherwise set as true
+    required: true
+  HEDGEDOC_DB_PASSWORD:
+    label: HEDGEDOC_DB_PASSWORD
+    secret: 32
+    required: false

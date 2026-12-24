@@ -1,0 +1,13 @@
+name: Planning Poker
+description: Online planning poker for scrum master.
+category: development
+icon: logo.jpg
+version: 1.2.1
+arch:
+- amd64
+- arm64
+source: https://github.com/axeleroy/self-host-planning-poker
+expose:
+  service: planning-poker
+  port: 8000
+  hostname: planning-poker

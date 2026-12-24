@@ -1,0 +1,69 @@
+name: Transmission (VPN)
+description: BitTorrent client with VPN support.
+category: utilities
+icon: logo.jpg
+version: 5.5.2
+arch:
+- arm64
+- amd64
+source: https://github.com/haugene/docker-transmission-openvpn
+website: https://haugene.github.io/docker-transmission-openvpn/
+expose:
+  service: transmission-vpn
+  port: 9091
+  hostname: transmission-vpn
+env:
+  TRANSMISSION_BLOCKLIST_ENABLED:
+    label: Transmission > Enable Blocklist
+    required: false
+    type: boolean
+  TRANSMISSION_BLOCKLIST_URL:
+    label: Transmission > Blocklist URL
+    required: false
+  TRANSMISSION_CREATE_TUN_DEVICE:
+    label: Container > Create TUN device
+    required: false
+    type: boolean
+  TRANSMISSION_DHT_ENABLED:
+    label: Transmission > Enable DHT
+    required: false
+    type: boolean
+  TRANSMISSION_LPD_ENABLED:
+    label: Transmission > Enable LPD
+    required: false
+    type: boolean
+  TRANSMISSION_OVPN_CONFIG:
+    label: OpenVPN > Default Provider Config
+    required: true
+  TRANSMISSION_OVPN_LOCAL_NETWORK:
+    label: OpenVPN > Local Network
+    required: false
+  TRANSMISSION_OVPN_PASSWORD:
+    label: OpenVPN > Password
+    required: true
+    type: password
+  TRANSMISSION_OVPN_PROVIDER:
+    label: OpenVPN > Provider
+    required: true
+  TRANSMISSION_OVPN_USERNAME:
+    label: OpenVPN > Username
+    required: true
+  TRANSMISSION_PEER_DNS:
+    label: OpenVPN > Use VPN DNS
+    required: false
+    type: boolean
+  TRANSMISSION_PEX_ENABLED:
+    label: Transmission > Enable PEX
+    required: false
+    type: boolean
+  TRANSMISSION_PGID:
+    label: Container > GroupID (PGID)
+    required: false
+    type: number
+  TRANSMISSION_PUID:
+    label: Container > UserID (UID)
+    required: false
+    type: number
+  TRANSMISSION_WEBUI:
+    label: Transmission > WebUI
+    required: true

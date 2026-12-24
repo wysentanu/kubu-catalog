@@ -1,0 +1,32 @@
+name: Nextcloud
+description: Productivity platform that keeps you in control
+category: data
+icon: logo.jpg
+version: 35.0.4
+arch:
+- arm64
+- amd64
+source: https://github.com/nextcloud/server
+website: https://nextcloud.com
+expose:
+  service: nextcloud
+  port: 80
+  hostname: nextcloud
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  NEXTCLOUD_ADMIN_PASSWORD:
+    label: Password
+    required: true
+    type: password
+  NEXTCLOUD_ADMIN_USER:
+    label: Username
+    required: true

@@ -1,0 +1,30 @@
+name: OpenClaw
+description: OpenClaw is a personal AI assistant you run on your own devices. It answers you on the channels you already use.
+category: ai
+icon: logo.jpg
+version: latest
+arch:
+- arm64
+- amd64
+source: https://github.com/openclaw/openclaw
+website: https://openclaw.ai
+expose:
+  service: openclaw
+  port: 18789
+  hostname: openclaw
+env:
+  ANTHROPIC_API_KEY:
+    label: Anthropic API Key
+    required: false
+    type: password
+  GOOGLE_GENERATIVE_AI_API_KEY:
+    label: Google Gemini API Key
+    required: false
+    type: password
+  OLLAMA_HOST:
+    label: Ollama Host
+    required: false
+  OPENAI_API_KEY:
+    label: OpenAI API Key
+    required: false
+    type: password

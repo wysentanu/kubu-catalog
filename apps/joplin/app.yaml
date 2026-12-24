@@ -1,0 +1,29 @@
+name: Joplin Server
+description: Note taking and to-do application with synchronisation
+category: utilities
+icon: logo.jpg
+version: 3.7.6
+arch:
+- arm64
+- amd64
+source: https://github.com/laurent22/joplin
+website: https://joplinapp.org
+expose:
+  service: joplin
+  port: 22300
+  hostname: joplin
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  JOPLIN_DB_PASSWORD:
+    label: Joplin DB password
+    secret: 8
+    required: false

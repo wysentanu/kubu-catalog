@@ -1,0 +1,19 @@
+name: Scrypted
+description: High performance home video integration and automation platform
+category: security
+icon: logo.jpg
+version: '20'
+arch:
+- arm64
+- amd64
+source: https://github.com/koush/scrypted
+website: https://www.scrypted.app/
+expose:
+  service: scrypted
+  port: 10443
+  hostname: scrypted
+env:
+  SCRYPTED_BEARER_TOKEN:
+    label: Scrypted Bearer Token
+    secret: 32
+    required: false

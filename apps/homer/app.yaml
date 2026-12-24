@@ -1,0 +1,13 @@
+name: Homer
+description: A very simple static homepage for your server
+category: utilities
+icon: logo.jpg
+version: v26.12.3
+arch:
+- arm64
+- amd64
+source: https://github.com/bastienwirtz/homer
+expose:
+  service: homer
+  port: 8080
+  hostname: homer

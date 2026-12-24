@@ -1,0 +1,22 @@
+name: Silverbullet
+description: SilverBullet is a creative space where you collect, create and expand your personal knowledge, while also letting you constantly evolve the tools you use to do so.
+category: utilities
+icon: logo.jpg
+version: 3.0.1
+arch:
+- arm64
+- amd64
+source: https://github.com/silverbulletmd/silverbullet
+website: https://silverbullet.md
+expose:
+  service: silverbullet
+  port: 3000
+  hostname: silverbullet
+env:
+  SB_PASSWORD:
+    label: Password
+    required: true
+    type: password
+  SB_USER:
+    label: Username
+    required: true

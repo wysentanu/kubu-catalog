@@ -1,0 +1,19 @@
+name: Kanboard
+description: Open Source Kanban Board
+category: development
+icon: logo.jpg
+version: v1.2.60
+arch:
+- arm64
+- amd64
+source: https://github.com/kanboard/kanboard
+website: https://kanboard.org/
+expose:
+  service: kanboard
+  port: 80
+  hostname: kanboard
+env:
+  PLUGIN_INSTALLER:
+    label: Enable Plugin Installer
+    required: false
+    type: boolean

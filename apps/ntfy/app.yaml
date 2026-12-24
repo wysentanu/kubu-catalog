@@ -1,0 +1,25 @@
+name: Ntfy
+description: Ntfy, a simple server for sending and receiving notification messages.
+category: utilities
+icon: logo.jpg
+version: v2.38.4
+arch:
+- arm64
+- amd64
+source: https://github.com/binwiederhier/ntfy
+website: https://ntfy.sh/
+expose:
+  service: ntfy
+  port: 80
+  hostname: ntfy
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false

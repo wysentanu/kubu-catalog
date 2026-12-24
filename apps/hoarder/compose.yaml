@@ -1,0 +1,33 @@
+services:
+  hoarder:
+    image: ghcr.io/hoarder-app/hoarder:0.36.0
+    restart: unless-stopped
+    environment:
+      MEILI_ADDR: http://hoarder-meilisearch:7700
+      BROWSER_WEB_URL: http://hoarder-chrome:9222
+      DATA_DIR: /data
+      HOARDER_VERSION: 0.20.0
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
+      NEXTAUTH_SECRET: ${NEXTAUTH_SECRET}
+      MEILI_MASTER_KEY: ${MEILI_MASTER_KEY}
+      NEXTAUTH_URL: ${APP_PROTOCOL:-http}://${APP_DOMAIN}
+    volumes:
+    - ${APP_DATA_DIR}/data/app:/data
+  hoarder-chrome:
+    image: ghcr.io/karakeep-app/karakeep-chrome:release
+    restart: unless-stopped
+    command:
+    - --disable-gpu
+    - --disable-dev-shm-usage
+    - --hide-scrollbars
+    - --disable-blink-features=AutomationControlled
+    - --window-size=1440,900
+  hoarder-meilisearch:
+    image: getmeili/meilisearch:v1.60
+    restart: unless-stopped
+    environment:
+      MEILI_NO_ANALYTICS: 'true'
+      MEILI_MASTER_KEY: ${MEILI_MASTER_KEY}
+      MEILI_UPGRADE_DB: 'true'
+    volumes:
+    - ${APP_DATA_DIR}/data/melli_data:/meili_data

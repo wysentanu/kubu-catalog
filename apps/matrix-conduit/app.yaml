@@ -1,0 +1,46 @@
+name: Conduit
+description: Conduit is a simple, fast and reliable chat server written in Rust
+category: social
+icon: logo.jpg
+version: 0.10.16
+arch:
+- arm64
+- amd64
+source: https://gitlab.com/famedly/conduit
+website: https://docs.conduit.rs/
+env:
+  ALLOW_FEDERATION:
+    label: Allow Federation
+    required: false
+    type: boolean
+  ALLOW_REGISTRATION:
+    label: Allow Registration
+    hint: WARNING! First user will be admin
+    required: false
+    type: boolean
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  LOG:
+    label: Loggin Level
+    hint: 'Available levels: error, warn, info, debug, trace'
+    required: false
+  MAX_REQUEST_SIZE:
+    label: Max request size
+    hint: In bytes, for example 20000000
+    required: false
+    type: number
+  TRUSTED_SERVERS:
+    label: Trusted Servers
+    hint: List of domain names
+    required: false
+  TURN_SECRET:
+    label: TURN Secret
+    required: false
+    type: password
+  TURN_URIS:
+    label: TURN URIs
+    hint: 'List of TURN server URIs turn:/turns:'
+    required: false

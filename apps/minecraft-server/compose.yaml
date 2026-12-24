@@ -1,0 +1,9 @@
+services:
+  minecraft-server:
+    image: itzg/minecraft-server:latest
+    restart: unless-stopped
+    environment:
+      EULA: 'TRUE'
+      VERSION: ${MC_VERSION:-LATEST}
+    volumes:
+    - ${APP_DATA_DIR}/data/minecraft-data:/data

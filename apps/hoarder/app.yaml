@@ -1,0 +1,36 @@
+name: Hoarder (karakeep)
+description: Self-hostable bookmark-everything app
+category: utilities
+icon: logo.jpg
+version: 0.36.0
+arch:
+- amd64
+- arm64
+source: https://github.com/hoarder-app/hoarder
+website: https://karakeep.com/
+expose:
+  service: hoarder
+  port: 3000
+  hostname: hoarder
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  MEILI_MASTER_KEY:
+    label: Meili master key
+    secret: 32
+    required: false
+  NEXTAUTH_SECRET:
+    label: Nextauth Secret
+    secret: 32
+    required: false
+  OPENAI_API_KEY:
+    label: OpenAI API Key
+    required: false

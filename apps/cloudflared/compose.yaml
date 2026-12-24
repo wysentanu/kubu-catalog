@@ -1,0 +1,10 @@
+services:
+  cloudflared:
+    image: wisdomsky/cloudflared-web:2026.12.2
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      BASIC_AUTH_USER: ${BASIC_AUTH_USER}
+      BASIC_AUTH_PASS: ${BASIC_AUTH_PASSWORD}
+    volumes:
+    - ${APP_DATA_DIR}/data/cloudflared/config:/config

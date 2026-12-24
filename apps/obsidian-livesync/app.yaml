@@ -1,0 +1,23 @@
+name: Obsidian LiveSync
+description: LiveSync couchdb backend for Obsidian
+category: utilities
+icon: logo.jpg
+version: 3.5.4
+arch:
+- arm64
+- amd64
+source: https://github.com/vrtmrz/self-hosted-livesync-server
+env:
+  CUSTOM_PORTOBSIDIAN_LIVESYNC_PORT:
+    label: CouchDB port
+    hint: Default is 5984
+    default: '5984'
+    required: false
+    type: number
+  OBSIDIAN_LIVESYNC_PASSWORD:
+    label: CouchDB password
+    required: true
+    type: password
+  OBSIDIAN_LIVESYNC_USER:
+    label: CouchDB username
+    required: true

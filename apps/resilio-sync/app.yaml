@@ -1,0 +1,13 @@
+name: Resilio
+description: Fast, reliable, and simple file sync and share solution.
+category: data
+icon: logo.jpg
+version: 3.1.2
+arch:
+- arm64
+- amd64
+source: https://github.com/bt-sync
+expose:
+  service: resilio-sync
+  port: 8888
+  hostname: resilio-sync

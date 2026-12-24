@@ -1,0 +1,9 @@
+name: Email OAuth2 Proxy
+description: OAuth Proxy for IMAP/POP/SMTP.
+category: utilities
+icon: logo.jpg
+version: 2026.01.06
+arch:
+- arm64
+- amd64
+source: https://github.com/simonrob/email-oauth2-proxy

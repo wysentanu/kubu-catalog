@@ -1,0 +1,21 @@
+name: Cloudflared
+description: Cloudflare Tunnels in a Web UI
+category: utilities
+icon: logo.jpg
+version: 2026.12.2
+arch:
+- arm64
+- amd64
+source: https://github.com/WisdomSky/Cloudflared-web
+expose:
+  service: cloudflared
+  port: 14333
+  hostname: cloudflared
+env:
+  BASIC_AUTH_PASSWORD:
+    label: Basic auth password
+    required: false
+    type: password
+  BASIC_AUTH_USER:
+    label: Basic auth username
+    required: false

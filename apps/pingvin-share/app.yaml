@@ -1,0 +1,14 @@
+name: Pingvin Share X
+description: Self-hosted file sharing platform
+category: data
+icon: logo.jpg
+version: v2.3.0
+arch:
+- arm64
+- amd64
+source: https://github.com/smp46/pingvin-share-x
+website: https://smp46.github.io/pingvin-share-x/introduction
+expose:
+  service: pingvin-share
+  port: 3000
+  hostname: pingvin-share

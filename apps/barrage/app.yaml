@@ -1,0 +1,29 @@
+name: Barrage
+description: Minimal Deluge WebUI with full mobile support
+category: utilities
+icon: logo.jpg
+version: 0.3.0
+arch:
+- arm64
+- amd64
+source: https://github.com/maulik9898/barrage
+expose:
+  service: barrage
+  port: 3000
+  hostname: barrage
+env:
+  BARRAGE_PASSWORD:
+    label: Barrage password
+    required: true
+    type: password
+  DELUGE_PASSWORD:
+    label: Deluge password
+    required: true
+  DELUGE_URL:
+    label: Deluge URL
+    hint: URL of your deluge client
+    required: true
+  NEXTAUTH_SECRET:
+    label: NEXTAUTH_SECRET
+    secret: 32
+    required: false

@@ -1,0 +1,13 @@
+name: Nitter
+description: Twitter without annoyances!
+category: social
+icon: logo.jpg
+version: latest
+arch:
+- arm64
+- amd64
+source: https://github.com/zedeus/nitter
+expose:
+  service: nitter
+  port: 8080
+  hostname: nitter

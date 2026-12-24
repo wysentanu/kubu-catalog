@@ -1,0 +1,13 @@
+name: FreshRSS
+description: 'A free, self-hostable aggregator… '
+category: utilities
+icon: logo.jpg
+version: 1.31.0
+arch:
+- arm64
+- amd64
+source: https://github.com/FreshRSS/FreshRSS
+expose:
+  service: freshrss
+  port: 80
+  hostname: freshrss

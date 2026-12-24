@@ -1,0 +1,9 @@
+services:
+  homeassistant-1:
+    image: ghcr.io/home-assistant/home-assistant:2026.12.3
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ}
+    volumes:
+    - /etc/localtime:/etc/localtime:ro
+    - ${APP_DATA_DIR}/data/config:/config

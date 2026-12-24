@@ -1,0 +1,29 @@
+name: Penpot
+description: Open-Source design & prototyping platform.
+category: utilities
+icon: logo.jpg
+version: latest
+arch:
+- arm64
+- amd64
+source: https://github.com/penpot/penpot
+website: https://penpot.app
+expose:
+  service: penpot
+  port: 8080
+  hostname: penpot
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  PENPOT_POSTGRES_PASSWORD:
+    label: Penpot postgres password.
+    secret: 32
+    required: false

@@ -1,0 +1,20 @@
+name: Crowdsec
+description: Participative security solution offering crowdsourced protection against malicious IPs and access to the most advanced real-world CTI.
+category: security
+icon: logo.jpg
+version: v1.8.3
+arch:
+- arm64
+- amd64
+source: https://github.com/crowdsecurity/crowdsec
+website: https://docs.crowdsec.net/
+expose:
+  service: crowdsec-dashboard
+  port: 3000
+  hostname: crowdsec
+env:
+  CROWDSEC_BOUNCER_API_KEY:
+    label: Bouncer API Key
+    hint: For initial start, use a random string and change it later as specified in the description!
+    required: true
+    type: password

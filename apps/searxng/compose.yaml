@@ -1,0 +1,9 @@
+services:
+  searxng:
+    image: searxng/searxng:latest
+    restart: unless-stopped
+    environment:
+      BASE_URL: ${APP_PROTOCOL:-http}://${APP_DOMAIN}/
+      SEARXNG_SECRET: ${SEARXNG_SECRET_KEY}
+    volumes:
+    - ${APP_DATA_DIR}/data:/etc/searxng

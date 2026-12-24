@@ -1,0 +1,14 @@
+name: Deluge
+description: Deluge is a lightweight, Free Software, cross-platform BitTorrent client.
+category: utilities
+icon: logo.jpg
+version: 18.04.1
+arch:
+- arm64
+- amd64
+source: https://github.com/linuxserver/docker-deluge
+website: https://www.deluge-torrent.org/
+expose:
+  service: deluge
+  port: 8112
+  hostname: deluge

@@ -1,0 +1,25 @@
+services:
+  gitea:
+    image: gitea/gitea:28.5.0
+    restart: unless-stopped
+    environment:
+      USER_UID: '1000'
+      USER_GID: '1000'
+      GITEA__database__DB_TYPE: postgres
+      GITEA__database__DB_HOST: gitea-db:5432
+      GITEA__database__DB_NAME: gitea
+      GITEA__database__DB_USER: gitea
+      GITEA__database__DB_PASSWD: gitea
+    volumes:
+    - ${APP_DATA_DIR}/data/gitea:/data
+    depends_on:
+    - gitea-db
+  gitea-db:
+    image: postgres:14
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: gitea
+      POSTGRES_PASSWORD: gitea
+      POSTGRES_DB: gitea
+    volumes:
+    - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data

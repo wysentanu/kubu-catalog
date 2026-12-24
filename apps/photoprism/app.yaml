@@ -1,0 +1,37 @@
+name: PhotoPrism
+description: AI-Powered Photos App for the Decentralized Web. We are on a mission to protect your freedom and privacy.
+category: photography
+icon: logo.jpg
+version: latest
+arch:
+- arm64
+- amd64
+source: https://github.com/photoprism/photoprism
+website: https://www.photoprism.app/
+expose:
+  service: photoprism
+  port: 2342
+  hostname: photoprism
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  DB_PASSWORD:
+    label: Photoprism DB password
+    secret: 32
+    required: false
+  DB_ROOT_PASSWORD:
+    label: Photoprism root DB password
+    secret: 32
+    required: false
+  PHOTOPRISM_ADMIN_PASSWORD:
+    label: Photoprism admin password
+    required: true
+    type: password

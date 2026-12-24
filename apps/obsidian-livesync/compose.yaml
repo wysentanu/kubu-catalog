@@ -1,0 +1,10 @@
+services:
+  obsidian-livesync:
+    image: couchdb:3.5.4
+    restart: unless-stopped
+    environment:
+      COUCHDB_USER: ${OBSIDIAN_LIVESYNC_USER}
+      COUCHDB_PASSWORD: ${OBSIDIAN_LIVESYNC_PASSWORD}
+    volumes:
+    - ${APP_DATA_DIR}/data/couchdb:/opt/couchdb/data
+    - ${APP_DATA_DIR}/data/local.ini:/opt/couchdb/etc/local.ini

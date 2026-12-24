@@ -1,0 +1,29 @@
+name: Whisparr
+description: Adult movie collection manager.
+category: media
+icon: logo.jpg
+version: latest
+arch:
+- arm64
+- amd64
+source: https://github.com/Whisparr/Whisparr
+expose:
+  service: whisparr
+  port: 6969
+  hostname: whisparr
+env:
+  WHISPARR_PGID:
+    label: GUID
+    hint: Ensure any volume directories on the host are owned by the same group you specify
+    required: false
+    type: number
+  WHISPARR_PUID:
+    label: UID
+    hint: Ensure any volume directories on the host are owned by the same user you specify
+    required: false
+    type: number
+  WHISPARR_UMASK:
+    label: UMASK
+    hint: Ability to override the default umask settings for services started within the containers
+    required: false
+    type: number

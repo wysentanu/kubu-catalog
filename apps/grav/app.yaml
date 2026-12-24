@@ -1,0 +1,14 @@
+name: Grav
+description: 'Grav is a Fast, Simple, and Flexible, file-based Web-platform. '
+category: social
+icon: logo.jpg
+version: 2.2.48
+arch:
+- arm64
+- amd64
+source: https://github.com/getgrav/grav
+website: https://getgrav.org/
+expose:
+  service: grav
+  port: 80
+  hostname: grav

@@ -1,0 +1,14 @@
+name: DokuWiki
+description: 'DokuWiki is a simple to use and highly versatile Open Source wiki software '
+category: media
+icon: logo.jpg
+version: 2024-02-06b-ls250
+arch:
+- arm64
+- amd64
+source: https://github.com/dokuwiki/dokuwiki
+website: https://www.dokuwiki.org/dokuwiki
+expose:
+  service: dokuwiki
+  port: 80
+  hostname: dokuwiki

@@ -1,0 +1,15 @@
+name: ZeroTier
+description: Easy to use zero configuration VPN.
+category: network
+icon: logo.jpg
+version: 1.14.2
+arch:
+- arm64
+- amd64
+source: https://github.com/zerotier/ZeroTierOne
+website: https://www.zerotier.com
+env:
+  NETWORK_ID:
+    label: Network ID
+    hint: Create one at https://my.zerotier.com/
+    required: true

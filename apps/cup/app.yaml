@@ -1,0 +1,14 @@
+name: Cup
+description: The easiest way to check for your container updates.
+category: utilities
+icon: logo.jpg
+version: v3.6.0
+arch:
+- arm64
+- amd64
+source: https://github.com/sergi0g/cup
+website: https://cup.sergi0g.dev/
+expose:
+  service: cup
+  port: 8000
+  hostname: cup

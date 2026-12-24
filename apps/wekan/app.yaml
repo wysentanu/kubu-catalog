@@ -1,0 +1,26 @@
+name: Wekan
+description: Open-Source, customizable, and privacy-focused kanban
+category: development
+icon: logo.jpg
+version: v13.78
+arch:
+- amd64
+source: https://github.com/wekan/wekan
+website: https://wekan.fi/
+expose:
+  service: wekan
+  port: 8080
+  hostname: wekan
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  MAIL_ADDRESS:
+    label: Email Address
+    required: true
+  MAIL_PASSWORD:
+    label: Email Password
+    required: true
+    type: password

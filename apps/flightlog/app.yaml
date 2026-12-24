@@ -1,0 +1,13 @@
+name: Flightlog
+description: Flightlog, a web application that keeps track of your personal flight history
+category: utilities
+icon: logo.jpg
+version: v2.1.15
+arch:
+- arm64
+- amd64
+source: https://github.com/perdian/flightlog/
+expose:
+  service: flightlog
+  port: 8080
+  hostname: flightlog

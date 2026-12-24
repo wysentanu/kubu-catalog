@@ -1,0 +1,32 @@
+name: Mongo Express
+description: Web-based MongoDB admin interface, written with Node.js and Express
+category: development
+icon: logo.jpg
+version: 1.0.2
+arch:
+- arm64
+- amd64
+source: https://github.com/mongo-express/mongo-express
+website: https://www.mongodb.com/
+expose:
+  service: mongo-express
+  port: 8081
+  hostname: mongo-express
+env:
+  ME_CONFIG_BASICAUTH_PASSWORD:
+    label: Mongo Express Web Password
+    required: true
+    type: password
+  ME_CONFIG_BASICAUTH_USERNAME:
+    label: Mongo Express Web Username
+    required: true
+  ME_CONFIG_MONGODB_ADMINPASSWORD:
+    label: MongoDB Admin Password
+    required: true
+    type: password
+  ME_CONFIG_MONGODB_ADMINUSERNAME:
+    label: MongoDB Admin Username
+    required: true
+  ME_CONFIG_MONGODB_SERVERIP:
+    label: MongoDB Server IP Address
+    required: true

@@ -1,0 +1,12 @@
+services:
+  syncthing:
+    image: syncthing/syncthing:2.2.0
+    restart: unless-stopped
+    hostname: ${SYNCTHING_HOSTNAME:-tipi}
+    stop_grace_period: 1m
+    environment:
+      PUID: '1000'
+      PGID: '1000'
+    volumes:
+    - ${APP_DATA_DIR}/data:/var/syncthing
+    - ${ROOT_FOLDER_HOST}/media/data/syncthing:/media/data/syncthing

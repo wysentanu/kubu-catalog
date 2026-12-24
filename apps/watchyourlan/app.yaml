@@ -1,0 +1,18 @@
+name: WatchYourLAN
+description: Lightweight network IP scanner
+category: network
+icon: logo.jpg
+version: 2.1.4
+arch:
+- arm64
+- amd64
+source: https://github.com/aceberg/WatchYourLAN
+expose:
+  service: watchyourlan
+  port: 8840
+  hostname: watchyourlan
+env:
+  WATCHYOURLAN_IFACES:
+    label: Network interfaces
+    hint: Space separated list of network interfaces to scan
+    required: true

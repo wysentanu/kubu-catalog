@@ -1,0 +1,19 @@
+name: LinkStack
+description: LinkStack is a highly customizable link sharing platform with an intuitive, easy to use user interface
+category: media
+icon: logo.jpg
+version: latest
+arch:
+- arm64
+- amd64
+source: https://github.com/LinkStackOrg/linkstack-docker
+expose:
+  service: linkstack
+  port: 80
+  hostname: linkstack
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false

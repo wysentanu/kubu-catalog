@@ -1,0 +1,14 @@
+name: MQTTX
+description: MQTT websocket browser client tool
+category: utilities
+icon: logo.jpg
+version: v1.13.3
+arch:
+- arm64
+- amd64
+source: https://github.com/emqx/MQTTX/
+website: https://mqttx.app/
+expose:
+  service: mqttx
+  port: 80
+  hostname: mqttx

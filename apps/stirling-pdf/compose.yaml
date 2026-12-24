@@ -1,0 +1,12 @@
+services:
+  stirling-pdf:
+    image: stirlingtools/stirling-pdf:3.6.2
+    restart: unless-stopped
+    privileged: true
+    environment:
+      DOCKER_ENABLE_SECURITY: ${STIRLING_PDF_DOCKER_ENABLE_SECURITY-false}
+    volumes:
+    - ${APP_DATA_DIR}/data/trainingData:/usr/share/tesseract-ocr/5/tessdata
+    - ${APP_DATA_DIR}/data/extraConfigs:/configs
+    - ${APP_DATA_DIR}/data/customFiles:/customFiles/
+    - ${APP_DATA_DIR}/data/logs:/logs/

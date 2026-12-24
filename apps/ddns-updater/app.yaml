@@ -1,0 +1,13 @@
+name: DDNS Updater
+description: Program to keep DNS A and/or AAAA records updated for multiple DNS providers.
+category: utilities
+icon: logo.jpg
+version: v2.10.0
+arch:
+- arm64
+- amd64
+source: https://github.com/qdm12/ddns-updater
+expose:
+  service: ddns-updater
+  port: 8000
+  hostname: ddns-updater

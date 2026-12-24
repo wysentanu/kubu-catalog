@@ -1,0 +1,19 @@
+name: RSSHub
+description: Everything is RSSible with RSSHub
+category: utilities
+icon: logo.jpg
+version: 2026-04-17
+arch:
+- amd64
+- arm64
+source: https://github.com/DIYgod/RSSHub
+website: https://docs.rsshub.app/
+expose:
+  service: rsshub
+  port: 1200
+  hostname: rsshub
+env:
+  ACCESS_KEY:
+    label: Access Key
+    required: false
+    type: password

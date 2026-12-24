@@ -1,0 +1,14 @@
+name: Heimdall
+description: Application Dashboard
+category: utilities
+icon: logo.jpg
+version: 2.8.8
+arch:
+- arm64
+- amd64
+source: https://github.com/linuxserver/Heimdall
+website: https://heimdall.site/
+expose:
+  service: heimdall
+  port: 80
+  hostname: heimdall

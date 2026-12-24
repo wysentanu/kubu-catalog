@@ -1,0 +1,29 @@
+name: Filestash
+description: A modern web client for SFTP, S3, FTP, WebDAV, Git, Minio, LDAP, CalDAV, CardDAV, Mysql, Backblaze
+category: utilities
+icon: logo.jpg
+version: latest
+arch:
+- arm64
+- amd64
+source: https://github.com/mickael-kerjean/filestash
+website: https://www.filestash.app/
+expose:
+  service: filestash
+  port: 8334
+  hostname: filestash
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  FILESTASH_DROPBOX_CLIENT_ID:
+    label: (Optional) Dropbox Client ID
+    required: false
+  FILESTASH_GDRIVE_CLIENT_ID:
+    label: (Optional) Google Drive Client ID
+    required: false
+  FILESTASH_GDRIVE_CLIENT_SECRET:
+    label: (Optional) Google Drive Client Secret
+    required: false

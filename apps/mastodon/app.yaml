@@ -1,0 +1,72 @@
+name: Mastodon
+description: Your self-hosted, globally interconnected microblogging community
+category: social
+icon: logo.jpg
+version: 5.0.4
+arch:
+- arm64
+- amd64
+source: https://github.com/mastodon/mastodon
+expose:
+  service: mastodon
+  port: 443
+  hostname: mastodon
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  MASTODON_ACTIVE_RECORD_ENCRYPTION_DETERMINISTIC_KEY:
+    label: Mastodon Active Record Encryption Deterministic Key
+    secret: 32
+    required: false
+  MASTODON_ACTIVE_RECORD_ENCRYPTION_KEY_DERIVATION_SALT:
+    label: Mastodon Active Record Encryption Key
+    secret: 32
+    required: false
+  MASTODON_ACTIVE_RECORD_ENCRYPTION_PRIMARY_KEY:
+    label: Mastodon Active Record Encryption Primary Key
+    secret: 32
+    required: false
+  MASTODON_LOCAL_DOMAIN:
+    label: Mastodon Local domain
+    hint: 'Could be the same of the Exposed Domain. Ex: social.example.com'
+    required: true
+  MASTODON_OTP_SECRET:
+    label: Mastodon OTP Secret
+    secret: 64
+    required: false
+  MASTODON_POSTGRES_PASSWORD:
+    label: Mastodon Postgres Password
+    secret: 32
+    required: false
+  MASTODON_REDIS_PASSWORD:
+    label: Mastodon Redis Password
+    secret: 32
+    required: false
+  MASTODON_SECRET_KEY_BASE:
+    label: Mastodon Secret Key Base
+    secret: 64
+    required: false
+  MASTODON_SMTP_FROM_ADDRESS:
+    label: SMTP From Address
+    hint: Make sure the Format is like noreply@example.com
+    required: true
+  MASTODON_SMTP_LOGIN:
+    label: SMTP Username
+    hint: Your SMTP Server User/Username
+    required: true
+  MASTODON_SMTP_PASSWORD:
+    label: SMTP Password
+    hint: Your SMTP Server Password
+    required: true
+    type: password
+  MASTODON_SMTP_PORT:
+    label: SMTP Port
+    hint: Your SMTP Port
+    required: true
+  MASTODON_SMTP_SERVER:
+    label: SMTP Host
+    hint: Your SMTP Server
+    required: true

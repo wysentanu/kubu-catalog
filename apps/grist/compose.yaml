@@ -1,0 +1,9 @@
+services:
+  grist:
+    image: gristlabs/grist:1.7.23
+    restart: unless-stopped
+    environment:
+      APP_HOME_URL: ${APP_PROTOCOL:-http}://${APP_DOMAIN}
+      GRIST_SANDBOX_FLAVOR: ${GRIST_SANDBOX_FLAVOR}
+    volumes:
+    - ${APP_DATA_DIR}/data/grist-data:/persist

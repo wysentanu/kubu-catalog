@@ -1,0 +1,33 @@
+name: Semaphore
+description: Modern UI for Ansible, Terraform, OpenTofu, Bash, Pulumi.
+category: development
+icon: logo.jpg
+version: v2.20.26
+arch:
+- arm64
+- amd64
+source: https://github.com/semaphoreui/semaphore
+website: https://semaphoreui.com
+expose:
+  service: semaphore
+  port: 3000
+  hostname: semaphore
+env:
+  SEMAPHORE_ACCESS_KEY_ENCRYPTION:
+    label: Semaphore access key encryption
+    secret: 32
+    required: false
+  SEMAPHORE_ADMIN_EMAIL:
+    label: Semaphore email
+    required: true
+  SEMAPHORE_ADMIN_NAME:
+    label: Semaphore username
+    required: true
+  SEMAPHORE_ADMIN_PASSWORD:
+    label: Semaphore password
+    required: true
+    type: password
+  SEMAPHORE_DB_PASSWORD:
+    label: Semaphore database password
+    secret: 32
+    required: false

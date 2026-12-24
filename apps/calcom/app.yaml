@@ -1,0 +1,65 @@
+name: Cal.com
+description: Scheduling infrastructure for absolutely everyone.
+category: social
+icon: logo.jpg
+version: v6.2.0
+arch:
+- amd64
+source: https://github.com/calcom/cal.com
+website: https://www.cal.diy/
+expose:
+  service: calcom
+  port: 3000
+  hostname: calcom
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  CALCOM_GOOGLE_API_CREDENTIALS:
+    label: Google API Credentials in JSON form. Used for the Google Calendar integration. See https://github.com/calcom/cal.com?tab=readme-ov-file#obtaining-the-google-api-credentials
+    required: false
+  CALCOM_NEXTAUTH_SECRET:
+    label: Next.js Auth secret. Generate one with `openssl rand -base64 32`
+    required: true
+    type: password
+  CALCOM_POSTGRES_PASSWORD:
+    label: Cal.com database password
+    secret: 32
+    required: false
+  CALENDSO_ENCRYPTION_KEY:
+    label: Random string
+    secret: 32
+    required: false
+  EMAIL_FROM:
+    label: 'Configures the global From: header whilst sending emails.'
+    required: true
+  EMAIL_SERVER_HOST:
+    label: Email server host (SMTP)
+    required: true
+  EMAIL_SERVER_PASSWORD:
+    label: Email server password (SMTP)
+    required: true
+    type: password
+  EMAIL_SERVER_PORT:
+    label: Email server port (SMTP)
+    required: true
+    type: number
+  EMAIL_SERVER_USER:
+    label: Email server username (SMTP)
+    required: true
+  MS_GRAPH_CLIENT_ID:
+    label: MS Graph Client ID. Used for the Office 365 / Outlook.com Calendar integration
+    required: false
+  MS_GRAPH_CLIENT_SECRET:
+    label: MS Graph Client Secret. Used for the Office 365 / Outlook.com Calendar integration
+    required: false
+    type: password
+  ZOOM_CLIENT_ID:
+    label: Zoom Client ID. Used for the Zoom integration
+    required: false
+  ZOOM_CLIENT_SECRET:
+    label: Zoom Client Secret. Used for the Zoom integration
+    required: false
+    type: password

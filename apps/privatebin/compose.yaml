@@ -1,0 +1,6 @@
+services:
+  privatebin:
+    image: privatebin/nginx-fpm-alpine:2.1.1
+    restart: unless-stopped
+    volumes:
+    - ${APP_DATA_DIR}/data:/srv/data

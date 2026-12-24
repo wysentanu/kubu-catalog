@@ -1,0 +1,10 @@
+services:
+  octobot:
+    image: drakkarsoftware/octobot:2.1.13
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ}
+    volumes:
+    - ${APP_DATA_DIR}/data/user:/octobot/user
+    - ${APP_DATA_DIR}/data/tentacles:/octobot/tentacles
+    - ${APP_DATA_DIR}/data/logs:/octobot/logs

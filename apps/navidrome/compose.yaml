@@ -1,0 +1,11 @@
+services:
+  navidrome:
+    image: deluan/navidrome:0.65.0
+    restart: unless-stopped
+    environment:
+      ND_SCANSCHEDULE: 1h
+      ND_LOGLEVEL: info
+      ND_SESSIONTIMEOUT: 24h
+    volumes:
+    - ${APP_DATA_DIR}/navidrome/data:/data
+    - ${ROOT_FOLDER_HOST}/media/data/music:/music:ro

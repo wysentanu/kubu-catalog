@@ -1,0 +1,29 @@
+name: SearXNG
+description: Privacy-respecting, hackable metasearch engine
+category: social
+icon: logo.jpg
+version: latest
+arch:
+- arm64
+- amd64
+source: https://github.com/searxng/searxng
+website: https://docs.searxng.org/
+expose:
+  service: searxng
+  port: 8080
+  hostname: searxng
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  SEARXNG_SECRET_KEY:
+    label: SearXNG Secret Key
+    secret: 32
+    required: false

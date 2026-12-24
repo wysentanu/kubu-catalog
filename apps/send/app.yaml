@@ -1,0 +1,23 @@
+name: Send
+description: Simple, private file sharing. https://send.vis.ee/
+category: utilities
+icon: logo.jpg
+version: latest
+arch:
+- amd64
+source: https://gitlab.com/timvisee/send
+expose:
+  service: send
+  port: 1443
+  hostname: send
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false

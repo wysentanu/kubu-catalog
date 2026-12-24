@@ -1,0 +1,42 @@
+name: NocoDB
+description: Open Source Airtable Alternative
+category: utilities
+icon: logo.jpg
+version: 2026.12.0
+arch:
+- arm64
+- amd64
+source: https://github.com/nocodb/nocodb
+website: https://nocodb.com/
+expose:
+  service: nocodb
+  port: 8080
+  hostname: nocodb
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  NOCODB_DB_PASSWORD:
+    label: NOCODB_DB_PASSWORD
+    secret: 32
+    required: false
+  NOCODB_JWT_SECRET:
+    label: NOCODB_JWT_SECRET
+    secret: 32
+    required: false
+  NOCODB_REDIS_PASSWORD:
+    label: REDIS_PASSWORD
+    secret: 32
+    required: false
+  NOCODB_TABLE_ROWS:
+    label: Choos the number of rows to display in a table.
+    hint: Leave empty for default 25
+    required: false
+    type: number

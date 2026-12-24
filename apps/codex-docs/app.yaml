@@ -1,0 +1,25 @@
+name: CodeX.docs
+description: Free Docs app powered by Editor.js ecosystem.
+category: media
+icon: logo.jpg
+version: v2.3
+arch:
+- amd64
+source: https://github.com/codex-team/codex.docs
+expose:
+  service: codex-docs
+  port: 3000
+  hostname: codex-docs
+env:
+  CODEX_AUTH_PASSWORD:
+    label: Auth Password
+    required: true
+    type: password
+  CODEX_AUTH_SECRET:
+    label: CODEX_AUTH_SECRET
+    secret: 32
+    required: false
+  CODEX_DB_PASSWORD:
+    label: CODEX_DB_PASSWORD
+    secret: 32
+    required: false

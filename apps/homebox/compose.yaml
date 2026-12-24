@@ -1,0 +1,13 @@
+services:
+  homebox:
+    image: ghcr.io/sysadminsmedia/homebox:0.27.1-rootless
+    restart: unless-stopped
+    user: 1000:1000
+    environment:
+      HBOX_LOG_LEVEL: info
+      HBOX_LOG_FORMAT: text
+      HBOX_WEB_MAX_UPLOAD_SIZE: '10'
+      HBOX_OPTIONS_ALLOW_REGISTRATION: ${HBOX_OPTIONS_ALLOW_REGISTRATION}
+      HBOX_AUTH_API_KEY_PEPPER: ${HBOX_AUTH_API_KEY_PEPPER}
+    volumes:
+    - ${APP_DATA_DIR}/data/homebox-data:/data/

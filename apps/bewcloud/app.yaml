@@ -1,0 +1,54 @@
+name: bewCloud
+description: The Simple Web Cloud Solution.
+category: data
+icon: logo.jpg
+version: v1.9.2
+arch:
+- arm64
+- amd64
+source: https://github.com/bewcloud/bewcloud
+website: https://bewcloud.com
+expose:
+  service: bewcloud
+  port: 8053
+  hostname: bewcloud
+env:
+  ALLOW_SIGNUPS:
+    label: Allow new registrations
+    hint: Even if disabled, the first signup will work and become an admin.
+    default: 'false'
+    required: false
+    type: boolean
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  BREVO_API_KEY:
+    label: Brevo API key
+    hint: Used to send verification emails upon signup. More info at https://developers.brevo.com/docs/getting-started#using-your-api-key-to-authenticate.
+    required: false
+    type: password
+  DB_PASSWORD:
+    label: Database password
+    secret: 32
+    required: false
+  ENABLE_EMAIL:
+    label: Enable email verification for new signups
+    hint: You'll need a Brevo API key for this. See below.
+    default: 'false'
+    required: false
+    type: boolean
+  JWT_SECRET:
+    label: JWT secret
+    secret: 64
+    required: false
+  PASSWORD_SALT:
+    label: Password salt
+    secret: 32
+    required: false

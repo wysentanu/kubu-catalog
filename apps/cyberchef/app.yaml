@@ -1,0 +1,13 @@
+name: CyberChef
+description: The Cyber Swiss Army Knife
+category: utilities
+icon: logo.jpg
+version: 11.7.0
+arch:
+- arm64
+- amd64
+source: https://github.com/gchq/CyberChef
+expose:
+  service: cyberchef
+  port: 8080
+  hostname: cyberchef

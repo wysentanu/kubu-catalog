@@ -1,0 +1,25 @@
+name: Duck DNS
+description: Duck DNS is a free Dynamic DNS service
+category: network
+icon: logo.jpg
+version: b14c520a-ls8
+arch:
+- arm64
+- amd64
+source: https://github.com/linuxserver/docker-duckdns
+website: https://docs.linuxserver.io/images/docker-duckdns/
+env:
+  DUCKDNS_ENABLE_LOG_FILE:
+    label: Enable logging
+    required: false
+    type: boolean
+  DUCKDNS_SUBDOMAINS:
+    label: Subdomains (comma separated). E.g. `mydomain1,mydomain2`.
+    required: true
+  DUCKDNS_TOKEN:
+    label: DuckDNS Token
+    required: true
+    type: password
+  DUCKDNS_UPDATE_IP:
+    label: Update IP (blank, ipv4, ipv6 or both). Setting this value uses external Cloudflare whoami service. Omitting the field uses DuckDNS for detection and only supports IPv4.
+    required: false

@@ -1,0 +1,19 @@
+name: Grav V2
+description: Fast, Simple, and Flexible, file-based Web-platform.
+category: social
+icon: logo.jpg
+version: 2.2.48
+arch:
+- arm64
+- amd64
+source: https://github.com/getgrav/grav
+website: https://getgrav.org/
+expose:
+  service: grav-2
+  port: 80
+  hostname: grav-2
+env:
+  APP_PORT:
+    label: App Port
+    default: '18161'
+    required: false

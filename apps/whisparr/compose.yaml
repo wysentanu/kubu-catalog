@@ -1,0 +1,21 @@
+services:
+  whisparr:
+    image: ghcr.io/hotio/whisparr:latest
+    restart: unless-stopped
+    hostname: ${APP_ID}
+    environment:
+      PUID: ${WHISPARR_PUID-1000}
+      PGID: ${WHISPARR_PGID-1000}
+      UMASK: ${WHISPARR_UMASK-002}
+      TZ: ${TZ}
+    volumes:
+    - /etc/localtime:/etc/localtime:ro
+    - /etc/timezone:/etc/timezone:ro
+    - ${APP_DATA_DIR}/data:/config
+    - ${ROOT_FOLDER_HOST}/media:/media
+    healthcheck:
+      test: timeout 5s bash -c ':> /dev/tcp/127.0.0.1/6969' || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s

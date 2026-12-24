@@ -1,0 +1,14 @@
+name: Sonarr
+description: TV show manager for Usenet and BitTorrent
+category: media
+icon: logo.jpg
+version: 4.0.20
+arch:
+- arm64
+- amd64
+source: https://github.com/Sonarr/Sonarr
+website: https://sonarr.tv/
+expose:
+  service: sonarr
+  port: 8989
+  hostname: sonarr

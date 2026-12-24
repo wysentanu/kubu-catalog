@@ -1,0 +1,33 @@
+name: Vikunja
+description: The Todo-app to organize your life.
+category: utilities
+icon: logo.jpg
+version: 2.9.1
+arch:
+- arm64
+- amd64
+source: https://github.com/go-vikunja/vikunja
+website: https://vikunja.io
+expose:
+  service: vikunja
+  port: 3456
+  hostname: vikunja
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  VIKUNJA_DB_PASSWORD:
+    label: Vikunja database password
+    secret: 32
+    required: false
+  VIKUNJA_SERVICE_SECRET:
+    label: Vikunja secret
+    secret: 32
+    required: false

@@ -1,0 +1,18 @@
+name: Adguard
+description: World's most advanced adblocker!
+category: network
+icon: logo.jpg
+version: v1.0.3
+arch:
+- arm64
+- amd64
+source: https://github.com/AdguardTeam/AdGuardHome
+website: https://adguard-dns.io/kb/fr/adguard-home/getting-started/
+expose:
+  service: adguard
+  port: 80
+  hostname: adguard
+env:
+  NETWORK_INTERFACE:
+    label: 'Network Interface (default: 0.0.0.0)'
+    required: false

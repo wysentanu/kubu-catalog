@@ -1,0 +1,40 @@
+name: Invoice Ninja
+description: Invoices, Expenses and Tasks built with Laravel, Flutter and React.
+category: finance
+icon: logo.jpg
+version: '5.14'
+arch:
+- arm64
+- amd64
+source: https://github.com/invoiceninja/invoiceninja
+website: https://invoiceninja.com/
+expose:
+  service: invoice-ninja-web
+  port: 80
+  hostname: invoice-ninja
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  INVOICE_NINJA_APP_KEY:
+    label: Encryption key - used for encryption / decryption of some datapoints within the application. Backup this key in a secure location. (cf. Installation Notice in Readme)
+    required: true
+    type: password
+  INVOICE_NINJA_BDD_PASSWORD:
+    label: MySQL Password
+    secret: 32
+    required: false
+  INVOICE_NINJA_USER_MAIL:
+    label: Invoice Ninja User Mail
+    required: true
+  INVOICE_NINJA_USER_PASSWORD:
+    label: Invoice Ninja User Password
+    required: true
+    type: password

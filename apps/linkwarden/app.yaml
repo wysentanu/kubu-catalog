@@ -1,0 +1,39 @@
+name: Linkwarden
+description: A self-hosted, open-source collaborative bookmark manager
+category: data
+icon: logo.jpg
+version: v2.17.0
+arch:
+- arm64
+- amd64
+source: https://github.com/linkwarden/linkwarden
+website: https://docs.linkwarden.app/
+expose:
+  service: linkwarden
+  port: 3000
+  hostname: linkwarden
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  LINKWARDEN_DB_PASSWORD:
+    label: Linkwarden DB Password
+    secret: 32
+    required: false
+  LINKWARDEN_NEXTAUTH_SECRET:
+    label: Linkwarden Nextauth Secret
+    secret: 32
+    required: false
+  LINKWARDEN_NEXT_PUBLIC_DISABLE_REGISTRATION:
+    label: Disable Registration
+    hint: Needed for at least one user. If on registration will be disabled.
+    default: 'false'
+    required: false
+    type: boolean

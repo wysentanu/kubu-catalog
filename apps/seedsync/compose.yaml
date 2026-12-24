@@ -1,0 +1,10 @@
+services:
+  seedsync:
+    image: ipsingh06/seedsync:0.8.6
+    restart: unless-stopped
+    user: ${SEEDSYNC_PUID:-1000}:${SEEDSYNC_PGID:-1000}
+    environment:
+      TZ: ${TZ}
+    volumes:
+    - ${APP_DATA_DIR}/data/config:/config
+    - ${ROOT_FOLDER_HOST}/media/torrents/complete:/downloads

@@ -1,0 +1,28 @@
+name: Logto
+description: 'Logto is a cost-effective open-source alternative to Auth0. '
+category: security
+icon: logo.jpg
+version: 1.47.0
+arch:
+- arm64
+- amd64
+source: https://github.com/logto-io/logto
+website: https://logto.io/
+expose:
+  service: logto
+  port: 3001
+  hostname: logto
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  LOGTO_ADMIN_URL:
+    label: Logto Admin Console URL URL
+    hint: 'Example: admin.example.com'
+    required: true
+  LOGTO_DB_PASSWORD:
+    label: Database Password
+    secret: 32
+    required: false

@@ -1,0 +1,14 @@
+name: Mind
+description: A simple self hosted reminder platform that uses push to send notifications to your device.
+category: utilities
+icon: logo.jpg
+version: v1.5.4
+arch:
+- arm64
+- amd64
+source: https://github.com/Casvt/MIND
+website: https://casvt.github.io/MIND/
+expose:
+  service: mind
+  port: 8080
+  hostname: mind

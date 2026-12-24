@@ -1,0 +1,14 @@
+name: Ollama - Nvidia
+description: LLMs inference server with OpenAI compatible API
+category: ai
+icon: logo.jpg
+version: 0.40.22
+arch:
+- arm64
+- amd64
+source: https://github.com/ollama/ollama
+website: https://ollama.com
+expose:
+  service: ollama-nvidia
+  port: 11434
+  hostname: ollama-nvidia

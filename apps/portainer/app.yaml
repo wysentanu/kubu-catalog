@@ -1,0 +1,14 @@
+name: Portainer
+description: Making Docker and Kubernetes management easy.
+category: utilities
+icon: logo.jpg
+version: 2.45.6
+arch:
+- arm64
+- amd64
+source: https://github.com/portainer/portainer
+website: https://www.portainer.io
+expose:
+  service: portainer
+  port: 9443
+  hostname: portainer

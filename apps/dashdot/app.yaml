@@ -1,0 +1,14 @@
+name: Dash.
+description: A simple, modern server dashboard, primarily used by smaller private server
+category: utilities
+icon: logo.jpg
+version: 6.3.4
+arch:
+- arm64
+- amd64
+source: https://github.com/MauriceNino/dashdot
+website: https://getdashdot.com/
+expose:
+  service: dashdot
+  port: 3001
+  hostname: dashdot

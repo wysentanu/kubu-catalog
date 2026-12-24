@@ -1,0 +1,14 @@
+name: EMQX Open Source
+description: Scalable open-source MQTT broker.
+category: utilities
+icon: logo.jpg
+version: 6.3.3
+arch:
+- arm64
+- amd64
+source: https://github.com/emqx/emqx
+website: https://www.emqx.com/
+expose:
+  service: emqx
+  port: 18083
+  hostname: emqx

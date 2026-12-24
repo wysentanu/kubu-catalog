@@ -1,0 +1,14 @@
+name: Baïkal
+description: Calendar + Contacts server
+category: data
+icon: logo.jpg
+version: 0.13.1
+arch:
+- arm64
+- amd64
+source: https://github.com/aalmenar/baikal-docker
+website: https://sabre.io/baikal/
+expose:
+  service: baikal
+  port: 80
+  hostname: baikal

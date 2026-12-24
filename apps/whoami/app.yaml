@@ -1,0 +1,13 @@
+name: Whoami
+description: Tiny Go server that prints os information and HTTP request to output.
+category: utilities
+icon: logo.jpg
+version: v1.12.0
+arch:
+- arm64
+- amd64
+source: https://github.com/traefik/whoami
+expose:
+  service: whoami
+  port: 8382
+  hostname: whoami

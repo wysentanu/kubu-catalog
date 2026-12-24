@@ -1,0 +1,26 @@
+name: Haven
+description: Self-hostable private blogging.
+category: social
+icon: logo.jpg
+version: latest
+arch:
+- amd64
+- arm64
+source: https://github.com/havenweb/haven
+website: https://havenweb.org
+expose:
+  service: haven
+  port: 3000
+  hostname: haven
+env:
+  HAVEN_DB_PASSWORD:
+    label: Haven DB password
+    secret: 32
+    required: false
+  HAVEN_USER_EMAIL:
+    label: Haven Email
+    required: true
+  HAVEN_USER_PASSWORD:
+    label: Haven Password
+    required: true
+    type: password

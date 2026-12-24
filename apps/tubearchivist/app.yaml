@@ -1,0 +1,31 @@
+name: Tube Archivist
+description: Your self-hosted YouTube media server
+category: media
+icon: logo.jpg
+version: v0.6.1
+arch:
+- arm64
+- amd64
+source: https://github.com/tubearchivist/tubearchivist
+website: https://www.tubearchivist.com/
+expose:
+  service: tubearchivist
+  port: 8000
+  hostname: tubearchivist
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  ELASTIC_PASSWORD:
+    label: Elasticsearch Password
+    secret: 3
+    required: false
+  TA_PASSWORD:
+    label: Tube Archivist Password
+    required: true
+    type: password
+  TA_USER:
+    label: Tube Archivist Username
+    required: true

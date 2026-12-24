@@ -1,0 +1,14 @@
+name: Trilium
+description: An open-source, self-hosted Notion alterative
+category: utilities
+icon: logo.jpg
+version: v0.108.1
+arch:
+- arm64
+- amd64
+source: https://github.com/TriliumNext/Trilium
+website: https://triliumnotes.org/
+expose:
+  service: trilium
+  port: 8080
+  hostname: trilium

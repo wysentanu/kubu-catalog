@@ -1,0 +1,9 @@
+services:
+  filebrowser-quantum:
+    image: ghcr.io/gtsteffaniak/filebrowser:2.1-stable
+    volumes:
+    - ${ROOT_FOLDER_HOST}/media:/runtipi/media
+    - ${ROOT_FOLDER_HOST}/app-data:/runtipi/app-data
+    - ${ROOT_FOLDER_HOST}/user-config:/runtipi/user-config
+    - ${APP_DATA_DIR}/data:/home/filebrowser/data
+    restart: unless-stopped

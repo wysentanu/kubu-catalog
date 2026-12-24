@@ -1,0 +1,13 @@
+name: Jellyfin Vue (Beta)
+description: A modern web client for Jellyfin based on Vue
+category: media
+icon: logo.jpg
+version: unstable
+arch:
+- arm64
+- amd64
+source: https://github.com/jellyfin/jellyfin-vue
+expose:
+  service: jellyfin-vue
+  port: 80
+  hostname: jellyfin-vue

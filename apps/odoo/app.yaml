@@ -1,0 +1,19 @@
+name: Odoo
+description: Open-source business management software with modular applications for streamlined operations.
+category: utilities
+icon: logo.jpg
+version: '20'
+arch:
+- arm64
+- amd64
+source: https://github.com/odoo/odoo
+website: https://www.odoo.com/
+expose:
+  service: odoo
+  port: 8069
+  hostname: odoo
+env:
+  ODOO_POSTGRES_PASSWORD:
+    label: odoo postgres password.
+    secret: 32
+    required: false

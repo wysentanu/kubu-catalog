@@ -1,0 +1,21 @@
+name: Spacedrive
+description: Cross-platform file explorer
+category: utilities
+icon: logo.jpg
+version: 0.4.2
+arch:
+- amd64
+source: https://github.com/spacedriveapp/spacedrive
+website: https://spacedrive.com/
+expose:
+  service: spacedrive
+  port: 8080
+  hostname: spacedrive
+env:
+  SD_AUTH_PASSWORD:
+    label: Spacedrive Password
+    required: true
+    type: password
+  SD_AUTH_USER:
+    label: Spacedrive Username
+    required: true

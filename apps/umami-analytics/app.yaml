@@ -1,0 +1,23 @@
+name: Umami Analytics
+description: Umami is a simple, fast, privacy-focused alternative to Google Analytics.
+category: utilities
+icon: logo.jpg
+version: 3.5.1
+arch:
+- arm64
+- amd64
+source: https://github.com/umami-software/umami
+website: https://umami.is
+expose:
+  service: umami-analytics
+  port: 3000
+  hostname: umami-analytics
+env:
+  UMAMI_ANALYTICS_APP_SECRET:
+    label: Umami analytics app secret
+    secret: 32
+    required: false
+  UMAMI_ANALYTICS_DB_PASSWORD:
+    label: Umami analytics database password
+    secret: 32
+    required: false

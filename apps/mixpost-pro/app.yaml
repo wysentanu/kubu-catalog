@@ -1,0 +1,40 @@
+name: Mixpost Pro
+description: 'Self-hosted social media management. Schedule and organize your social content. '
+category: social
+icon: logo.jpg
+version: latest
+arch:
+- arm64
+- amd64
+source: https://github.com/inovector/mixpost
+website: https://mixpost.app/
+expose:
+  service: mixpost-pro
+  port: 80
+  hostname: mixpost-pro
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  MIXPOST_APP_KEY:
+    label: Application key
+    secret: 32
+    required: false
+  MIXPOST_LICENSE_KEY:
+    label: Mixpost Pro License key
+    required: true
+  MIXPOST_MYSQL_PASSWORD:
+    label: Mixpost SQL Password
+    secret: 32
+    required: false
+  MIXPOST_REDIS_PASSWORD:
+    label: Mixpost Redis Password
+    secret: 32
+    required: false

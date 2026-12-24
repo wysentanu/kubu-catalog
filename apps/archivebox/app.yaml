@@ -1,0 +1,22 @@
+name: ArchiveBox
+description: Open source self-hosted web archiving.
+category: media
+icon: logo.jpg
+version: 0.9.77
+arch:
+- arm64
+- amd64
+source: https://github.com/ArchiveBox/ArchiveBox
+website: https://archivebox.io
+expose:
+  service: archivebox
+  port: 8015
+  hostname: archivebox
+env:
+  ARCHIVEBOX_PASSWORD:
+    label: ArchiveBox Password
+    required: true
+    type: password
+  ARCHIVEBOX_USERNAME:
+    label: ArchiveBox Username
+    required: true

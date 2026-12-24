@@ -1,0 +1,45 @@
+name: Flowise AI
+description: Build LLM Apps Easily
+category: ai
+icon: logo.jpg
+version: 3.1.4
+arch:
+- arm64
+- amd64
+source: https://github.com/FlowiseAI/Flowise
+website: https://flowiseai.com/
+expose:
+  service: flowise
+  port: 8009
+  hostname: flowise
+env:
+  DISABLE_FLOWISE_TELEMETRY:
+    label: Disable Flowise telemetry
+    required: false
+    type: boolean
+  FLOWISE_PASSWORD:
+    label: Flowise Password
+    required: true
+    type: password
+  FLOWISE_SECRETKEY_OVERWRITE:
+    label: Flowise Secret
+    secret: 16
+    required: false
+  FLOWISE_USERNAME:
+    label: Flowise Username
+    required: true
+  LANGCHAIN_API_KEY:
+    label: (Optional) Langchain API Key
+    required: false
+    type: password
+  LANGCHAIN_ENDPOINT:
+    label: (Optional) Langchain Endpoint
+    hint: URL of your langhchain endpoint
+    required: false
+  LANGCHAIN_PROJECT:
+    label: (Optional) Langchain Project
+    required: false
+  LANGCHAIN_TRACING_V2:
+    label: Enable Langchain Tracing v2
+    required: false
+    type: boolean

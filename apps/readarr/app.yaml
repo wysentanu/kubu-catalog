@@ -1,0 +1,13 @@
+name: Readarr
+description: Book Manager and Automation (Sonarr for Ebooks)
+category: books
+icon: logo.jpg
+version: 0.4.19
+arch:
+- arm64
+- amd64
+source: https://github.com/Readarr/Readarr
+expose:
+  service: readarr
+  port: 8787
+  hostname: readarr

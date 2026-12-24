@@ -1,0 +1,8 @@
+services:
+  prowlarr:
+    image: ghcr.io/linuxserver/prowlarr:3.2.1
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ}
+    volumes:
+    - ${APP_DATA_DIR}/data/config:/config

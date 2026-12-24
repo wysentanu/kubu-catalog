@@ -1,0 +1,14 @@
+name: Kiwix Server
+description: Kiwix Server is a web server for hosting .zim files
+category: media
+icon: logo.jpg
+version: 3.7.0-2
+arch:
+- arm64
+- amd64
+source: https://github.com/kiwix/kiwix-tools/
+website: https://kiwix.org/
+expose:
+  service: kiwix-serve
+  port: 8080
+  hostname: kiwix-serve

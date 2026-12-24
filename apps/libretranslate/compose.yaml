@@ -1,0 +1,4 @@
+services:
+  libretranslate:
+    image: libretranslate/libretranslate:v1.11.0
+    restart: unless-stopped

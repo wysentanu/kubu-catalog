@@ -1,0 +1,31 @@
+name: Dozzle
+description: Dozzle is a small web based app to monitor Docker logs
+category: development
+icon: logo.jpg
+version: v11.6.4
+arch:
+- arm64
+- amd64
+source: https://github.com/amir20/dozzle
+website: https://dozzle.dev/
+expose:
+  service: dozzle
+  port: 8080
+  hostname: dozzle
+env:
+  DOZZLE_AUTH_PROVIDER:
+    label: Auth Provider
+    hint: '''Use none'' for no authentication or ''simple'' for username ''admin'' and password ''password''. To change credentials, consult the instructions on the app description.'
+    default: none
+    required: true
+  DOZZLE_ENABLE_ACTIONS:
+    label: Enable Actions
+    hint: Dozzle now supports Container Actions, which allows you to start, stop and restart container from within the UI in the dropdown menu.
+    default: 'true'
+    required: false
+    type: boolean
+  DOZZLE_NO_ANALYTICS:
+    label: Disable Google Analytics
+    default: 'true'
+    required: false
+    type: boolean

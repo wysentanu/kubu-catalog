@@ -1,0 +1,10 @@
+services:
+  grocy:
+    image: lscr.io/linuxserver/grocy:4.8.0
+    restart: unless-stopped
+    environment:
+      PUID: '1000'
+      PGID: '1000'
+      TZ: ${TZ}
+    volumes:
+    - ${APP_DATA_DIR}/data:/config

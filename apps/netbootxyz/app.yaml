@@ -1,0 +1,14 @@
+name: Netboot.xyz
+description: Your favorite operating systems in one place.
+category: utilities
+icon: logo.jpg
+version: 0.7.6
+arch:
+- arm64
+- amd64
+source: https://github.com/netbootxyz/netboot.xyz
+website: https://netboot.xyz/
+expose:
+  service: netbootxyz
+  port: 3000
+  hostname: netbootxyz

@@ -1,0 +1,9 @@
+name: Monero Daemon
+description: Monero is a private, decentralized cryptocurrency that keeps your finances confidential and secure.
+category: finance
+icon: logo.jpg
+version: 0.18.3.4
+arch:
+- arm64
+- amd64
+source: https://github.com/sethforprivacy/simple-monerod-docker

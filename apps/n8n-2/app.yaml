@@ -1,0 +1,33 @@
+name: n8n
+description: Workflow Automation Tool. Alternative to Zapier
+category: automation
+icon: logo.jpg
+version: 2.50.18
+arch:
+- arm64
+- amd64
+source: https://github.com/n8n-io/n8n
+website: https://n8n.io/
+expose:
+  service: n8n-2
+  port: 5678
+  hostname: n8n-2
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  N8N_DB_PASSWORD:
+    label: Database Password
+    secret: 32
+    required: false
+  N8N_NR_DB_PASSWORD:
+    label: Database Non Root Password
+    secret: 32
+    required: false

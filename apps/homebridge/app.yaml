@@ -1,0 +1,14 @@
+name: Home Bridge
+description: 'HomeKit support for the impatient.  '
+category: automation
+icon: logo.jpg
+version: 2024-05-02
+arch:
+- arm64
+- amd64
+source: https://github.com/homebridge/homebridge
+website: https://homebridge.io/
+expose:
+  service: homebridge
+  port: 8581
+  hostname: homebridge

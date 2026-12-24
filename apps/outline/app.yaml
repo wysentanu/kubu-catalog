@@ -1,0 +1,51 @@
+name: Outline
+description: A home for all your docs
+category: utilities
+icon: logo.jpg
+version: 1.13.0
+arch:
+- arm64
+- amd64
+source: https://github.com/outline/outline
+website: https://getoutline.com
+expose:
+  service: outline-nginx
+  port: 80
+  hostname: outline
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  OUTLINE_OIDC_CLID:
+    label: OIDC client ID
+    secret: 32
+    required: false
+  OUTLINE_OIDC_CLKEY:
+    label: OIDC client secret
+    secret: 32
+    required: false
+  OUTLINE_OIDC_SECRET:
+    label: OIDC secret
+    secret: 32
+    required: false
+  OUTLINE_PASSWORD:
+    label: Password
+    required: true
+    type: password
+  OUTLINE_PG_PASSWORD:
+    label: Database password
+    secret: 32
+    required: false
+  OUTLINE_SECRET_KEY:
+    label: Outline secret key
+    secret: 64
+    required: false
+  OUTLINE_USER:
+    label: Username
+    required: true
+  OUTLINE_UTILS_SECRET:
+    label: Outline utils secret
+    secret: 32
+    required: false

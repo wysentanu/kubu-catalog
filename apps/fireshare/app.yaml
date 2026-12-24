@@ -1,0 +1,26 @@
+name: Fireshare
+description: Self host your media and share with unique links
+category: gaming
+icon: logo.jpg
+version: 1.10.2
+arch:
+- arm64
+- amd64
+source: https://github.com/fireshare-app/fireshare
+website: https://fireshare.net/
+expose:
+  service: fireshare
+  port: 80
+  hostname: fireshare
+env:
+  FIRESHARE_PASSWORD:
+    label: Fireshare password
+    required: true
+    type: password
+  FIRESHARE_SECRET_KEY:
+    label: FIRESHARE_SECRET_KEY
+    secret: 32
+    required: false
+  FIRESHARE_USERNAME:
+    label: Fireshare username
+    required: true

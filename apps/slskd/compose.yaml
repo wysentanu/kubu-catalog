@@ -1,0 +1,17 @@
+services:
+  slskd:
+    image: slskd/slskd:0.26.2
+    restart: unless-stopped
+    environment:
+      SLSKD_WEB_USER: ${SLSKD_WEB_USER}
+      SLSKD_WEB_PASSWORD: ${SLSKD_WEB_PASSWORD}
+      SLSKD_USER: ${SLSKD_USER}
+      SLSKD_PASSWORD: ${SLSKD_PASSWORD}
+      SLSKD_REMOTE_CONFIGURATION: ${SLSKD_REMOTE_CONFIGURATION}
+      SLSKD_CONFIG: /app/data/slskd.yml
+      SLSKD_SHARED_DIR: /shared
+    volumes:
+    - ${APP_DATA_DIR}:/app
+    - ${ROOT_FOLDER_HOST}/media/downloads/complete:/downloads
+    - ${ROOT_FOLDER_HOST}/media/downloads/incomplete:/incomplete
+    - ${ROOT_FOLDER_HOST}/media/:/shared

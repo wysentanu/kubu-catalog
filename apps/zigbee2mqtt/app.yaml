@@ -1,0 +1,19 @@
+name: Zigbee2MQTT
+description: Zigbee to MQTT bridge
+category: utilities
+icon: logo.jpg
+version: 2.14.4
+arch:
+- arm64
+- amd64
+source: https://github.com/Koenkk/zigbee2mqtt
+website: https://www.zigbee2mqtt.io/
+expose:
+  service: zigbee2mqtt
+  port: 8080
+  hostname: zigbee2mqtt
+env:
+  Z2M_DEVICE:
+    label: zigbee device path
+    hint: /dev/ttyUSB0
+    required: true

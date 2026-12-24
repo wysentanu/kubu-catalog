@@ -1,0 +1,14 @@
+name: PairDrop
+description: Local file sharing in your browser. Inspired by Apple's AirDrop
+category: media
+icon: logo.jpg
+version: 1.11.3
+arch:
+- arm64
+- amd64
+source: https://github.com/schlagmichdoch/PairDrop
+website: https://pairdrop.net/
+expose:
+  service: pairdrop
+  port: 3000
+  hostname: pairdrop

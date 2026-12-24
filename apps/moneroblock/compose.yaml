@@ -1,0 +1,7 @@
+services:
+  moneroblock:
+    image: sethsimmons/moneroblock:v0.1.2
+    restart: unless-stopped
+    command:
+    - --daemon
+    - ${DAEMON_ADDRESS:-node.sethforprivacy.com:18089}

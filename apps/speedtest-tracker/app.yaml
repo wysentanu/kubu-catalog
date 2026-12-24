@@ -1,0 +1,34 @@
+name: Speedtest Tracker
+description: Internet performance tracking application.
+category: utilities
+icon: logo.jpg
+version: 1.15.3
+arch:
+- arm64
+- amd64
+source: https://github.com/alexjustesen/speedtest-tracker
+website: https://docs.speedtest-tracker.dev/
+expose:
+  service: speedtest-tracker
+  port: 80
+  hostname: speedtest-tracker
+env:
+  SPEEDTEST_APP_KEY:
+    label: Application Key
+    hint: Generate an app key at https://speedtest-tracker.dev/
+    default: ''
+    required: true
+  SPEEDTEST_SCHEDULE:
+    label: Speedtest Schedule (cron format)
+    hint: https://crontab.guru is a good resource
+    default: 30 * * * *
+    required: false
+  SPEEDTEST_SERVERS:
+    label: Speedtest Servers (comma-separated IDs)
+    hint: Convenient-to-you speedtest servers may be found at https://speedtest.net/speedtest-servers-static.php
+    default: ''
+    required: false
+  SPEEDTEST_TRACKER_DB_PASSWORD:
+    label: SPEEDTEST_TRACKER_DB_PASSWORD
+    secret: 32
+    required: false

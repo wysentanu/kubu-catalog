@@ -1,0 +1,24 @@
+name: Shlink
+description: Shlink is a self-hosted URL shortener
+category: utilities
+icon: logo.jpg
+version: 5.1.9
+arch:
+- arm64
+- amd64
+source: https://github.com/shlinkio/shlink
+website: https://shlink.io/
+expose:
+  service: shlink
+  port: 8080
+  hostname: shlink
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  SHLINK_POSTGRES_PASSWORD:
+    label: Database password
+    secret: 32
+    required: false

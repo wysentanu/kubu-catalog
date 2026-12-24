@@ -1,0 +1,27 @@
+name: Your Spotify
+description: Self hosted Spotify tracking dashboard.
+category: music
+icon: logo.jpg
+version: 1.20.0
+arch:
+- arm64
+- amd64
+source: https://github.com/Yooooomi/your_spotify
+expose:
+  service: your-spotify
+  port: 3000
+  hostname: your-spotify
+env:
+  APP_PORT:
+    label: App Port
+    default: '8103'
+    required: false
+  SPOTIFY_PUBLIC:
+    label: Spotify public key
+    hint: The public key of your Spotify application
+    required: true
+  SPOTIFY_SECRET:
+    label: Spotify secret key
+    hint: The secret key of your Spotify application
+    required: true
+    type: password

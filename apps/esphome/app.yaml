@@ -1,0 +1,31 @@
+name: ESP Home
+description: Control your ESP8266/ESP32.
+category: automation
+icon: logo.jpg
+version: 2026.12.2
+arch:
+- arm64
+- amd64
+source: https://github.com/esphome/esphome
+website: https://esphome.io/
+expose:
+  service: esphome
+  port: 6052
+  hostname: esphome
+env:
+  ESPHOME_PASSWORD:
+    label: Password
+    hint: Password of your ESP Home account
+    default: ''
+    required: false
+    type: password
+  ESPHOME_PING:
+    label: Use ping for devices availability ? (default to mDNS)
+    hint: mDNS doesn't work across VLANs, use static IP for devices when disabling mDNS
+    required: false
+    type: boolean
+  ESPHOME_USERNAME:
+    label: Username
+    hint: Username of your ESP Home account
+    default: ''
+    required: false

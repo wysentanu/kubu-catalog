@@ -1,0 +1,27 @@
+name: ChatGPT UI
+description: A ChatGPT web client that supports multiple users, multiple languages, and multiple database connections for persistent data storage
+category: ai
+icon: logo.jpg
+version: 2.5.9
+arch:
+- amd64
+source: https://github.com/WongSaang/chatgpt-ui
+expose:
+  service: chatgpt-ui
+  port: 80
+  hostname: chatgpt-ui
+env:
+  CHATGPT_UI_DB_PASSWORD:
+    label: CHATGPT_UI_DB_PASSWORD
+    secret: 32
+    required: false
+  CHATGPT_UI_SUPERUSER_EMAIL:
+    label: Superuser Email
+    required: true
+  CHATGPT_UI_SUPERUSER_PASSWORD:
+    label: Superuser Password
+    required: true
+    type: password
+  CHATGPT_UI_SUPERUSER_USERNAME:
+    label: Superuser Username
+    required: true

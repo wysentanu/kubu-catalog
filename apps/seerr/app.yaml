@@ -1,0 +1,14 @@
+name: Seerr
+description: Managing requests for your media library
+category: media
+icon: logo.jpg
+version: v3.5.2
+arch:
+- arm64
+- amd64
+source: https://github.com/seerr-team/seerr
+website: https://docs.seerr.dev/
+expose:
+  service: seerr
+  port: 5055
+  hostname: seerr

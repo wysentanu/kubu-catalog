@@ -1,0 +1,25 @@
+name: Booksonic
+description: The selfhosted audiobook server
+category: books
+icon: logo.jpg
+version: 2201.1.0
+arch:
+- arm64
+- amd64
+source: https://github.com/popeen/Booksonic-Air
+website: https://booksonic.org/
+expose:
+  service: booksonic
+  port: 4040
+  hostname: booksonic
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false

@@ -1,0 +1,12 @@
+services:
+  deluge:
+    image: lscr.io/linuxserver/deluge:18.04.1
+    restart: unless-stopped
+    environment:
+      PUID: '1000'
+      PGID: '1000'
+      TZ: ${TZ}
+      DELUGE_LOGLEVEL: error
+    volumes:
+    - ${APP_DATA_DIR}/data/deluge/config:/config
+    - ${ROOT_FOLDER_HOST}/media/torrents:/media/torrents

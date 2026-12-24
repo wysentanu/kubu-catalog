@@ -1,0 +1,38 @@
+name: SFTPGo
+description: Fully featured and highly configurable SFTP server
+category: utilities
+icon: logo.jpg
+version: 2.8.0
+arch:
+- arm64
+- amd64
+source: https://github.com/drakkan/sftpgo
+website: https://sftpgo.com
+expose:
+  service: sftpgo
+  port: 8002
+  hostname: sftpgo
+env:
+  SFTPGO_ADMIN_PASSWORD:
+    label: Web Admin Password
+    hint: Password for the web admin user
+    required: true
+    type: password
+  SFTPGO_ADMIN_USERNAME:
+    label: Web Admin User
+    hint: Username for the web admin user
+    required: true
+  SFTPGO_BINDING_PORT:
+    label: Binding Port
+    hint: Port used to run application in container
+    required: false
+    type: number
+  SFTPGO_DATABASE_PASSWORD:
+    label: Database password
+    secret: 20
+    required: false
+  SFTPGO_GRACE_TIME:
+    label: Grace Time on stop
+    hint: Waiting time before killing app after requesting a stop
+    required: false
+    type: number

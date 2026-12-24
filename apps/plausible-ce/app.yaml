@@ -1,0 +1,134 @@
+name: Plausible CE
+description: Simple, open-source, lightweight (< 1 KB) and privacy-friendly web analytics alternative to Google Analytics.
+category: utilities
+icon: logo.jpg
+version: 2.1.5
+arch:
+- arm64
+- amd64
+source: https://github.com/plausible/community-edition
+website: https://plausible.io/blog/community-edition
+expose:
+  service: plausible-ce
+  port: 8000
+  hostname: plausible-ce
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  PLAUSIBLE_DB_PASSWORD:
+    label: Plausible Database Password
+    secret: 32
+    required: false
+  PLAUSIBLE_DISABLE_REGISTRATION:
+    label: Disable Registration
+    hint: Restricts registration of new users. Possible values are true (full restriction), false (no restriction), and invite_only (only the invited users can register).
+    default: 'true'
+    required: false
+  PLAUSIBLE_ENABLE_EMAIL_VERIFICATION:
+    label: Enable Email Verification
+    hint: When enabled, new users need to verify their email addressby following a link delivered to their mailbox. Please configure your server for SMTP to receive this email.
+    default: 'false'
+    required: false
+    type: boolean
+  PLAUSIBLE_GOOGLE_CLIENT_ID:
+    label: Google Client ID
+    hint: The Client ID from the Google API Console for your project. Not set by default.
+    required: false
+  PLAUSIBLE_GOOGLE_CLIENT_SECRET:
+    label: Google Client Secret
+    hint: The Client Secret from the Google API Console for your project. Not set by default.
+    required: false
+  PLAUSIBLE_MAILER_ADAPTER:
+    label: Mail Provider
+    hint: The mail provider to use for sending emails. The default is the built-in SMTP adapter.
+    default: Bamboo.SMTPAdapter
+    required: false
+  PLAUSIBLE_MAILER_EMAIL:
+    label: From Email
+    hint: The email id to use for as from address of all communications from Plausible.
+    default: hello@plausible.local
+    required: false
+  PLAUSIBLE_MAILER_NAME:
+    label: From Email Name
+    hint: The display name for the sender (from).
+    default: Plausible
+    required: false
+  PLAUSIBLE_MAILGUN_API_KEY:
+    label: MailGun API Key
+    required: false
+  PLAUSIBLE_MAILGUN_BASE_URI:
+    label: MailGun BASE URI
+    hint: Mailgun makes a difference in the API base URL between sender domains from within the EU and outside. By default, the base URL is set to https://api.mailgun.net/v3. To override this you can pass https://api.eu.mailgun.net/v3 if you are using an EU domain.
+    default: https://api.mailgun.net/v3
+    required: false
+  PLAUSIBLE_MAILGUN_DOMAIN:
+    label: MailGun Domain
+    required: false
+  PLAUSIBLE_MANDRILL_API_KEY:
+    label: Mandrill API Key
+    required: false
+  PLAUSIBLE_MAXMIND_EDITION:
+    label: MaxMind Edition
+    hint: MaxMind database edition to use (only if MAXMIND_LICENSE_KEY is set)
+    default: GeoLite2-City
+    required: false
+  PLAUSIBLE_MAXMIND_LICENSE_KEY:
+    label: MaxMind License Key
+    hint: If set, this ENV variable takes precedence over IP_GEOLOCATION_DB and makes Plausible download (and keep up to date) a free MaxMind GeoLite2 MMDB of the selected edition
+    required: false
+  PLAUSIBLE_POSTMARK_API_KEY:
+    label: Postmark API Key
+    hint: You also have to set the MAILER_EMAIL variable which needs to be configured in PostmarkApps sender signatures.
+    required: false
+  PLAUSIBLE_SECRET_KEY_BASE:
+    label: Plausible Secret Key Base
+    hint: Configures the secret used for sessions in the dashboard, doesn't have any defaults and needs to be provided in the ENV vars
+    secret: 64
+    required: false
+  PLAUSIBLE_SENDGRID_API_KEY:
+    label: Sendgrid API Key
+    required: false
+  PLAUSIBLE_SMTP_HOST_ADDR:
+    label: SMTP Host
+    hint: The host address of your SMTP relay.
+    required: false
+  PLAUSIBLE_SMTP_HOST_PORT:
+    label: SMTP Host Port
+    hint: The port of your SMTP relay.
+    default: '25'
+    required: false
+    type: number
+  PLAUSIBLE_SMTP_HOST_SSL_ENABLED:
+    label: SMTP Host SSL Enabled
+    hint: Configures whether SMTPS (SMTP over SSL) is enabled for SMTP connection, e.g. when you use port 465.
+    default: 'false'
+    required: false
+    type: boolean
+  PLAUSIBLE_SMTP_RETRIES:
+    label: SMTP Retries
+    hint: Number of retries to make until mailer gives up.
+    default: '2'
+    required: false
+    type: number
+  PLAUSIBLE_SMTP_USER_NAME:
+    label: SMTP User Name
+    hint: The username/email in case SMTP auth is required on your SMTP relay.
+    required: false
+  PLAUSIBLE_SMTP_USER_PWD:
+    label: SMTP User Password
+    hint: The username/email in case SMTP auth is required on your SMTP relay.
+    required: false
+    type: password
+  PLAUSIBLE_TOTP_VAULT_KEY:
+    label: Plausible TOTP Vault Key
+    hint: Configures the secret used for encrypting TOTP secrets at rest using AES256-GCM, doesn't have any defaults and needs to be provided in the ENV vars
+    secret: 32
+    required: false

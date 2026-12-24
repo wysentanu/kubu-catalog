@@ -1,0 +1,31 @@
+name: Tooljet
+description: Alternative to retool to construct CRM dashboard
+category: automation
+icon: logo.jpg
+version: 2.4.2
+arch:
+- amd64
+source: https://github.com/ToolJet/ToolJet
+website: https://www.tooljet.com
+expose:
+  service: tooljet
+  port: 80
+  hostname: tooljet
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  DB_PASSWORD:
+    label: Database password
+    secret: 30
+    required: false
+  LOCKBOX_MASTER_KEY:
+    label: Lock master key
+    secret: 64
+    required: false
+  SECRET_KEY_BASE:
+    label: Secret key base
+    secret: 32
+    required: false

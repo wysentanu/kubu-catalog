@@ -1,0 +1,16 @@
+name: MDNS Repeater
+description: Re-broadcast mDNS packets.
+category: utilities
+icon: logo.jpg
+version: latest
+arch:
+- arm64
+- amd64
+source: https://github.com/angelnu/docker-mdns_repeater
+env:
+  MDNS_DOCKER_NIC:
+    label: MDNS > dockerNIC (TO network)
+    required: true
+  MDNS_HOST_NIC:
+    label: MDNS > hostNIC (FROM network)
+    required: true

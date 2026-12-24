@@ -1,0 +1,34 @@
+name: OneDev
+description: Self-hosted Git Server with Kanban and CI/CD
+category: development
+icon: logo.jpg
+version: 17.2.13
+arch:
+- arm64
+- amd64
+source: https://code.onedev.io/onedev/server
+website: https://code.onedev.io/
+expose:
+  service: onedev
+  port: 6610
+  hostname: onedev
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  ONEDEV_DB_PASSWORD:
+    label: DB_PASSWORD
+    secret: 32
+    required: false
+  ONEDEV_EMAIL:
+    label: Onedev email
+    required: true
+  ONEDEV_PASSWORD:
+    label: Onedev password
+    required: true
+    type: password
+  ONEDEV_USERNAME:
+    label: Onedev username
+    required: true

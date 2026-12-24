@@ -1,0 +1,19 @@
+name: Syncthing
+description: Peer-to-peer file synchronization between your devices
+category: data
+icon: logo.jpg
+version: 2.2.0
+arch:
+- arm64
+- amd64
+source: https://github.com/syncthing
+website: https://syncthing.net
+expose:
+  service: syncthing
+  port: 8384
+  hostname: syncthing
+env:
+  SYNCTHING_HOSTNAME:
+    label: Hostname
+    hint: Set a hostname for the Syncthing instance
+    required: false

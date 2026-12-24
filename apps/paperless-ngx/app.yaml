@@ -1,0 +1,47 @@
+name: Paperless-ngx
+description: Document Management System (DMS)
+category: utilities
+icon: logo.jpg
+version: 3.6.3
+arch:
+- arm64
+- amd64
+source: https://github.com/paperless-ngx/paperless-ngx
+website: http://docs.paperless-ngx.com/
+expose:
+  service: paperless-ngx
+  port: 8000
+  hostname: paperless-ngx
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PORT:
+    label: App Port
+    default: '8012'
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  PAPERLESS_ADMIN_PASSWORD:
+    label: Administrator password
+    hint: Password for the paperless-ngx Admin user
+    required: true
+    type: password
+  PAPERLESS_ADMIN_USERNAME:
+    label: Administrator Username
+    hint: Username for the paperless-ngx Admin user
+    required: true
+  PAPERLESS_SECRET_KEY:
+    label: App Secret Key
+    secret: 64
+    required: false
+  PAPERLESS_TIKA_ENABLED:
+    label: Enable Tika
+    hint: allow parsing and converting 'Office' documents (such as '.doc', '.xlsx' and '.odt')
+    required: false
+    type: boolean

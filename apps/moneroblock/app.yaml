@@ -1,0 +1,18 @@
+name: Moneroblock
+description: Decentralized and trustless Monero block explorer
+category: utilities
+icon: logo.jpg
+version: 0.1.2
+arch:
+- arm64
+- amd64
+source: https://github.com/duggavo/MoneroBlock
+expose:
+  service: moneroblock
+  port: 31312
+  hostname: moneroblock
+env:
+  DAEMON_ADDRESS:
+    label: Monero Daemon
+    hint: Address in format node.host.name:port, i.e. node.sethforprivacy.com:18089
+    required: false

@@ -1,0 +1,14 @@
+name: Audiobookshelf
+description: Audiobookshelf is a self-hosted audiobook and podcast server.
+category: books
+icon: logo.jpg
+version: 2.39.0
+arch:
+- arm64
+- amd64
+source: https://github.com/advplyr/audiobookshelf
+website: https://audiobookshelf.org/
+expose:
+  service: audiobookshelf
+  port: 80
+  hostname: audiobookshelf

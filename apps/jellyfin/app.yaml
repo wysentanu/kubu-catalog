@@ -1,0 +1,25 @@
+name: Jellyfin
+description: A media server for your home collection
+category: media
+icon: logo.jpg
+version: version-12.2ubu2604
+arch:
+- arm64
+- amd64
+source: https://github.com/jellyfin/jellyfin
+website: https://jellyfin.org/
+expose:
+  service: jellyfin
+  port: 8096
+  hostname: jellyfin
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false

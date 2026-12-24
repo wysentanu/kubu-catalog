@@ -1,0 +1,30 @@
+name: AFFiNE
+description: AFFiNE is a workspace with fully merged docs, whiteboards and databases.
+category: utilities
+icon: logo.jpg
+version: stable
+arch:
+- arm64
+- amd64
+source: https://github.com/toeverything/affine
+website: https://affine.pro
+expose:
+  service: affine
+  port: 3010
+  hostname: affine
+env:
+  AFFINE_ADMIN_EMAIL:
+    label: Admin Email
+    required: true
+  AFFINE_ADMIN_PASSWORD:
+    label: Admin Password
+    required: true
+    type: password
+  AFFINE_POSTGRES_PASSWORD:
+    label: Affine postgres password
+    secret: 32
+    required: false
+  AFFINE_TELEMETRY_ENABLE:
+    label: Enable affine telemetry?
+    required: false
+    type: boolean

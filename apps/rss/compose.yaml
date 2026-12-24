@@ -1,0 +1,10 @@
+services:
+  rss:
+    image: codeberg.org/danb/rss:v2.2.6
+    restart: unless-stopped
+    environment:
+      APP_NAME: Tipi-RSS
+      APP_FEED_UPDATE_FREQUENCY: '35'
+      APP_LOAD_POST_THUMBNAILS: 'true'
+    volumes:
+    - ${APP_DATA_DIR}/data/storage:/app/storage

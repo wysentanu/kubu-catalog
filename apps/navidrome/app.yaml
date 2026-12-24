@@ -1,0 +1,14 @@
+name: Navidrome
+description: A selfhosted music server
+category: media
+icon: logo.jpg
+version: 0.65.0
+arch:
+- arm64
+- amd64
+source: https://github.com/navidrome/navidrome/
+website: https://www.navidrome.org/
+expose:
+  service: navidrome
+  port: 4533
+  hostname: navidrome

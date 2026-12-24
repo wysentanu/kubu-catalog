@@ -1,0 +1,10 @@
+services:
+  simplex-smp:
+    image: simplexchat/smp-server:v7.1.0
+    restart: unless-stopped
+    environment:
+      PASS: ${SIMPLEX_SMP_PASSWORD}
+      ADDR: ${APP_DOMAIN}
+    volumes:
+    - ${APP_DATA_DIR}/data/simplex/logs:/var/opt/simplex
+    - ${APP_DATA_DIR}/data/simplex/config:/etc/opt/simplex

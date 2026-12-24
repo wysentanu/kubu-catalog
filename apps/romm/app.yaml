@@ -1,0 +1,43 @@
+name: RomM
+description: Your beautiful, powerful, self-hosted rom manager.
+category: gaming
+icon: logo.jpg
+version: 5.5.2
+arch:
+- arm64
+- amd64
+source: https://github.com/rommapp/romm
+website: https://romm.app
+expose:
+  service: romm
+  port: 8080
+  hostname: romm
+env:
+  ROMM_AUTH_SECRET_KEY:
+    label: RomM Auth Secret Key
+    secret: 32
+    required: false
+  ROMM_IGDB_CLIENT_ID:
+    label: IGDB Client ID
+    required: false
+  ROMM_IGDB_CLIENT_SECRET:
+    label: IGDB Client Secret
+    required: false
+    type: password
+  ROMM_MOBYGAMES_API_KEY:
+    label: MobyGames API Key
+    required: false
+    type: password
+  ROMM_MYSQL_PASSWORD:
+    label: RomM MySQL Password
+    secret: 32
+    required: false
+  ROMM_MYSQL_ROOT_PASSWORD:
+    label: RomM MySQL Root Password
+    secret: 32
+    required: false
+  ROMM_STEAMGRIDDB_API_KEY:
+    label: SteamGrid Database API Key
+    hint: SteamGrid Database API Key
+    required: false
+    type: password

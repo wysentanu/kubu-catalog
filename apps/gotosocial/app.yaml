@@ -1,0 +1,48 @@
+name: GoToSocial
+description: Fast, fun, ActivityPub server, powered by Go.
+category: social
+icon: logo.jpg
+version: 0.22.6
+arch:
+- arm64
+- amd64
+source: https://codeberg.org/superseriousbusiness/gotosocial
+website: https://gotosocial.org/
+expose:
+  service: gotosocial
+  port: 8080
+  hostname: gotosocial
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  GTS_ACCOUNTS_REGISTRATION_OPEN:
+    label: Sign Ups
+    required: true
+  GTS_DB_PASSWORD:
+    label: GoToSocial DB Password
+    secret: 32
+    required: false
+  GTS_SMTP_FROM:
+    label: SMTP From Address
+    hint: Make sure the Format is like noreply@example.com
+    required: false
+  GTS_SMTP_HOST:
+    label: SMTP Host
+    hint: Your SMTP Server
+    required: false
+  GTS_SMTP_PASSWORD:
+    label: SMTP Password
+    hint: Your SMTP Server Password
+    required: false
+    type: password
+  GTS_SMTP_PORT:
+    label: SMTP Port
+    hint: Your SMTP Port
+    required: false
+  GTS_SMTP_USERNAME:
+    label: SMTP Username
+    hint: Your SMTP Server User/Username
+    required: false

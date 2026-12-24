@@ -1,0 +1,32 @@
+name: SLSKD
+description: P2P downloads
+category: utilities
+icon: logo.jpg
+version: 0.26.2
+arch:
+- amd64
+- arm64
+source: https://github.com/slskd/slskd
+expose:
+  service: slskd
+  port: 5030
+  hostname: slskd
+env:
+  SLSKD_PASSWORD:
+    label: Soulseek password
+    required: true
+    type: password
+  SLSKD_REMOTE_CONFIGURATION:
+    label: Allow remote configuration
+    required: true
+    type: boolean
+  SLSKD_USER:
+    label: Soulseek username
+    required: true
+  SLSKD_WEB_PASSWORD:
+    label: WebUI password
+    required: true
+    type: password
+  SLSKD_WEB_USER:
+    label: WebUI username
+    required: true

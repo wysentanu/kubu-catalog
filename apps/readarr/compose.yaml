@@ -1,0 +1,12 @@
+services:
+  readarr:
+    image: lscr.io/linuxserver/readarr:0.4.19-nightly
+    restart: unless-stopped
+    environment:
+      PUID: '1000'
+      PGID: '1000'
+      TZ: ${TZ}
+    volumes:
+    - /etc/localtime:/etc/localtime:ro
+    - ${APP_DATA_DIR}/data:/config
+    - ${ROOT_FOLDER_HOST}/media:/media

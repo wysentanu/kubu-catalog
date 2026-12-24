@@ -1,0 +1,18 @@
+name: Stalwart Mail
+description: Open-source mail server solution with JMAP, IMAP4, and SMTP support
+category: media
+icon: logo.jpg
+version: v0.16.27
+arch:
+- arm64
+- amd64
+source: https://github.com/stalwartlabs
+website: https://stalw.art
+expose:
+  service: stalwart-mail
+  port: 8080
+  hostname: stalwart-mail
+env:
+  NETWORK_INTERFACE:
+    label: 'Network Interface (default: 0.0.0.0)'
+    required: false

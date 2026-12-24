@@ -1,0 +1,27 @@
+name: Immich
+description: Photo and video backup solution directly from your mobile phone.
+category: data
+icon: logo.jpg
+version: v3.4.3
+arch:
+- arm64
+- amd64
+source: https://github.com/immich-app/immich
+website: https://www.immich.app/
+expose:
+  service: immich
+  port: 2283
+  hostname: immich
+env:
+  DB_PASSWORD:
+    label: DB_PASSWORD
+    secret: 32
+    required: false
+  IMMICH_TYPESENSE_API_KEY:
+    label: IMMICH_TYPESENSE_API_KEY
+    secret: 32
+    required: false
+  JWT_SECRET:
+    label: JWT_SECRET
+    secret: 32
+    required: false

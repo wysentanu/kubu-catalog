@@ -1,0 +1,25 @@
+services:
+  zipline:
+    image: ghcr.io/diced/zipline:4.8.5
+    restart: unless-stopped
+    environment:
+      CORE_RETURN_HTTPS: 'false'
+      CORE_SECRET: ${ZIPLINE_CORE_SECRET}
+      CORE_HOSTNAME: 0.0.0.0
+      CORE_PORT: '3000'
+      DATABASE_URL: postgres://tipi:${ZIPLINE_DB_PASSWORD}@zipline-db/zipline
+      CORE_LOGGER: 'true'
+    volumes:
+    - ${APP_DATA_DIR}/data/uploads:/zipline/uploads
+    - ${APP_DATA_DIR}/data/public:/zipline/public
+    depends_on:
+    - zipline-db
+  zipline-db:
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: tipi
+      POSTGRES_PASSWORD: ${ZIPLINE_DB_PASSWORD}
+      POSTGRES_DB: zipline
+    volumes:
+    - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql

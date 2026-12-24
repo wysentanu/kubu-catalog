@@ -1,0 +1,28 @@
+name: Mealie
+description: Mealie is a self-hosted recipe manager and meal planner.
+icon: logo.jpg
+version: v3.33.0
+arch:
+- arm64
+- amd64
+source: https://github.com/hay-kot/mealie
+website: https://docs.mealie.io/
+expose:
+  service: mealie-1
+  port: 9000
+  hostname: mealie-1
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  MEALIE_ALLOW_SIGNUP:
+    label: Allow user registration
+    required: false
+    type: boolean

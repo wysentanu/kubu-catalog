@@ -1,0 +1,13 @@
+name: Lidarr on Steroids
+description: Lidarr with some muscles thanks to deemix
+category: media
+icon: logo.jpg
+version: 1.5.2
+arch:
+- arm64
+- amd64
+source: https://github.com/youegraillot/lidarr-on-steroids
+expose:
+  service: lidarr-deemix
+  port: 8686
+  hostname: lidarr-deemix

@@ -1,0 +1,13 @@
+name: Calibre-Web - EBook Reader
+description: Calibre-web is a web app providing a clean interface for browsing, reading and downloading eBooks using an existing Calibre database.
+category: books
+icon: logo.jpg
+version: 0.6.28
+arch:
+- arm64
+- amd64
+source: https://github.com/janeczku/calibre-web
+expose:
+  service: calibre-web
+  port: 8083
+  hostname: calibre-web

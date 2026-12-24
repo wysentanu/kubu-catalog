@@ -1,0 +1,13 @@
+name: Moodist
+description: Ambient sounds for focus and calm.
+category: media
+icon: logo.jpg
+version: v3.1.1
+arch:
+- amd64
+source: https://github.com/remvze/moodist
+website: https://moodist.mvze.net/
+expose:
+  service: moodist
+  port: 8080
+  hostname: moodist

@@ -1,0 +1,40 @@
+name: PodFetch
+description: A sleek and efficient podcast downloader.
+category: media
+icon: logo.jpg
+version: latest
+arch:
+- arm64
+- amd64
+source: https://github.com/SamTV12345/PodFetch
+website: https://podfetch-docs.samtv.fyi/
+expose:
+  service: podfetch
+  port: 8000
+  hostname: podfetch
+env:
+  APP_DOMAIN:
+    label: App Domain
+    hint: External hostname for this app
+    default: localhost
+    required: false
+  APP_PROTOCOL:
+    label: App Protocol
+    hint: External URL scheme (http or https)
+    default: https
+    required: false
+  PODFETCH_PASSWORD:
+    label: PodFetch Password
+    required: true
+    type: password
+  PODFETCH_PODINDEX_API_KEY:
+    label: Podcast Index API Key
+    hint: The API key sent to you via mail
+    required: false
+  PODFETCH_PODINDEX_API_SECRET:
+    label: Podcast Index API Secret
+    hint: The API secret sent to you via mail
+    required: false
+  PODFETCH_USERNAME:
+    label: PodFetch Username
+    required: true

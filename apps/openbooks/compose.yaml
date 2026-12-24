@@ -1,0 +1,9 @@
+services:
+  openbooks:
+    image: evanbuss/openbooks:4.5.0
+    restart: unless-stopped
+    command: ./openbooks server --dir /books --port 80 --persist --name ${OPENBOOKS_IRC_USERNAME}
+    environment:
+      BASE_PATH: /openbooks/
+    volumes:
+    - ${ROOT_FOLDER_HOST}/media/data/books/:/books

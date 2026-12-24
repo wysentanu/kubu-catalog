@@ -1,0 +1,14 @@
+name: Wizarr
+description: Wizarr is an automatic user invitation system for Plex and Jellyfin.
+category: utilities
+icon: logo.jpg
+version: v2026.12.2
+arch:
+- arm64
+- amd64
+source: https://github.com/Wizarrrr/wizarr
+website: https://docs.wizarr.dev/
+expose:
+  service: wizarr
+  port: 5690
+  hostname: wizarr
