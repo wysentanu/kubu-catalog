@@ -12,4 +12,4 @@ services:
       DASHDOT_PAGE_TITLE: dashdot
       DASHDOT_ACCEPT_OOKLA_EULA: 'true'
     volumes:
-    - /:/mnt/host:ro
+      - /:/mnt/host:ro

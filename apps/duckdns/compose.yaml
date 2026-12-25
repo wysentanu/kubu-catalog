@@ -11,4 +11,4 @@ services:
       UPDATE_IP: ${DUCKDNS_UPDATE_IP}
       LOG_FILE: ${DUCKDNS_ENABLE_LOG_FILE}
     volumes:
-    - ${APP_DATA_DIR}/data/config:/config
+      - ${APP_DATA_DIR}/data/config:/config

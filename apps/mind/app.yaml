@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: v1.5.4
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/Casvt/MIND
 website: https://casvt.github.io/MIND/
 expose:

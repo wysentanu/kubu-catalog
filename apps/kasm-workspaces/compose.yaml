@@ -6,4 +6,4 @@ services:
     environment:
       KASM_PORT: ${APP_PORT}
     volumes:
-    - ${APP_DATA_DIR}/data:/opt
+      - ${APP_DATA_DIR}/data:/opt

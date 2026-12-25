@@ -4,8 +4,8 @@ category: development
 icon: logo.jpg
 version: v2.20.26
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/semaphoreui/semaphore
 website: https://semaphoreui.com
 expose:

@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: 4.10.3
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/MediaBrowser/Emby
 website: https://emby.media
 expose:

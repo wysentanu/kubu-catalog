@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: 1.30.3
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/gotson/komga
 website: https://komga.org/
 expose:

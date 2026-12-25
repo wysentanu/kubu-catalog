@@ -4,8 +4,8 @@ category: network
 icon: logo.jpg
 version: 2026.12.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/pi-hole/pi-hole
 website: https://pi-hole.net/
 expose:

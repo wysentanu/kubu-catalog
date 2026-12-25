@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: 5.2.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/sabnzbd/sabnzbd
 website: https://sabnzbd.org/
 expose:

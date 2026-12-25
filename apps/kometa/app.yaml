@@ -4,7 +4,7 @@ category: utilities
 icon: logo.jpg
 version: 2.5.5
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/Kometa-Team/Kometa
 website: https://kometa.wiki

@@ -4,8 +4,8 @@ category: gaming
 icon: logo.jpg
 version: latest
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/itzg/docker-minecraft-server
 website: https://docker-minecraft-server.readthedocs.io/en/latest/
 env:

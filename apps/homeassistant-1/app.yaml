@@ -4,8 +4,8 @@ category: automation
 icon: logo.jpg
 version: 2026.12.3
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/home-assistant/core
 website: https://www.home-assistant.io/
 expose:

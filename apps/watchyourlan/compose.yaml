@@ -7,4 +7,4 @@ services:
       TZ: ${TZ}
       IFACES: ${WATCHYOURLAN_IFACES}
     volumes:
-    - ${APP_DATA_DIR}/data:/data/WatchYourLAN
+      - ${APP_DATA_DIR}/data:/data/WatchYourLAN

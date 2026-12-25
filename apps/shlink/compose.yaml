@@ -11,7 +11,7 @@ services:
       DB_USER: shlink
       DB_PASSWORD: ${SHLINK_POSTGRES_PASSWORD}
     depends_on:
-    - shlink-db
+      - shlink-db
   shlink-db:
     image: postgres:17.2-alpine
     restart: unless-stopped
@@ -20,4 +20,4 @@ services:
       POSTGRES_USER: shlink
       POSTGRES_DB: shlink
     volumes:
-    - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data

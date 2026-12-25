@@ -4,7 +4,7 @@ category: utilities
 icon: logo.jpg
 version: latest
 arch:
-- amd64
+  - amd64
 source: https://gitlab.com/timvisee/send
 expose:
   service: send

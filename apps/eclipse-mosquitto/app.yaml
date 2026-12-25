@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 2.0.23
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/eclipse/mosquitto/
 website: https://mosquitto.org/
 expose:

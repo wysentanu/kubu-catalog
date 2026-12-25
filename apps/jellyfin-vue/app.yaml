@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: unstable
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/jellyfin/jellyfin-vue
 expose:
   service: jellyfin-vue

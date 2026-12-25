@@ -11,7 +11,7 @@ services:
       SLSKD_CONFIG: /app/data/slskd.yml
       SLSKD_SHARED_DIR: /shared
     volumes:
-    - ${APP_DATA_DIR}:/app
-    - ${ROOT_FOLDER_HOST}/media/downloads/complete:/downloads
-    - ${ROOT_FOLDER_HOST}/media/downloads/incomplete:/incomplete
-    - ${ROOT_FOLDER_HOST}/media/:/shared
+      - ${APP_DATA_DIR}:/app
+      - ${ROOT_FOLDER_HOST}/media/downloads/complete:/downloads
+      - ${ROOT_FOLDER_HOST}/media/downloads/incomplete:/incomplete
+      - ${ROOT_FOLDER_HOST}/media/:/shared

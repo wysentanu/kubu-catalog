@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: v3.5.2
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/seerr-team/seerr
 website: https://docs.seerr.dev/
 expose:

@@ -4,8 +4,8 @@ category: social
 icon: logo.jpg
 version: 0.22.6
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://codeberg.org/superseriousbusiness/gotosocial
 website: https://gotosocial.org/
 expose:

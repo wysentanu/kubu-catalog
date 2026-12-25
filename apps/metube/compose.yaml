@@ -3,4 +3,4 @@ services:
     image: ghcr.io/alexta69/metube:latest
     restart: unless-stopped
     volumes:
-    - ${ROOT_FOLDER_HOST}/media/downloads/complete/:/downloads
+      - ${ROOT_FOLDER_HOST}/media/downloads/complete/:/downloads

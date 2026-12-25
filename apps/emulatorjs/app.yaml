@@ -4,8 +4,8 @@ category: gaming
 icon: logo.jpg
 version: 1.9.2
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/EmulatorJS/EmulatorJS
 website: https://emulatorjs.org/
 expose:

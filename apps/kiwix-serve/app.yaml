@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: 3.7.0-2
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/kiwix/kiwix-tools/
 website: https://kiwix.org/
 expose:

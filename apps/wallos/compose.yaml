@@ -5,6 +5,6 @@ services:
     environment:
       TZ: ${TZ}
     volumes:
-    - /etc/localtime:/etc/localtime:ro
-    - ${APP_DATA_DIR}/data/db:/var/www/html/db
-    - ${APP_DATA_DIR}/data/logos:/var/www/html/images/uploads/logos
+      - /etc/localtime:/etc/localtime:ro
+      - ${APP_DATA_DIR}/data/db:/var/www/html/db
+      - ${APP_DATA_DIR}/data/logos:/var/www/html/images/uploads/logos

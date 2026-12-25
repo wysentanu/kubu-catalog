@@ -9,7 +9,7 @@ services:
       ELECTRS_HOST: electrs
       BITCOIND_HOST: ${BITCOIND_HOST:-bitcoind}
     volumes:
-    - ${BITCOIND_DIR:-${APP_DATA_DIR}/../bitcoind/data}:/data/.bitcoin:ro
+      - ${BITCOIND_DIR:-${APP_DATA_DIR}/../bitcoind/data}:/data/.bitcoin:ro
   electrs:
     image: getumbrel/electrs:v0.12.0
     restart: unless-stopped
@@ -23,5 +23,5 @@ services:
       ELECTRS_DAEMON_RPC_ADDR: ${BITCOIND_HOST:-bitcoind}:8332
       ELECTRS_DAEMON_P2P_ADDR: ${BITCOIND_HOST:-bitcoind}:8333
     volumes:
-    - ${BITCOIND_DIR:-${APP_DATA_DIR}/../bitcoind/data}:/data/.bitcoin:ro
-    - ${APP_DATA_DIR}/data:/data
+      - ${BITCOIND_DIR:-${APP_DATA_DIR}/../bitcoind/data}:/data/.bitcoin:ro
+      - ${APP_DATA_DIR}/data:/data

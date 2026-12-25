@@ -4,8 +4,8 @@ category: finance
 icon: logo.jpg
 version: '5.14'
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/invoiceninja/invoiceninja
 website: https://invoiceninja.com/
 expose:

@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 3.5.4
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/vrtmrz/self-hosted-livesync-server
 env:
   CUSTOM_PORTOBSIDIAN_LIVESYNC_PORT:

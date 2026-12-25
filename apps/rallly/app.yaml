@@ -4,7 +4,7 @@ category: utilities
 icon: logo.jpg
 version: 4.18.0
 arch:
-- amd64
+  - amd64
 source: https://github.com/lukevella/rallly
 website: https://rallly.co
 expose:

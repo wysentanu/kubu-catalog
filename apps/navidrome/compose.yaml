@@ -7,5 +7,5 @@ services:
       ND_LOGLEVEL: info
       ND_SESSIONTIMEOUT: 24h
     volumes:
-    - ${APP_DATA_DIR}/navidrome/data:/data
-    - ${ROOT_FOLDER_HOST}/media/data/music:/music:ro
+      - ${APP_DATA_DIR}/navidrome/data:/data
+      - ${ROOT_FOLDER_HOST}/media/data/music:/music:ro

@@ -4,8 +4,8 @@ category: social
 icon: logo.jpg
 version: v2.6.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/inovector/mixpost
 website: https://mixpost.app/
 expose:

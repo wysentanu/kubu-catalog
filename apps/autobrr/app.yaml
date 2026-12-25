@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: v1.94.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/autobrr/autobrr
 website: https://autobrr.com/
 expose:

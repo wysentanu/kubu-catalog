@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 1.7.23
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/gristlabs/grist-core
 website: https://www.getgrist.com/
 expose:

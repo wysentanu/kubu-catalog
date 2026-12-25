@@ -4,7 +4,7 @@ category: social
 icon: logo.jpg
 version: v7.1.0
 arch:
-- amd64
+  - amd64
 source: https://github.com/simplex-chat/simplexmq
 website: https://simplex.chat/
 env:

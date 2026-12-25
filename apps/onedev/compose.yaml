@@ -13,10 +13,10 @@ services:
       initial_email: ${ONEDEV_EMAIL}
       initial_server_url: ${APP_DOMAIN}
     volumes:
-    - ${APP_DATA_DIR}/data/onedev:/opt/onedev
-    - /var/run/docker.sock:/var/run/docker.sock
+      - ${APP_DATA_DIR}/data/onedev:/opt/onedev
+      - /var/run/docker.sock:/var/run/docker.sock
     depends_on:
-    - onedev-db
+      - onedev-db
   onedev-db:
     image: postgres:14
     restart: unless-stopped
@@ -25,4 +25,4 @@ services:
       POSTGRES_PASSWORD: ${ONEDEV_DB_PASSWORD}
       POSTGRES_DB: onedev
     volumes:
-    - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data

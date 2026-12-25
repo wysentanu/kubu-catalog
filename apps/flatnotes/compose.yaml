@@ -9,4 +9,4 @@ services:
       FLATNOTES_SECRET_KEY: ${FLATNOTES_SECRET_KEY}
       FLATNOTES_TOTP_KEY: ${FLATNOTES_TOTP_KEY}
     volumes:
-    - ${APP_DATA_DIR}/data:/data
+      - ${APP_DATA_DIR}/data:/data

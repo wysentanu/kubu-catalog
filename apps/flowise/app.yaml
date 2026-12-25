@@ -4,8 +4,8 @@ category: ai
 icon: logo.jpg
 version: 3.1.4
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/FlowiseAI/Flowise
 website: https://flowiseai.com/
 expose:

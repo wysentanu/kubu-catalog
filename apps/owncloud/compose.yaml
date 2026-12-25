@@ -16,10 +16,10 @@ services:
       OWNCLOUD_REDIS_ENABLED: 'true'
       OWNCLOUD_REDIS_HOST: owncloud-redis
     volumes:
-    - ${APP_DATA_DIR}/data/owncloud:/mnt/data
+      - ${APP_DATA_DIR}/data/owncloud:/mnt/data
     depends_on:
-    - owncloud-db
-    - owncloud-redis
+      - owncloud-db
+      - owncloud-redis
     healthcheck:
       test: /usr/bin/healthcheck
       interval: 30s
@@ -29,15 +29,15 @@ services:
     image: mariadb:10.6
     restart: unless-stopped
     command:
-    - --max-allowed-packet=128M
-    - --innodb-log-file-size=64M
+      - --max-allowed-packet=128M
+      - --innodb-log-file-size=64M
     environment:
       MYSQL_ROOT_PASSWORD: ${OWNCLOUD_DB_PASSWORD}
       MYSQL_USER: tipi
       MYSQL_PASSWORD: ${OWNCLOUD_DB_PASSWORD}
       MYSQL_DATABASE: owncloud
     volumes:
-    - ${APP_DATA_DIR}/data/mysql:/var/lib/mysql
+      - ${APP_DATA_DIR}/data/mysql:/var/lib/mysql
     healthcheck:
       test: mysqladmin ping -u root --password=${OWNCLOUD_DB_PASSWORD}
       interval: 10s
@@ -47,10 +47,10 @@ services:
     image: redis:6
     restart: unless-stopped
     command:
-    - --databases
-    - '1'
+      - --databases
+      - '1'
     volumes:
-    - ${APP_DATA_DIR}/data/redis:/data
+      - ${APP_DATA_DIR}/data/redis:/data
     healthcheck:
       test: redis-cli ping
       interval: 10s

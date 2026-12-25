@@ -11,18 +11,18 @@ services:
       TA_HOST: ${APP_DOMAIN}
       ELASTIC_PASSWORD: ${ELASTIC_PASSWORD}
     volumes:
-    - ${ROOT_FOLDER_HOST}/media/data/youtube:/youtube
-    - ${APP_DATA_DIR}/data/cache:/cache
+      - ${ROOT_FOLDER_HOST}/media/data/youtube:/youtube
+      - ${APP_DATA_DIR}/data/cache:/cache
     depends_on:
-    - tubearchivist-es
-    - tubearchivist-redis
+      - tubearchivist-es
+      - tubearchivist-redis
   tubearchivist-redis:
     image: redislabs/rejson:latest
     restart: unless-stopped
     volumes:
-    - ${APP_DATA_DIR}/data/redis-data:/data
+      - ${APP_DATA_DIR}/data/redis-data:/data
     depends_on:
-    - tubearchivist-es
+      - tubearchivist-es
   tubearchivist-es:
     image: elasticsearch:9.6.0
     restart: unless-stopped
@@ -33,4 +33,4 @@ services:
       ES_JAVA_OPTS: -Xms512m -Xmx512m
       path.repo: /usr/share/elasticsearch/data/snapshot
     volumes:
-    - ${APP_DATA_DIR}/data/es:/usr/share/elasticsearch/data
+      - ${APP_DATA_DIR}/data/es:/usr/share/elasticsearch/data

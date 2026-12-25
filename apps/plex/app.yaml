@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: 1.43.6
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/plexinc/pms-docker
 expose:
   service: plex

@@ -4,8 +4,8 @@ category: photography
 icon: logo.jpg
 version: 2023w48
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/LibrePhotos/librephotos
 website: https://docs.librephotos.com/
 expose:

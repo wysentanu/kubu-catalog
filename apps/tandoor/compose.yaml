@@ -12,8 +12,8 @@ services:
       POSTGRES_PASSWORD: ${TANDOOR_POSTGRESS_PASSWORD}
       POSTGRES_DB: tandoordb
     volumes:
-    - ${APP_DATA_DIR}/data/staticfiles:/opt/recipes/staticfiles
-    - ${APP_DATA_DIR}/data/mediafiles:/opt/recipes/mediafiles
+      - ${APP_DATA_DIR}/data/staticfiles:/opt/recipes/staticfiles
+      - ${APP_DATA_DIR}/data/mediafiles:/opt/recipes/mediafiles
     depends_on:
       tandoor-db:
         condition: service_healthy
@@ -32,7 +32,7 @@ services:
       POSTGRES_PASSWORD: ${TANDOOR_POSTGRESS_PASSWORD}
       POSTGRES_DB: tandoordb
     volumes:
-    - ${APP_DATA_DIR}/data/postgresql:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/postgresql:/var/lib/postgresql/data
     healthcheck:
       test: pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB
       interval: 10s

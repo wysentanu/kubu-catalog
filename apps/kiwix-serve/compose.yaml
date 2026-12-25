@@ -4,4 +4,4 @@ services:
     restart: unless-stopped
     command: '*.zim'
     volumes:
-    - ${APP_DATA_DIR}/data/zim:/data
+      - ${APP_DATA_DIR}/data/zim:/data

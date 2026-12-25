@@ -4,8 +4,8 @@ category: automation
 icon: logo.jpg
 version: 5.0.12
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/node-red/node-red
 website: https://nodered.org/
 expose:

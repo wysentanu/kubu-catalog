@@ -4,8 +4,8 @@ category: security
 icon: logo.jpg
 version: v5.2.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/tinyauthapp/tinyauth
 website: https://tinyauth.app
 expose:

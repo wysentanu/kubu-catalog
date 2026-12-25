@@ -4,7 +4,7 @@ category: social
 icon: logo.jpg
 version: v6.2.0
 arch:
-- amd64
+  - amd64
 source: https://github.com/calcom/cal.com
 website: https://www.cal.diy/
 expose:

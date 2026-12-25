@@ -4,8 +4,8 @@ category: data
 icon: logo.jpg
 version: 26.12.1
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/gramps-project/gramps-web
 expose:
   service: grampsweb

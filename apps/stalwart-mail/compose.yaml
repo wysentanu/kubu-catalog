@@ -3,4 +3,4 @@ services:
     image: ghcr.io/stalwartlabs/stalwart:v0.16.27
     restart: unless-stopped
     volumes:
-    - ${APP_DATA_DIR}/data:/opt/stalwart-mail
+      - ${APP_DATA_DIR}/data:/opt/stalwart-mail

@@ -9,11 +9,11 @@ services:
       DROPBOX_CLIENT_ID: ${FILESTASH_DROPBOX_CLIENT_ID}
       ONLYOFFICE_URL: http://filestash-onlyoffice
     volumes:
-    - ${APP_DATA_DIR}/data:/app/data/state/
+      - ${APP_DATA_DIR}/data:/app/data/state/
     depends_on:
-    - filestash-onlyoffice
+      - filestash-onlyoffice
   filestash-onlyoffice:
     image: onlyoffice/documentserver:10.0.0.1
     restart: unless-stopped
     security_opt:
-    - seccomp:unconfined
+      - seccomp:unconfined

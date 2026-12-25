@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: v2.38.4
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/binwiederhier/ntfy
 website: https://ntfy.sh/
 expose:

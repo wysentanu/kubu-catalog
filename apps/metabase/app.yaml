@@ -4,8 +4,8 @@ category: data
 icon: logo.jpg
 version: v0.66.2
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/metabase/metabase
 website: https://metabase.com/
 expose:

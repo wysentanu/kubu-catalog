@@ -4,8 +4,8 @@ category: gaming
 icon: logo.jpg
 version: 4.11.2
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://gitlab.com/crafty-controller/crafty-4
 website: https://craftycontrol.com/
 expose:

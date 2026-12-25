@@ -5,8 +5,8 @@ services:
     environment:
       ACME_FILE_PATH: /traefik/acme.json
     volumes:
-    - ${ROOT_FOLDER_HOST}/traefik/shared/acme.json:/traefik/acme.json:ro
-    - ${APP_DATA_DIR}/data/certs:/output
+      - ${ROOT_FOLDER_HOST}/traefik/shared/acme.json:/traefik/acme.json:ro
+      - ${APP_DATA_DIR}/data/certs:/output
     healthcheck:
       test: /usr/bin/healthcheck
       interval: 30s

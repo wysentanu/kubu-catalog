@@ -4,6 +4,6 @@ category: utilities
 icon: logo.jpg
 version: 1.6.1
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/kereis/traefik-certs-dumper

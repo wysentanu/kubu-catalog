@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 0.27.1
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/Donkie/Spoolman
 expose:
   service: spoolman

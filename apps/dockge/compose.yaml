@@ -5,6 +5,6 @@ services:
     environment:
       DOCKGE_STACKS_DIR: ${APP_DATA_DIR}/data/stacks
     volumes:
-    - /var/run/docker.sock:/var/run/docker.sock
-    - ${APP_DATA_DIR}/data/app-data:/app/data
-    - ${APP_DATA_DIR}/data/stacks:${APP_DATA_DIR}/data/stacks
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ${APP_DATA_DIR}/data/app-data:/app/data
+      - ${APP_DATA_DIR}/data/stacks:${APP_DATA_DIR}/data/stacks

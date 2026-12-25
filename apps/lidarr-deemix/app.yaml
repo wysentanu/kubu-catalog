@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: 1.5.2
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/youegraillot/lidarr-on-steroids
 expose:
   service: lidarr-deemix

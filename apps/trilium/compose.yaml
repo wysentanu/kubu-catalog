@@ -5,4 +5,4 @@ services:
     environment:
       TRILIUM_DATA_DIR: /home/node/trilium-data
     volumes:
-    - ${APP_DATA_DIR}/data:/home/node/trilium-data
+      - ${APP_DATA_DIR}/data:/home/node/trilium-data

@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 4.5.3.2
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/nicolargo/glances
 website: https://nicolargo.github.io/glances/
 expose:

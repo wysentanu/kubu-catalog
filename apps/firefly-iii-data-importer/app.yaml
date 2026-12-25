@@ -4,8 +4,8 @@ category: finance
 icon: logo.jpg
 version: version-2
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/firefly-iii/data-importer
 website: https://www.firefly-iii.org/
 expose:

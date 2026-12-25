@@ -6,14 +6,14 @@ services:
       COLLECTIONS: crowdsecurity/linux crowdsecurity/traefik crowdsecurity/http-cve crowdsecurity/whitelist-good-actors crowdsecurity/sshd
       GID: ${GID-1000}
     volumes:
-    - /etc/localtime:/etc/localtime:ro
-    - /var/run/docker.sock:/var/run/docker.sock:ro
-    - ${APP_DATA_DIR}/data/crowdsec/acquis.yaml:/etc/crowdsec/acquis.yaml
-    - ${APP_DATA_DIR}/data/crowdsec:/etc/crowdsec
-    - ${APP_DATA_DIR}/data/crowdsec/db:/var/lib/crowdsec/data
-    - /var/log/auth.log:/var/log/auth.log:ro
-    - /var/log/traefik:/var/log/traefik:ro
-    - /var/log/crowdsec:/var/log/crowdsec:ro
+      - /etc/localtime:/etc/localtime:ro
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - ${APP_DATA_DIR}/data/crowdsec/acquis.yaml:/etc/crowdsec/acquis.yaml
+      - ${APP_DATA_DIR}/data/crowdsec:/etc/crowdsec
+      - ${APP_DATA_DIR}/data/crowdsec/db:/var/lib/crowdsec/data
+      - /var/log/auth.log:/var/log/auth.log:ro
+      - /var/log/traefik:/var/log/traefik:ro
+      - /var/log/crowdsec:/var/log/crowdsec:ro
   crowdsec-bouncer-traefik:
     image: fbonalair/traefik-crowdsec-bouncer:latest
     restart: unless-stopped
@@ -21,7 +21,7 @@ services:
       CROWDSEC_BOUNCER_API_KEY: ${CROWDSEC_BOUNCER_API_KEY}
       CROWDSEC_AGENT_HOST: crowdsec:8080
     depends_on:
-    - crowdsec
+      - crowdsec
   crowdsec-dashboard:
     image: metabase/metabase
     restart: unless-stopped
@@ -29,7 +29,7 @@ services:
       MB_DB_FILE: /data/metabase.db
       MGID: ${GID-1000}
     volumes:
-    - ${APP_DATA_DIR}/data/crowdsec-dashboard/data:/data
-    - ${APP_DATA_DIR}/data/crowdsec/db:/metabase-data
+      - ${APP_DATA_DIR}/data/crowdsec-dashboard/data:/data
+      - ${APP_DATA_DIR}/data/crowdsec/db:/metabase-data
     depends_on:
-    - crowdsec
+      - crowdsec

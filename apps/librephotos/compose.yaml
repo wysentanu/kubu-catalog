@@ -3,12 +3,12 @@ services:
     image: reallibrephotos/librephotos-proxy:2023w48
     restart: unless-stopped
     volumes:
-    - ${APP_DATA_DIR}/data/scan:/data
-    - ${APP_DATA_DIR}/data/protected_media:/protected_media
-    - ${APP_DATA_DIR}/data/proxy/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ${APP_DATA_DIR}/data/scan:/data
+      - ${APP_DATA_DIR}/data/protected_media:/protected_media
+      - ${APP_DATA_DIR}/data/proxy/nginx.conf:/etc/nginx/nginx.conf:ro
     depends_on:
-    - librephotos-backend
-    - librephotos-frontend
+      - librephotos-backend
+      - librephotos-frontend
   librephotos-db:
     image: postgres:14
     restart: unless-stopped
@@ -17,7 +17,7 @@ services:
       POSTGRES_USER: tipi
       POSTGRES_DB: librephotos
     volumes:
-    - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
     healthcheck:
       test: pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB
       interval: 5s
@@ -27,7 +27,7 @@ services:
     image: reallibrephotos/librephotos-frontend:2023w48
     restart: unless-stopped
     depends_on:
-    - librephotos-backend
+      - librephotos-backend
   librephotos-backend:
     image: reallibrephotos/librephotos:2023w48
     restart: unless-stopped
@@ -49,10 +49,10 @@ services:
       DEBUG: '0'
       CSRF_TRUSTED_ORIGINS: ${APP_PROTOCOL:-http}://${APP_DOMAIN},http://${INTERNAL_IP}:${APP_PORT}
     volumes:
-    - ${APP_DATA_DIR}/data/scan:/data
-    - ${APP_DATA_DIR}/data/protected_media:/protected_media
-    - ${APP_DATA_DIR}/data/logs:/logs
-    - ${APP_DATA_DIR}/data/cache:/root/.cache
+      - ${APP_DATA_DIR}/data/scan:/data
+      - ${APP_DATA_DIR}/data/protected_media:/protected_media
+      - ${APP_DATA_DIR}/data/logs:/logs
+      - ${APP_DATA_DIR}/data/cache:/root/.cache
     depends_on:
       librephotos-db:
         condition: service_healthy

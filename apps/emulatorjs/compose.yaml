@@ -5,5 +5,5 @@ services:
     environment:
       TZ: ${TZ}
     volumes:
-    - ${APP_DATA_DIR}/data/emulatorjs-config:/config
-    - ${APP_DATA_DIR}/data/emulatorjs:/data
+      - ${APP_DATA_DIR}/data/emulatorjs-config:/config
+      - ${APP_DATA_DIR}/data/emulatorjs:/data

@@ -8,10 +8,10 @@ services:
       DATABASE_URL: postgresql://docmost:${DOCMOST_PG_PASSWORD}@docmost-db:5432/docmost?schema
       REDIS_URL: redis://docmost-redis:6379
     volumes:
-    - ${APP_DATA_DIR}/data/storage:/app/data/storage
+      - ${APP_DATA_DIR}/data/storage:/app/data/storage
     depends_on:
-    - docmost-db
-    - docmost-redis
+      - docmost-db
+      - docmost-redis
   docmost-db:
     image: postgres:16-alpine
     restart: unless-stopped
@@ -20,9 +20,9 @@ services:
       POSTGRES_USER: docmost
       POSTGRES_PASSWORD: ${DOCMOST_PG_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/data/postgresql:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/postgresql:/var/lib/postgresql/data
   docmost-redis:
     image: redis:7.2-alpine
     restart: unless-stopped
     volumes:
-    - ${APP_DATA_DIR}/data/redis:/data
+      - ${APP_DATA_DIR}/data/redis:/data

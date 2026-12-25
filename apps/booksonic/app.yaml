@@ -4,8 +4,8 @@ category: books
 icon: logo.jpg
 version: 2201.1.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/popeen/Booksonic-Air
 website: https://booksonic.org/
 expose:

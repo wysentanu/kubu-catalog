@@ -6,4 +6,4 @@ services:
     environment:
       BASE_PATH: /openbooks/
     volumes:
-    - ${ROOT_FOLDER_HOST}/media/data/books/:/books
+      - ${ROOT_FOLDER_HOST}/media/data/books/:/books

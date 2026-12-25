@@ -4,8 +4,8 @@ category: development
 icon: logo.jpg
 version: v11.6.4
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/amir20/dozzle
 website: https://dozzle.dev/
 expose:

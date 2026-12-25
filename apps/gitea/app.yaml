@@ -4,8 +4,8 @@ category: development
 icon: logo.jpg
 version: 28.5.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/go-gitea/gitea
 website: https://docs.gitea.com/
 expose:

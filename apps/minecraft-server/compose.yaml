@@ -6,4 +6,4 @@ services:
       EULA: 'TRUE'
       VERSION: ${MC_VERSION:-LATEST}
     volumes:
-    - ${APP_DATA_DIR}/data/minecraft-data:/data
+      - ${APP_DATA_DIR}/data/minecraft-data:/data

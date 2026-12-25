@@ -4,8 +4,8 @@ category: network
 icon: logo.jpg
 version: b14c520a-ls8
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/linuxserver/docker-duckdns
 website: https://docs.linuxserver.io/images/docker-duckdns/
 env:

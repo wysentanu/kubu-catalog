@@ -4,8 +4,8 @@ category: books
 icon: logo.jpg
 version: 2.39.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/advplyr/audiobookshelf
 website: https://audiobookshelf.org/
 expose:

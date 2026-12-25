@@ -6,6 +6,6 @@ services:
       BASIC_AUTH_USERNAME: ${PINCHFLAT_BASIC_AUTH_USERNAME}
       BASIC_AUTH_PASSWORD: ${PINCHFLAT_BASIC_AUTH_PASSWORD}
     volumes:
-    - /etc/localtime:/etc/localtime:ro
-    - ${APP_DATA_DIR}/data/config:/config
-    - ${APP_DATA_DIR}/data/downloads:/downloads
+      - /etc/localtime:/etc/localtime:ro
+      - ${APP_DATA_DIR}/data/config:/config
+      - ${APP_DATA_DIR}/data/downloads:/downloads

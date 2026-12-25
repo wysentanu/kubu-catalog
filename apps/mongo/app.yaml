@@ -4,8 +4,8 @@ category: development
 icon: logo.jpg
 version: 7.0.50
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/mongodb/mongo
 website: https://www.mongodb.com/
 env:

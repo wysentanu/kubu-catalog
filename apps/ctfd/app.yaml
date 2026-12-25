@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 3.8.9
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/CTFd/CTFd
 website: https://ctfd.io/
 expose:

@@ -4,8 +4,8 @@ category: automation
 icon: logo.jpg
 version: v5.3.8
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/gladysassistant/gladys
 website: https://gladysassistant.com/
 expose:

@@ -4,8 +4,8 @@ category: data
 icon: logo.jpg
 version: 26.12.20261215
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/BookStackApp/BookStack
 website: https://www.bookstackapp.com/
 expose:

@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 1.8.1-ls82
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/linuxserver/docker-qdirstat
 expose:
   service: qdirstat

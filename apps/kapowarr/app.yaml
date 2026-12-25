@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: v1.3.2
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/Casvt/Kapowarr
 website: https://casvt.github.io/Kapowarr/
 expose:

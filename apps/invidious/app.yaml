@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: master
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/iv-org/invidious
 website: https://invidious.io/
 expose:

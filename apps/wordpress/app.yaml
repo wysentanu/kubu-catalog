@@ -4,8 +4,8 @@ category: social
 icon: logo.jpg
 version: 7.2.0
 arch:
-- amd64
-- arm64
+  - amd64
+  - arm64
 source: https://github.com/WordPress/WordPress
 website: https://wordpress.org
 expose:

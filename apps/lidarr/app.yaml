@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: 3.1.6
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/Lidarr/Lidarr
 expose:
   service: lidarr

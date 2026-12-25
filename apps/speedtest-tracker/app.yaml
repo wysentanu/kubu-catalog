@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 1.15.3
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/alexjustesen/speedtest-tracker
 website: https://docs.speedtest-tracker.dev/
 expose:

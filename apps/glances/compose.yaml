@@ -7,4 +7,4 @@ services:
       TZ: ${TZ}
       GLANCES_OPT: -w
     volumes:
-    - /var/run/docker.sock:/var/run/docker.sock:ro
+      - /var/run/docker.sock:/var/run/docker.sock:ro

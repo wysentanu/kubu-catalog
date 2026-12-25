@@ -6,4 +6,4 @@ services:
       OLLAMA_BASE_URL: ${OPENWEBUI_OLLAMA_URL}
       OPENAI_API_KEY: ${OPENWEBUI_OPENAI_KEY}
     volumes:
-    - ${APP_DATA_DIR}/data:/app/backend/data
+      - ${APP_DATA_DIR}/data:/app/backend/data

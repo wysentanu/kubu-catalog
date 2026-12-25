@@ -3,9 +3,9 @@ services:
     image: dockurr/windows:6.06
     restart: unless-stopped
     devices:
-    - /dev/kvm
+      - /dev/kvm
     cap_add:
-    - NET_ADMIN
+      - NET_ADMIN
     stop_grace_period: 2m
     sysctls:
       net.ipv4.ip_forward: 1
@@ -15,4 +15,4 @@ services:
       DISK_SIZE: ${WINDOWS_DISK_SIZE_GB}G
       VERSION: ${WINDOWS_VERSION}
     volumes:
-    - ${APP_DATA_DIR}/data/storage:/storage
+      - ${APP_DATA_DIR}/data/storage:/storage

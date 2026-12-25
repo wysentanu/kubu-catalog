@@ -4,8 +4,8 @@ category: development
 icon: logo.jpg
 version: 0.4.15
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/nirui/sshwifty
 website: https://sshwifty-demo.nirui.org/
 expose:

@@ -4,7 +4,7 @@ category: media
 icon: logo.jpg
 version: 0.84.2
 arch:
-- amd64
+  - amd64
 source: https://github.com/leepeuker/movary
 expose:
   service: movary

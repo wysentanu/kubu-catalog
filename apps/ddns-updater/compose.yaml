@@ -3,4 +3,4 @@ services:
     image: qmcgaw/ddns-updater:v2.10.0
     restart: unless-stopped
     volumes:
-    - ${APP_DATA_DIR}/config:/updater/data
+      - ${APP_DATA_DIR}/config:/updater/data

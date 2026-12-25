@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: 0.65.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/navidrome/navidrome/
 website: https://www.navidrome.org/
 expose:

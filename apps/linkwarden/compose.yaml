@@ -8,9 +8,9 @@ services:
       NEXTAUTH_URL: ${APP_PROTOCOL:-http}://${APP_DOMAIN}/api/v1/auth
       NEXT_PUBLIC_DISABLE_REGISTRATION: ${LINKWARDEN_NEXT_PUBLIC_DISABLE_REGISTRATION}
     volumes:
-    - ${APP_DATA_DIR}/data/linkwarden:/data/data
+      - ${APP_DATA_DIR}/data/linkwarden:/data/data
     depends_on:
-    - linkwarden-db
+      - linkwarden-db
   linkwarden-db:
     image: postgres:16-alpine
     restart: unless-stopped
@@ -19,4 +19,4 @@ services:
       POSTGRES_PASSWORD: ${LINKWARDEN_DB_PASSWORD}
       POSTGRES_DB: linkwarden
     volumes:
-    - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data

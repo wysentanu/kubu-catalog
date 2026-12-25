@@ -3,9 +3,9 @@ services:
     image: tobybatch/nginx-fpm-reverse-proxy:latest
     restart: unless-stopped
     volumes:
-    - ${APP_DATA_DIR}/data/public:/opt/kimai/public:ro
+      - ${APP_DATA_DIR}/data/public:/opt/kimai/public:ro
     depends_on:
-    - kimai
+      - kimai
     healthcheck:
       test: wget --spider http://kimai-proxy/health || exit 1
       interval: 20s
@@ -21,8 +21,8 @@ services:
       DATABASE_URL: mysql://kimai:${KIMAI_DATABASE_PASSWORD}@kimai-sqldb/kimai?charset=utf8&serverVersion=5.7
       TRUSTED_HOSTS: kimai-proxy,localhost,127.0.0.1
     volumes:
-    - ${APP_DATA_DIR}/data/public:/opt/kimai/public
-    - ${APP_DATA_DIR}/data/var:/opt/kimai/var
+      - ${APP_DATA_DIR}/data/public:/opt/kimai/public
+      - ${APP_DATA_DIR}/data/var:/opt/kimai/var
   kimai-sqldb:
     image: mysql:5.7
     restart: unless-stopped
@@ -33,7 +33,7 @@ services:
       MYSQL_PASSWORD: ${KIMAI_DATABASE_PASSWORD}
       MYSQL_ROOT_PASSWORD: ${KIMAI_DATABASE_ROOT_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/data/mysql:/var/lib/mysql
+      - ${APP_DATA_DIR}/data/mysql:/var/lib/mysql
     healthcheck:
       test: mysqladmin -p$$MYSQL_ROOT_PASSWORD ping -h localhost
       interval: 20s

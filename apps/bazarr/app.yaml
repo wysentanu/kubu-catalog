@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: 1.6.3
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/morpheus65535/bazarr
 website: https://www.bazarr.media/
 expose:

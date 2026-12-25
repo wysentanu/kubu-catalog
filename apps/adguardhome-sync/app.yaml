@@ -4,8 +4,8 @@ category: network
 icon: logo.jpg
 version: v0.10.3
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/bakito/adguardhome-sync
 expose:
   service: adguardhome-sync

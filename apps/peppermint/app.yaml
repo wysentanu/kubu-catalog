@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: latest
 arch:
-- amd64
-- arm64
+  - amd64
+  - arm64
 source: https://github.com/Peppermint-Lab/peppermint
 expose:
   service: peppermint

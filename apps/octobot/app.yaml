@@ -4,8 +4,8 @@ category: automation
 icon: logo.jpg
 version: 2.1.13
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/Drakkar-Software/OctoBot
 website: https://www.octobot.cloud
 expose:

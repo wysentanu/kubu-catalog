@@ -11,4 +11,4 @@ services:
       WEB_CONCURRENCY: '1'
       BASE_URL: ${APP_PROTOCOL:-http}://${APP_DOMAIN}
     volumes:
-    - ${APP_DATA_DIR}/data:/app/data
+      - ${APP_DATA_DIR}/data:/app/data

@@ -14,7 +14,7 @@ services:
       REDIS_HOST: mixpost-pro-redis
       REDIS_PASSWORD: ${MIXPOST_REDIS_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/data/mixpost-pro:/var/www/html/storage/app
+      - ${APP_DATA_DIR}/data/mixpost-pro:/var/www/html/storage/app
     depends_on:
       mixpost-pro-mysql:
         condition: service_healthy
@@ -29,7 +29,7 @@ services:
       MYSQL_PASSWORD: ${MIXPOST_MYSQL_PASSWORD}
       MYSQL_DATABASE: mixpost
     volumes:
-    - ${APP_DATA_DIR}/data/mysql:/var/lib/mysql
+      - ${APP_DATA_DIR}/data/mysql:/var/lib/mysql
     healthcheck:
       test: mysqladmin ping -h localhost -p$$MYSQL_ROOT_PASSWORD
       timeout: 5s
@@ -39,7 +39,7 @@ services:
     restart: unless-stopped
     command: redis-server --appendonly yes --replica-read-only no --requirepass ${MIXPOST_REDIS_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/data/redis:/data
+      - ${APP_DATA_DIR}/data/redis:/data
     healthcheck:
       test: redis-cli ping
       timeout: 5s

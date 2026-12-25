@@ -4,8 +4,8 @@ category: data
 icon: logo.jpg
 version: 0.98.2
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/docmost/docmost
 website: https://docmost.com/
 expose:

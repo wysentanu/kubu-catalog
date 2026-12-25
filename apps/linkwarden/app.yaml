@@ -4,8 +4,8 @@ category: data
 icon: logo.jpg
 version: v2.17.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/linkwarden/linkwarden
 website: https://docs.linkwarden.app/
 expose:

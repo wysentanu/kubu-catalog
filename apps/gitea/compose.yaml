@@ -11,9 +11,9 @@ services:
       GITEA__database__DB_USER: gitea
       GITEA__database__DB_PASSWD: gitea
     volumes:
-    - ${APP_DATA_DIR}/data/gitea:/data
+      - ${APP_DATA_DIR}/data/gitea:/data
     depends_on:
-    - gitea-db
+      - gitea-db
   gitea-db:
     image: postgres:14
     restart: unless-stopped
@@ -22,4 +22,4 @@ services:
       POSTGRES_PASSWORD: gitea
       POSTGRES_DB: gitea
     volumes:
-    - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data

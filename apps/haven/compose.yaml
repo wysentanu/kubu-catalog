@@ -11,30 +11,30 @@ services:
       HAVEN_USER_EMAIL: ${HAVEN_USER_EMAIL}
       HAVEN_USER_PASS: ${HAVEN_USER_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/data/storage:/storage
+      - ${APP_DATA_DIR}/data/storage:/storage
     depends_on:
-    - haven-db
+      - haven-db
   haven-db:
     image: postgres:13.2-alpine
     restart: unless-stopped
     command:
-    - postgres
-    - -c
-    - max_connections=1000
-    - -c
-    - synchronous_commit=off
-    - -c
-    - fsync=off
-    - -c
-    - full_page_writes=off
-    - -c
-    - max_wal_size=4GB
-    - -c
-    - checkpoint_timeout=30min
-    - -c
-    - wal_level=logical
+      - postgres
+      - -c
+      - max_connections=1000
+      - -c
+      - synchronous_commit=off
+      - -c
+      - fsync=off
+      - -c
+      - full_page_writes=off
+      - -c
+      - max_wal_size=4GB
+      - -c
+      - checkpoint_timeout=30min
+      - -c
+      - wal_level=logical
     environment:
       POSTGRES_HOST_AUTH_METHOD: trust
       POSTGRES_USER: haven
     volumes:
-    - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data

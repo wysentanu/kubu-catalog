@@ -4,8 +4,8 @@ category: security
 icon: logo.jpg
 version: 1.47.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/logto-io/logto
 website: https://logto.io/
 expose:

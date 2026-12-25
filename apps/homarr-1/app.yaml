@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: v2.17.1
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/homarr-labs/homarr
 website: https://homarr.dev
 expose:

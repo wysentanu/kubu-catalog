@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 5.1.9
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/shlinkio/shlink
 website: https://shlink.io/
 expose:

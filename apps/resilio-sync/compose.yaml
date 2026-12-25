@@ -6,6 +6,6 @@ services:
       PUID: '1000'
       PGID: '1000'
     volumes:
-    - ${APP_DATA_DIR}/data/config:/config
-    - ${APP_DATA_DIR}/data/downloads:/downloads
-    - ${APP_DATA_DIR}/data/sync:/sync
+      - ${APP_DATA_DIR}/data/config:/config
+      - ${APP_DATA_DIR}/data/downloads:/downloads
+      - ${APP_DATA_DIR}/data/sync:/sync

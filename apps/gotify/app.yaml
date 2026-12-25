@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 3.2.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/gotify/server
 website: https://gotify.net
 expose:

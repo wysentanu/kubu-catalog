@@ -4,8 +4,8 @@ category: social
 icon: logo.jpg
 version: 5.130.6
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/TryGhost/Ghost
 website: https://ghost.org
 expose:

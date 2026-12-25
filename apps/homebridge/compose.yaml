@@ -12,4 +12,4 @@ services:
     environment:
       TZ: ${TZ}
     volumes:
-    - ${APP_DATA_DIR}/data/homebridge:/homebridge
+      - ${APP_DATA_DIR}/data/homebridge:/homebridge

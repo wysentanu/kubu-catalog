@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: v1.7.5
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/hargata/lubelog
 website: https://lubelogger.com/
 expose:

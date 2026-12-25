@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 2.14.4
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/Koenkk/zigbee2mqtt
 website: https://www.zigbee2mqtt.io/
 expose:

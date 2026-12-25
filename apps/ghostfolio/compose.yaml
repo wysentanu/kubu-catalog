@@ -29,7 +29,7 @@ services:
       POSTGRES_PASSWORD: ${GHOSTFOLIO_DB_PASSWORD}
       PGDATA: /var/lib/postgresql/data
     volumes:
-    - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
     healthcheck:
       test: pg_isready -d ghostfolio -U ghostfolio
       interval: 10s
@@ -40,7 +40,7 @@ services:
     restart: unless-stopped
     command: --requirepass ${GHOSTFOLIO_REDIS_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/data/redis:/data
+      - ${APP_DATA_DIR}/data/redis:/data
     healthcheck:
       test: redis-cli ping
       interval: 10s

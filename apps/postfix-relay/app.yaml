@@ -4,7 +4,7 @@ category: utilities
 icon: logo.jpg
 version: 1.4.0
 arch:
-- amd64
+  - amd64
 source: https://github.com/shamil/docker-postfix-relay
 env:
   RELAY_ACCEPTED_NETWORKS:

@@ -27,4 +27,4 @@ services:
       KOMETA_DELETE_LABELS: 'false'
       KOMETA_NO_REPORT: 'false'
     volumes:
-    - ${APP_DATA_DIR}/data/:/config
+      - ${APP_DATA_DIR}/data/:/config

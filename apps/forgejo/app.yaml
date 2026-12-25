@@ -4,8 +4,8 @@ category: development
 icon: logo.jpg
 version: 17.0.4
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://codeberg.org/forgejo/forgejo/
 website: https://forgejo.org/
 expose:

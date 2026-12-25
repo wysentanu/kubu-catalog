@@ -4,8 +4,8 @@ category: books
 icon: logo.jpg
 version: v2.4.2512
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/Suwayomi/docker-tachidesk
 expose:
   service: suwayomi

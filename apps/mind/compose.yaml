@@ -5,4 +5,4 @@ services:
     environment:
       TZ: ${TZ}
     volumes:
-    - ${APP_DATA_DIR}/data/mind-db:/app/db
+      - ${APP_DATA_DIR}/data/mind-db:/app/db

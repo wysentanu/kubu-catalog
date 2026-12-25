@@ -4,8 +4,8 @@ category: automation
 icon: logo.jpg
 version: 2.50.18
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/n8n-io/n8n
 website: https://n8n.io/
 expose:

@@ -11,7 +11,7 @@ services:
       VIKUNJA_SERVICE_JWTSECRET: ${VIKUNJA_SERVICE_SECRET}
       VIKUNJA_SERVICE_PUBLICURL: ${APP_PROTOCOL:-http}://${APP_DOMAIN}/
     volumes:
-    - ${APP_DATA_DIR}/data/files:/app/vikunja/files
+      - ${APP_DATA_DIR}/data/files:/app/vikunja/files
     depends_on:
       vikunja-db:
         condition: service_healthy
@@ -23,7 +23,7 @@ services:
       POSTGRES_USER: tipi
       POSTGRES_DB: vikunja
     volumes:
-    - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
     healthcheck:
       test: pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB
       interval: 5s

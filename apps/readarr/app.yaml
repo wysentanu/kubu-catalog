@@ -4,8 +4,8 @@ category: books
 icon: logo.jpg
 version: 0.4.19
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/Readarr/Readarr
 expose:
   service: readarr

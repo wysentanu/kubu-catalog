@@ -13,13 +13,13 @@ services:
       MOBYGAMES_API_KEY: ${ROMM_MOBYGAMES_API_KEY}
       STEAMGRIDDB_API_KEY: ${ROMM_STEAMGRIDDB_API_KEY}
     volumes:
-    - ${ROOT_FOLDER_HOST}/media/data/roms:/romm/library
-    - ${APP_DATA_DIR}/data/redis:/redis-data
-    - ${APP_DATA_DIR}/data/romm-resources:/romm/resources
-    - ${APP_DATA_DIR}/data/config:/romm/config
-    - ${APP_DATA_DIR}/data/assets:/romm/assets
+      - ${ROOT_FOLDER_HOST}/media/data/roms:/romm/library
+      - ${APP_DATA_DIR}/data/redis:/redis-data
+      - ${APP_DATA_DIR}/data/romm-resources:/romm/resources
+      - ${APP_DATA_DIR}/data/config:/romm/config
+      - ${APP_DATA_DIR}/data/assets:/romm/assets
     depends_on:
-    - romm-db
+      - romm-db
   romm-db:
     image: lscr.io/linuxserver/mariadb:11.4.4
     restart: unless-stopped
@@ -29,4 +29,4 @@ services:
       MYSQL_USER: tipi
       MYSQL_PASSWORD: ${ROMM_MYSQL_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/data/mysql/config:/config
+      - ${APP_DATA_DIR}/data/mysql/config:/config

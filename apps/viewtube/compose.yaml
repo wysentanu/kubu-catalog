@@ -8,17 +8,17 @@ services:
       VIEWTUBE_SECURE: 'true'
       VIEWTUBE_CORS_ORIGIN: ${APP_PROTOCOL:-http}://${APP_DOMAIN}
     volumes:
-    - ${APP_DATA_DIR}/data/viewtube:/data
+      - ${APP_DATA_DIR}/data/viewtube:/data
     depends_on:
-    - viewtube-mongodb
-    - viewtube-redis
+      - viewtube-mongodb
+      - viewtube-redis
   viewtube-mongodb:
     image: mongo:5
     restart: unless-stopped
     volumes:
-    - ${APP_DATA_DIR}/data/db:/data/db
+      - ${APP_DATA_DIR}/data/db:/data/db
   viewtube-redis:
     image: redis:7
     restart: unless-stopped
     volumes:
-    - ${APP_DATA_DIR}/data/redis:/data
+      - ${APP_DATA_DIR}/data/redis:/data

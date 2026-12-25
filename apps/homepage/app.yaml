@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: v2.10.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/gethomepage/homepage
 website: https://gethomepage.dev/
 expose:

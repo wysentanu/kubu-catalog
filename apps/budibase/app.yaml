@@ -4,8 +4,8 @@ category: development
 icon: logo.jpg
 version: v3.51.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/Budibase/budibase
 website: https://budibase.com/
 expose:

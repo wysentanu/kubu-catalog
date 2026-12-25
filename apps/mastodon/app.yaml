@@ -4,8 +4,8 @@ category: social
 icon: logo.jpg
 version: 5.0.4
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/mastodon/mastodon
 expose:
   service: mastodon

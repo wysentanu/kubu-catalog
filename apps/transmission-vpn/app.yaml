@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 5.5.2
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/haugene/docker-transmission-openvpn
 website: https://haugene.github.io/docker-transmission-openvpn/
 expose:

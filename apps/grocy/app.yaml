@@ -4,8 +4,8 @@ category: automation
 icon: logo.jpg
 version: 4.8.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/grocy/grocy
 website: https://grocy.info/
 expose:

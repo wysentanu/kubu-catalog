@@ -4,8 +4,8 @@ category: social
 icon: logo.jpg
 version: 0.10.16
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://gitlab.com/famedly/conduit
 website: https://docs.conduit.rs/
 env:

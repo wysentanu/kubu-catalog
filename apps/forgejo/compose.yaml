@@ -11,9 +11,9 @@ services:
       FORGEJO__database__USER: forgejo
       FORGEJO__database__PASSWD: ${FORGEJO_DB_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/data/forgejo:/data
+      - ${APP_DATA_DIR}/data/forgejo:/data
     depends_on:
-    - forgejo-db
+      - forgejo-db
   forgejo-db:
     image: postgres:14
     restart: unless-stopped
@@ -22,4 +22,4 @@ services:
       POSTGRES_PASSWORD: ${FORGEJO_DB_PASSWORD}
       POSTGRES_DB: forgejo
     volumes:
-    - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data

@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: v0.6.1
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/tubearchivist/tubearchivist
 website: https://www.tubearchivist.com/
 expose:

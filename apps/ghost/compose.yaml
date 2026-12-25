@@ -16,9 +16,9 @@ services:
       mail__options__auth__user: ${GHOST_MAIL_USER}
       mail__options__auth__pass: ${GHOST_MAIL_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/content:/var/lib/ghost/content
+      - ${APP_DATA_DIR}/content:/var/lib/ghost/content
     depends_on:
-    - ghostdb
+      - ghostdb
   ghostdb:
     image: mariadb:latest
     restart: unless-stopped
@@ -28,4 +28,4 @@ services:
       MYSQL_PASSWORD: ${GHOST_DATABASE_PASSWORD}
       MYSQL_DATABASE: ghosttipi
     volumes:
-    - ${APP_DATA_DIR}/data/db:/var/lib/mysql
+      - ${APP_DATA_DIR}/data/db:/var/lib/mysql

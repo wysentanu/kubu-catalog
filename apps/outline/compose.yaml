@@ -21,10 +21,10 @@ services:
       OIDC_DISPLAY_NAME: OpenID
       OIDC_SCOPES: openid profile email
     volumes:
-    - ${APP_DATA_DIR}/data/outline:/var/lib/outline/data
+      - ${APP_DATA_DIR}/data/outline:/var/lib/outline/data
     depends_on:
-    - outline-postgres
-    - outline-redis
+      - outline-postgres
+      - outline-redis
   outline-postgres:
     image: postgres:16-alpine
     restart: unless-stopped
@@ -33,7 +33,7 @@ services:
       POSTGRES_PASSWORD: ${OUTLINE_PG_PASSWORD}
       POSTGRES_DB: outline
     volumes:
-    - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
   outline-redis:
     image: redis:7-alpine
     restart: unless-stopped
@@ -51,15 +51,15 @@ services:
       INITIAL_DATA: oidc-config.json
       DOMAIN: https://${APP_DOMAIN}
     volumes:
-    - ${APP_DATA_DIR}/data/oidc-config.json:/app/oidc-config.json:ro
-    - ${APP_DATA_DIR}/data/uc/db:/app/db
-    - ${APP_DATA_DIR}/data/uc/static_root:/app/static_root
+      - ${APP_DATA_DIR}/data/oidc-config.json:/app/oidc-config.json:ro
+      - ${APP_DATA_DIR}/data/uc/db:/app/db
+      - ${APP_DATA_DIR}/data/uc/static_root:/app/static_root
   outline-nginx:
     image: nginx:alpine
     restart: unless-stopped
     volumes:
-    - ${APP_DATA_DIR}/data/nginx/:/etc/nginx/conf.d/:ro
-    - ${APP_DATA_DIR}/data/uc/static_root:/uc/static_root:ro
+      - ${APP_DATA_DIR}/data/nginx/:/etc/nginx/conf.d/:ro
+      - ${APP_DATA_DIR}/data/uc/static_root:/uc/static_root:ro
     depends_on:
-    - outline
-    - outline-oidc
+      - outline
+      - outline-oidc

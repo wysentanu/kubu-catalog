@@ -4,7 +4,7 @@ category: media
 icon: logo.jpg
 version: v3.1.1
 arch:
-- amd64
+  - amd64
 source: https://github.com/remvze/moodist
 website: https://moodist.mvze.net/
 expose:

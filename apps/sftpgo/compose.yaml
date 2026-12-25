@@ -17,9 +17,9 @@ services:
       SFTPGO_DATA_PROVIDER__USERNAME: sftpgo
       SFTPGO_DATA_PROVIDER__PASSWORD: ${SFTPGO_DATABASE_PASSWORD-sftpgo}
     volumes:
-    - ${APP_DATA_DIR}/data/config:/var/lib/sftpgo
-    - ${APP_DATA_DIR}/data/files:/srv/sftpgo/data
-    - ${APP_DATA_DIR}/data/backups:/srv/sftpgo/backups
+      - ${APP_DATA_DIR}/data/config:/var/lib/sftpgo
+      - ${APP_DATA_DIR}/data/files:/srv/sftpgo/data
+      - ${APP_DATA_DIR}/data/backups:/srv/sftpgo/backups
     depends_on:
       sftpgo-db:
         condition: service_healthy
@@ -38,7 +38,7 @@ services:
       POSTGRES_DB: sftpgo
       PGUSER: sftpgo
     volumes:
-    - ${APP_DATA_DIR}/db:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/db:/var/lib/postgresql/data
     healthcheck:
       test: pg_isready -d sftpgo
       interval: 10s

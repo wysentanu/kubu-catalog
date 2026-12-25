@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 0.8.6
 arch:
-- amd64
-- arm64
+  - amd64
+  - arm64
 source: https://github.com/ipsingh06/seedsync
 website: https://ipsingh06.github.io/seedsync/
 expose:

@@ -5,4 +5,4 @@ services:
     environment:
       SD_AUTH: ${SD_AUTH_USER}:${SD_AUTH_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/data/spacedrive:/var/spacedrive
+      - ${APP_DATA_DIR}/data/spacedrive:/var/spacedrive

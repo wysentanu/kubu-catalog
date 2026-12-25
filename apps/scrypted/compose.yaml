@@ -13,5 +13,5 @@ services:
       SCRYPTED_WEBHOOK_UPDATE_AUTHORIZATION: ${SCRYPTED_BEARER_TOKEN}
       SCRYPTED_DOCKER_AVAHI: 'false'
     volumes:
-    - ${APP_DATA_DIR}/data/scrypted/database:/server/volume
-    - ${ROOT_FOLDER_HOST}/media/data/NVR/scrypted:/nvr
+      - ${APP_DATA_DIR}/data/scrypted/database:/server/volume
+      - ${ROOT_FOLDER_HOST}/media/data/NVR/scrypted:/nvr

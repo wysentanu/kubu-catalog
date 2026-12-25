@@ -4,8 +4,8 @@ category: data
 icon: logo.jpg
 version: 35.0.4
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/nextcloud/server
 website: https://nextcloud.com
 expose:

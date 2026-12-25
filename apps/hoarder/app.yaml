@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 0.36.0
 arch:
-- amd64
-- arm64
+  - amd64
+  - arm64
 source: https://github.com/hoarder-app/hoarder
 website: https://karakeep.com/
 expose:

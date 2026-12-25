@@ -3,4 +3,4 @@ services:
     image: neosmemo/memos:26.11.3
     restart: unless-stopped
     volumes:
-    - ${APP_DATA_DIR}/memos:/var/opt/memos
+      - ${APP_DATA_DIR}/memos:/var/opt/memos

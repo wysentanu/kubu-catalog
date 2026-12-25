@@ -4,8 +4,8 @@ category: automation
 icon: logo.jpg
 version: 2026.12.2
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/esphome/esphome
 website: https://esphome.io/
 expose:

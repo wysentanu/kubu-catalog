@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 3.0.1
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/silverbulletmd/silverbullet
 website: https://silverbullet.md
 expose:

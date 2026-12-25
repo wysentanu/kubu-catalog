@@ -3,18 +3,18 @@ services:
     image: eclipse-mosquitto:2.0.23
     restart: unless-stopped
     command:
-    - /dynsec-setup.sh
-    - /usr/sbin/mosquitto
-    - -c
-    - /mosquitto/config/mosquitto.conf
+      - /dynsec-setup.sh
+      - /usr/sbin/mosquitto
+      - -c
+      - /mosquitto/config/mosquitto.conf
     environment:
       TZ: ${TZ}
       MQTT_DYNSEC_ADMIN_USER: admin
       MQTT_DYNSEC_ADMIN_PASSWORD: ${MQTT_ADMIN_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/data/data:/mosquitto/data
-    - ${APP_DATA_DIR}/data/config:/mosquitto/config
-    - ${APP_DATA_DIR}/data/scripts/dynsec-setup.sh:/dynsec-setup.sh
+      - ${APP_DATA_DIR}/data/data:/mosquitto/data
+      - ${APP_DATA_DIR}/data/config:/mosquitto/config
+      - ${APP_DATA_DIR}/data/scripts/dynsec-setup.sh:/dynsec-setup.sh
   mosquitto-management-center:
     image: cedalo/management-center:2
     restart: unless-stopped
@@ -28,4 +28,4 @@ services:
       CEDALO_MC_USERNAME: admin
       CEDALO_MC_PASSWORD: ${CEDALO_MC_PASSWORD}
     depends_on:
-    - eclipse-mosquitto
+      - eclipse-mosquitto

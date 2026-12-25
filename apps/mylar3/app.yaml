@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: v0.7.1-ls84
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/mylar3/mylar3
 expose:
   service: mylar3

@@ -3,7 +3,7 @@ services:
     image: ghcr.io/autobrr/autobrr:v1.94.0
     user: 1000:1000
     volumes:
-    - ${APP_DATA_DIR}/data/autobrr:/config
+      - ${APP_DATA_DIR}/data/autobrr:/config
     environment:
-    - TZ=${TZ}
+      - TZ=${TZ}
     restart: unless-stopped

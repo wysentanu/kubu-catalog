@@ -7,4 +7,4 @@ services:
       APP_FEED_UPDATE_FREQUENCY: '35'
       APP_LOAD_POST_THUMBNAILS: 'true'
     volumes:
-    - ${APP_DATA_DIR}/data/storage:/app/storage
+      - ${APP_DATA_DIR}/data/storage:/app/storage

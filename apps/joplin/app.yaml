@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 3.7.6
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/laurent22/joplin
 website: https://joplinapp.org
 expose:

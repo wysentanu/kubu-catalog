@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 33.0.7
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/jgraph/drawio
 website: https://www.drawio.com/
 expose:

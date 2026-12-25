@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: v0.10.1
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/bitmagnet-io/bitmagnet
 website: https://bitmagnet.io/
 expose:

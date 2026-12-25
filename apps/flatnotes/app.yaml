@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: v5.5.5
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/Dullage/flatnotes
 website: https://demo.flatnotes.io/
 expose:

@@ -4,7 +4,7 @@ category: utilities
 icon: logo.jpg
 version: fpm-2.19.1-prod
 arch:
-- amd64
+  - amd64
 source: https://github.com/kimai/kimai
 website: https://www.kimai.org
 expose:

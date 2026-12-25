@@ -8,4 +8,4 @@ services:
       LOGFILE: 'true'
       LOCAL_SERVER_AUTH: 'true'
     volumes:
-    - ${APP_DATA_DIR}/data/config:/config
+      - ${APP_DATA_DIR}/data/config:/config

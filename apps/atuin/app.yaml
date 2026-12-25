@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 18.29.0
 arch:
-- amd64
-- arm64
+  - amd64
+  - arm64
 source: https://github.com/atuinsh/atuin
 website: https://atuin.sh
 env:

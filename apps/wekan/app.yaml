@@ -4,7 +4,7 @@ category: development
 icon: logo.jpg
 version: v13.78
 arch:
-- amd64
+  - amd64
 source: https://github.com/wekan/wekan
 website: https://wekan.fi/
 expose:

@@ -4,8 +4,8 @@ category: development
 icon: logo.jpg
 version: 0.28.4
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/pomdtr/smallweb
 website: https://smallweb.run
 expose:

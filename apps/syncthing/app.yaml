@@ -4,8 +4,8 @@ category: data
 icon: logo.jpg
 version: 2.2.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/syncthing
 website: https://syncthing.net
 expose:

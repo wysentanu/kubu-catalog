@@ -8,9 +8,9 @@ services:
       APP_CONFIG_database_driver: mongodb
       APP_CONFIG_database_mongodb_uri: mongodb://tipi:${CODEX_DB_PASSWORD}@codex-db:27017
     volumes:
-    - ${APP_DATA_DIR}/data/uploads:/usr/src/app/uploads
-    - ${APP_DATA_DIR}/data/db:/usr/src/app/db
-    - ${APP_DATA_DIR}/data/docs-config.yaml:/usr/src/app/docs-config.yaml
+      - ${APP_DATA_DIR}/data/uploads:/usr/src/app/uploads
+      - ${APP_DATA_DIR}/data/db:/usr/src/app/db
+      - ${APP_DATA_DIR}/data/docs-config.yaml:/usr/src/app/docs-config.yaml
   codex-db:
     image: mongo:latest
     restart: unless-stopped

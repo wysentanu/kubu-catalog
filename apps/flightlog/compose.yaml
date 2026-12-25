@@ -5,4 +5,4 @@ services:
     environment:
       FLIGHTLOG_SERVER_CONTEXT_PATH: /
     volumes:
-    - ${APP_DATA_DIR}/data/db:/var/flightlog/database
+      - ${APP_DATA_DIR}/data/db:/var/flightlog/database

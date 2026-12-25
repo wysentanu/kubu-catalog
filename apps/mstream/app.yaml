@@ -4,8 +4,8 @@ category: music
 icon: logo.jpg
 version: v5.12.2-ls190
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/IrosTheBeggar/mStream
 website: https://mstream.io/
 expose:

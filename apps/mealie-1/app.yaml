@@ -3,8 +3,8 @@ description: Mealie is a self-hosted recipe manager and meal planner.
 icon: logo.jpg
 version: v3.33.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/hay-kot/mealie
 website: https://docs.mealie.io/
 expose:

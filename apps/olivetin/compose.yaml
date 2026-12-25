@@ -3,4 +3,4 @@ services:
     image: jamesread/olivetin:latest
     restart: unless-stopped
     volumes:
-    - ${APP_DATA_DIR}/data:/config
+      - ${APP_DATA_DIR}/data:/config

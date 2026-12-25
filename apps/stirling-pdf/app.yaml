@@ -4,8 +4,8 @@ category: data
 icon: logo.jpg
 version: 3.6.2
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/Stirling-Tools/Stirling-PDF
 website: https://stirling.com/
 expose:

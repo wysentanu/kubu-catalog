@@ -8,4 +8,4 @@ services:
       TZ: ${TZ}
       PASSWORD: ${APP_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/data:/config
+      - ${APP_DATA_DIR}/data:/config

@@ -20,9 +20,9 @@ services:
       DB_PASSWORD: '{KOILLECTION_DB_PASSWORD}'
       DB_VERSION: '15'
     volumes:
-    - ${APP_DATA_DIR}/data/uploads:/uploads
+      - ${APP_DATA_DIR}/data/uploads:/uploads
     depends_on:
-    - koillection-db
+      - koillection-db
   koillection-db:
     image: postgres:15
     restart: unless-stopped
@@ -31,4 +31,4 @@ services:
       POSTGRES_USER: '{KOILLECTION_DB_USER}'
       POSTGRES_PASSWORD: '{KOILLECTION_DB_PASSWORD}'
     volumes:
-    - ${APP_DATA_DIR}/data/volumes/postgresql:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/volumes/postgresql:/var/lib/postgresql/data

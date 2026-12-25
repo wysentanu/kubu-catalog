@@ -11,7 +11,7 @@ services:
       TLS_VERIFY: ${RELAY_TLS_VERIFY}
       USE_TLS: ${RELAY_USE_TLS}
     volumes:
-    - ${APP_DATA_DIR}/data/config:/root/config
+      - ${APP_DATA_DIR}/data/config:/root/config
     healthcheck:
       test: netstat -an | grep 25 > /dev/null; if [ 0 != $? ]; then exit 1; fi;
       interval: 10s

@@ -3,13 +3,13 @@ services:
     image: halohub/halo:2.28.1
     restart: unless-stopped
     command:
-    - --spring.r2dbc.url=r2dbc:pool:postgresql://halodb/halo
-    - --spring.r2dbc.username=halo
-    - --spring.r2dbc.password=${HALO_DATABASE_PASSWORD}
-    - --spring.sql.init.platform=postgresql
-    - --halo.external-url=${HALO_EXTERNAL_URL}
+      - --spring.r2dbc.url=r2dbc:pool:postgresql://halodb/halo
+      - --spring.r2dbc.username=halo
+      - --spring.r2dbc.password=${HALO_DATABASE_PASSWORD}
+      - --spring.sql.init.platform=postgresql
+      - --halo.external-url=${HALO_EXTERNAL_URL}
     volumes:
-    - ${APP_DATA_DIR}:/root/.halo2
+      - ${APP_DATA_DIR}:/root/.halo2
     depends_on:
       halodb:
         condition: service_healthy
@@ -28,7 +28,7 @@ services:
       POSTGRES_DB: halo
       PGUSER: halo
     volumes:
-    - ${APP_DATA_DIR}/db:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/db:/var/lib/postgresql/data
     healthcheck:
       test: pg_isready
       interval: 10s

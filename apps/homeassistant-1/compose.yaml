@@ -5,5 +5,5 @@ services:
     environment:
       TZ: ${TZ}
     volumes:
-    - /etc/localtime:/etc/localtime:ro
-    - ${APP_DATA_DIR}/data/config:/config
+      - /etc/localtime:/etc/localtime:ro
+      - ${APP_DATA_DIR}/data/config:/config

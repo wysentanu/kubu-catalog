@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: v3.9.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/siyuan-note/siyuan
 website: https://b3log.org/siyuan/en/
 expose:

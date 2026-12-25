@@ -4,7 +4,7 @@ category: ai
 icon: logo.jpg
 version: 2.5.9
 arch:
-- amd64
+  - amd64
 source: https://github.com/WongSaang/chatgpt-ui
 expose:
   service: chatgpt-ui

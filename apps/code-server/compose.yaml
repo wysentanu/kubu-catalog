@@ -10,6 +10,6 @@ services:
       SUDO_PASSWORD: ${CODESERVER_SUDO_PASSWORD}
       DEFAULT_WORKSPACE: /config/workspace
     volumes:
-    - ${APP_DATA_DIR}/data/config:/config
-    - ${APP_DATA_DIR}/data/projects:/projects
-    - ${ROOT_FOLDER_HOST}:/runtipi
+      - ${APP_DATA_DIR}/data/config:/config
+      - ${APP_DATA_DIR}/data/projects:/projects
+      - ${ROOT_FOLDER_HOST}:/runtipi

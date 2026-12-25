@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: 4.5.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/evan-buss/openbooks
 website: https://evan-buss.github.io/openbooks/
 expose:

@@ -4,8 +4,8 @@ category: gaming
 icon: logo.jpg
 version: 1.10.2
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/fireshare-app/fireshare
 website: https://fireshare.net/
 expose:

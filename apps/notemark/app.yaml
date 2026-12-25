@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 0.19.5
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/enchant97/note-mark/
 website: https://notemark.docs.enchantedcode.co.uk/
 expose:

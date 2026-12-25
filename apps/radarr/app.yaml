@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: 7.0.3
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/Radarr/Radarr
 website: https://radarr.video/
 expose:

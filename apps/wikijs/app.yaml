@@ -4,8 +4,8 @@ category: media
 icon: logo.jpg
 version: 3.11.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/requarks/wiki
 website: https://js.wiki/
 expose:

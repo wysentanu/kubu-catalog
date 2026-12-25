@@ -4,8 +4,8 @@ category: books
 icon: logo.jpg
 version: 0.6.28
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/janeczku/calibre-web
 expose:
   service: calibre-web

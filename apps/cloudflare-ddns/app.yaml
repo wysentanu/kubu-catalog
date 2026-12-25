@@ -4,8 +4,8 @@ category: network
 icon: logo.jpg
 version: 3.3.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/joshuaavalon/docker-cloudflare
 env:
   CF_DNS__AUTH__SCOPED_TOKEN:

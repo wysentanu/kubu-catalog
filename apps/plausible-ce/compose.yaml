@@ -43,7 +43,7 @@ services:
       POSTGRES_USER: tipi
       POSTGRES_PASSWORD: ${PLAUSIBLE_DB_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/data/database:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/database:/var/lib/postgresql/data
     healthcheck:
       test: pg_isready -d plausible-db -U tipi
       timeout: 5s
@@ -56,7 +56,7 @@ services:
       POSTGRES_USER: tipi
       POSTGRES_PASSWORD: ${PLAUSIBLE_DB_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/data/event-data:/var/lib/clickhouse
-    - ${APP_DATA_DIR}/data/event-logs:/var/log/clickhouse-server
-    - ${APP_DATA_DIR}/data/clickhouse/clickhouse-config.xml:/etc/clickhouse-server/config.d/logging.xml:ro
-    - ${APP_DATA_DIR}/data/clickhouse/clickhouse-user-config.xml:/etc/clickhouse-server/users.d/logging.xml:ro
+      - ${APP_DATA_DIR}/data/event-data:/var/lib/clickhouse
+      - ${APP_DATA_DIR}/data/event-logs:/var/log/clickhouse-server
+      - ${APP_DATA_DIR}/data/clickhouse/clickhouse-config.xml:/etc/clickhouse-server/config.d/logging.xml:ro
+      - ${APP_DATA_DIR}/data/clickhouse/clickhouse-user-config.xml:/etc/clickhouse-server/users.d/logging.xml:ro

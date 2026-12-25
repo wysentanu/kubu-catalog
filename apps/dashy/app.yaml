@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 4.10.8
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/lissy93/dashy
 website: https://dashy.to/
 expose:

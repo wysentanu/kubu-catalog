@@ -4,8 +4,8 @@ category: network
 icon: logo.jpg
 version: 6.3.3
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/librespeed/speedtest
 expose:
   service: librespeed

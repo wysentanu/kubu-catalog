@@ -4,8 +4,8 @@ category: development
 icon: logo.jpg
 version: 2026.11.1
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/goauthentik/authentik
 website: https://goauthentik.io/
 expose:

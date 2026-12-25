@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 1.31.11
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/nginx/nginx
 website: https://www.nginx.com/
 expose:

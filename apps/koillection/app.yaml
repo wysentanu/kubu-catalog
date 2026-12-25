@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 1.9.1
 arch:
-- amd64
-- arm64
+  - amd64
+  - arm64
 source: https://github.com/benjaminjonard/koillection
 website: https://koillection.github.io/
 expose:

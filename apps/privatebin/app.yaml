@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 2.1.1
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/PrivateBin/PrivateBin
 website: https://privatebin.info/
 expose:

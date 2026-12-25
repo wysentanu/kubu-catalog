@@ -10,10 +10,10 @@ services:
       DATABASE_URL: postgres://tipi:${ZIPLINE_DB_PASSWORD}@zipline-db/zipline
       CORE_LOGGER: 'true'
     volumes:
-    - ${APP_DATA_DIR}/data/uploads:/zipline/uploads
-    - ${APP_DATA_DIR}/data/public:/zipline/public
+      - ${APP_DATA_DIR}/data/uploads:/zipline/uploads
+      - ${APP_DATA_DIR}/data/public:/zipline/public
     depends_on:
-    - zipline-db
+      - zipline-db
   zipline-db:
     image: postgres:18
     restart: unless-stopped
@@ -22,4 +22,4 @@ services:
       POSTGRES_PASSWORD: ${ZIPLINE_DB_PASSWORD}
       POSTGRES_DB: zipline
     volumes:
-    - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql
+      - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql

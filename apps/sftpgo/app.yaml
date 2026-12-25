@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 2.8.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/drakkan/sftpgo
 website: https://sftpgo.com
 expose:

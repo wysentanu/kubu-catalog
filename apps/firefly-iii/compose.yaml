@@ -27,9 +27,9 @@ services:
       FIREFLY_III_LAYOUT: v1
       APP_URL: http://localhost:${APP_PORT}
     volumes:
-    - ${APP_DATA_DIR}/data/uplodad:/var/www/html/storage/upload
+      - ${APP_DATA_DIR}/data/uplodad:/var/www/html/storage/upload
     depends_on:
-    - firefly-iii-db
+      - firefly-iii-db
   firefly-iii-db:
     image: mariadb
     restart: unless-stopped
@@ -40,7 +40,7 @@ services:
       MYSQL_PASSWORD: ${MYSQL_PASSWORD}
       MYSQL_DATABASE: firefly
     volumes:
-    - ${APP_DATA_DIR}/data/db:/var/lib/mysql
+      - ${APP_DATA_DIR}/data/db:/var/lib/mysql
   firefly-iii-cron:
     image: alpine
     restart: unless-stopped

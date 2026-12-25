@@ -4,7 +4,7 @@ category: utilities
 icon: logo.jpg
 version: 1.6.0
 arch:
-- amd64
+  - amd64
 source: https://github.com/apache/guacamole-server
 website: https://guacamole.apache.org
 expose:

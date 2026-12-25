@@ -19,9 +19,9 @@ services:
       GTS_SMTP_PASSWORD: ${GTS_SMTP_PASSWORD}
       GTS_SMTP_FROM: ${GTS_SMTP_FROM}
     volumes:
-    - ${APP_DATA_DIR}/data/gotosocial:/gotosocial/storage
+      - ${APP_DATA_DIR}/data/gotosocial:/gotosocial/storage
     depends_on:
-    - gotosocial-db
+      - gotosocial-db
   gotosocial-db:
     image: postgres:14
     restart: unless-stopped
@@ -31,4 +31,4 @@ services:
       POSTGRES_DB: gotosocial-db
       PG_DATA: /var/lib/postgresql/data
     volumes:
-    - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data

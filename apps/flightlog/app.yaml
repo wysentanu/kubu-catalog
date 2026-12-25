@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: v2.1.15
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/perdian/flightlog/
 expose:
   service: flightlog

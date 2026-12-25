@@ -4,8 +4,8 @@ category: finance
 icon: logo.jpg
 version: '28.0'
 arch:
-- amd64
-- arm64
+  - amd64
+  - arm64
 source: https://github.com/lncm/docker-bitcoind
 env:
   BITCOIND_BLOCK_FILTER:

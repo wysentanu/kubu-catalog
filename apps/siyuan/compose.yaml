@@ -3,12 +3,12 @@ services:
     image: b3log/siyuan:v3.9.0
     restart: unless-stopped
     command:
-    - serve
-    - --workspace=/siyuan/workspace/
-    - --accessAuthCode=${SIYUAN_ACCESS_AUTH_CODE}
+      - serve
+      - --workspace=/siyuan/workspace/
+      - --accessAuthCode=${SIYUAN_ACCESS_AUTH_CODE}
     environment:
       TZ: ${TZ}
       PUID: '1000'
       PGID: '1000'
     volumes:
-    - ${APP_DATA_DIR}/data/workspace:/siyuan/workspace/
+      - ${APP_DATA_DIR}/data/workspace:/siyuan/workspace/

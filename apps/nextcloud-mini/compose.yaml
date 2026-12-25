@@ -11,7 +11,7 @@ services:
       NEXTCLOUD_ADMIN_USER: ${NEXTCLOUD_MINI_ADMIN_USER}
       NEXTCLOUD_TRUSTED_DOMAINS: ${NEXTCLOUD_MINI_TRUSTED_DOMAINS}
     volumes:
-    - ${APP_DATA_DIR}/data/nextcloud:/var/www/html
+      - ${APP_DATA_DIR}/data/nextcloud:/var/www/html
   nextcloud-mini-db:
     image: postgres:16
     restart: unless-stopped
@@ -20,4 +20,4 @@ services:
       POSTGRES_USER: nextcloud
       POSTGRES_PASSWORD: ${NEXTCLOUD_MINI_DB_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data

@@ -18,9 +18,9 @@ services:
       DISPLAY_TIMEZONE: ${TZ}
       APP_KEY: ${SPEEDTEST_APP_KEY}
     volumes:
-    - ${APP_DATA_DIR}/data/speedtest-tracker/config:/config
+      - ${APP_DATA_DIR}/data/speedtest-tracker/config:/config
     depends_on:
-    - speedtest-tracker-db
+      - speedtest-tracker-db
   speedtest-tracker-db:
     image: postgres:15
     restart: unless-stopped
@@ -29,7 +29,7 @@ services:
       POSTGRES_PASSWORD: ${SPEEDTEST_TRACKER_DB_PASSWORD}
       POSTGRES_DB: speedtest-tracker
     volumes:
-    - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data
     healthcheck:
       test: pg_isready -d $$POSTGRES_DB -U $$POSTGRES_USER
       timeout: 5s

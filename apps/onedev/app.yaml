@@ -4,8 +4,8 @@ category: development
 icon: logo.jpg
 version: 17.2.13
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://code.onedev.io/onedev/server
 website: https://code.onedev.io/
 expose:

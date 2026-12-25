@@ -8,7 +8,7 @@ services:
       FRONTEND_HTTP_PORT: '8080'
       BACKEND_MAINNET_HTTP_HOST: mempool-api
     depends_on:
-    - mempool-db
+      - mempool-db
   mempool-api:
     image: mempool/backend:v3.3.3
     restart: unless-stopped
@@ -32,10 +32,10 @@ services:
       DATABASE_PASSWORD: ${MEMPOOL_DB_PASSWORD}
       STATISTICS_ENABLED: 'true'
     volumes:
-    - ${BITCOIND_DIR:-${APP_DATA_DIR}/../bitcoind/data}:/data/.bitcoin:ro
-    - ${APP_DATA_DIR}/data:/backend/cache
+      - ${BITCOIND_DIR:-${APP_DATA_DIR}/../bitcoind/data}:/data/.bitcoin:ro
+      - ${APP_DATA_DIR}/data:/backend/cache
     depends_on:
-    - mempool-db
+      - mempool-db
   mempool-db:
     image: mariadb:10.5.21
     restart: unless-stopped
@@ -46,4 +46,4 @@ services:
       MYSQL_PASSWORD: ${MEMPOOL_DB_PASSWORD}
       MYSQL_ROOT_PASSWORD: ${MEMPOOL_DB_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/data/db:/var/lib/mysql
+      - ${APP_DATA_DIR}/data/db:/var/lib/mysql

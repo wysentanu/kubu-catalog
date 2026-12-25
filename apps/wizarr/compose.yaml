@@ -3,4 +3,4 @@ services:
     image: ghcr.io/wizarrrr/wizarr:v2026.12.2
     restart: unless-stopped
     volumes:
-    - ${APP_DATA_DIR}/data/database:/data/database
+      - ${APP_DATA_DIR}/data/database:/data/database

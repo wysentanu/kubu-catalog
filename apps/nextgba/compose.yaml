@@ -5,4 +5,4 @@ services:
     environment:
       NODE_ENV: production
     volumes:
-    - ${APP_DATA_DIR}/data/games:/data/games
+      - ${APP_DATA_DIR}/data/games:/data/games

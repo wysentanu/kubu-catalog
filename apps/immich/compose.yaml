@@ -12,10 +12,10 @@ services:
       REDIS_HOSTNAME: immich-redis
       JWT_SECRET: ${JWT_SECRET}
     volumes:
-    - ${ROOT_FOLDER_HOST}/media/data/images/immich:/usr/src/app/upload
+      - ${ROOT_FOLDER_HOST}/media/data/images/immich:/usr/src/app/upload
     depends_on:
-    - immich-redis
-    - immich-db
+      - immich-redis
+      - immich-db
   immich-machine-learning:
     image: ghcr.io/immich-app/immich-machine-learning:v3.4.3
     restart: unless-stopped
@@ -27,10 +27,10 @@ services:
       DB_NAME: immich
       DB_DATABASE_NAME: immich
     volumes:
-    - ${ROOT_FOLDER_HOST}/media/data/images/immich:/usr/src/app/upload
-    - ${APP_DATA_DIR}/data/immich-ml-cache:/cache
+      - ${ROOT_FOLDER_HOST}/media/data/images/immich:/usr/src/app/upload
+      - ${APP_DATA_DIR}/data/immich-ml-cache:/cache
     depends_on:
-    - immich-db
+      - immich-db
   immich-redis:
     image: redis:6.2
     restart: unless-stopped
@@ -45,4 +45,4 @@ services:
       POSTGRES_DB: immich
       PG_DATA: /var/lib/postgresql/data
     volumes:
-    - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data

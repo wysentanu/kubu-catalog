@@ -12,16 +12,16 @@ services:
       MEILI_MASTER_KEY: ${MEILI_MASTER_KEY}
       NEXTAUTH_URL: ${APP_PROTOCOL:-http}://${APP_DOMAIN}
     volumes:
-    - ${APP_DATA_DIR}/data/app:/data
+      - ${APP_DATA_DIR}/data/app:/data
   hoarder-chrome:
     image: ghcr.io/karakeep-app/karakeep-chrome:release
     restart: unless-stopped
     command:
-    - --disable-gpu
-    - --disable-dev-shm-usage
-    - --hide-scrollbars
-    - --disable-blink-features=AutomationControlled
-    - --window-size=1440,900
+      - --disable-gpu
+      - --disable-dev-shm-usage
+      - --hide-scrollbars
+      - --disable-blink-features=AutomationControlled
+      - --window-size=1440,900
   hoarder-meilisearch:
     image: getmeili/meilisearch:v1.60
     restart: unless-stopped
@@ -30,4 +30,4 @@ services:
       MEILI_MASTER_KEY: ${MEILI_MASTER_KEY}
       MEILI_UPGRADE_DB: 'true'
     volumes:
-    - ${APP_DATA_DIR}/data/melli_data:/meili_data
+      - ${APP_DATA_DIR}/data/melli_data:/meili_data

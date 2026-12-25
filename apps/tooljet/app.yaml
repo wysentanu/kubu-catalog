@@ -4,7 +4,7 @@ category: automation
 icon: logo.jpg
 version: 2.4.2
 arch:
-- amd64
+  - amd64
 source: https://github.com/ToolJet/ToolJet
 website: https://www.tooljet.com
 expose:

@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 2026-04-17
 arch:
-- amd64
-- arm64
+  - amd64
+  - arm64
 source: https://github.com/DIYgod/RSSHub
 website: https://docs.rsshub.app/
 expose:

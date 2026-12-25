@@ -3,4 +3,4 @@ services:
     image: owncast/owncast:0.3.0
     restart: unless-stopped
     volumes:
-    - ${APP_DATA_DIR}/data:/app/data
+      - ${APP_DATA_DIR}/data:/app/data

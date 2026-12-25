@@ -16,7 +16,7 @@ services:
       PLEX_IDENTIFIER: ${MOVARY_PLEX_IDENTIFIER}
       JELLYFIN_DEVICE_ID: ${MOVARY_JELLYFIN_IDENTIFIER}
     volumes:
-    - ${APP_DATA_DIR}/data/movary:/app/storage
+      - ${APP_DATA_DIR}/data/movary:/app/storage
     depends_on:
       movary-db:
         condition: service_healthy
@@ -38,7 +38,7 @@ services:
       PLEX_IDENTIFIER: ${MOVARY_PLEX_IDENTIFIER}
       JELLYFIN_DEVICE_ID: ${MOVARY_JELLYFIN_IDENTIFIER}
     volumes:
-    - ${APP_DATA_DIR}/data/movary:/app/storage
+      - ${APP_DATA_DIR}/data/movary:/app/storage
     depends_on:
       movary-db:
         condition: service_healthy
@@ -51,7 +51,7 @@ services:
       MYSQL_PASSWORD: ${MOVARY_MYSQL_PASSWORD}
       MYSQL_ROOT_PASSWORD: ${MOVARY_MYSQL_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/data/mysql:/var/lib/mysql
+      - ${APP_DATA_DIR}/data/mysql:/var/lib/mysql
     healthcheck:
       test: mysqladmin ping -h localhost
       timeout: 20s

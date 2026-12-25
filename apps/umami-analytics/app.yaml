@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 3.5.1
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/umami-software/umami
 website: https://umami.is
 expose:

@@ -3,9 +3,9 @@ services:
     image: haugene/transmission-openvpn:5.5.2
     restart: unless-stopped
     devices:
-    - /dev/net/tun
+      - /dev/net/tun
     cap_add:
-    - NET_ADMIN
+      - NET_ADMIN
     logging:
       driver: json-file
       options:
@@ -39,6 +39,6 @@ services:
       TRANSMISSION_BLOCKLIST_ENABLED: ${TRANSMISSION_BLOCKLIST_ENABLED-true}
       TRANSMISSION_BLOCKLIST_URL: ${TRANSMISSION_BLOCKLIST_URL-http://list.iblocklist.com/?list=bt_level1&fileformat=p2p&archiveformat=gz}
     volumes:
-    - ${APP_DATA_DIR}/data/config:/config
-    - ${APP_DATA_DIR}/data/custom:/etc/openvpn/custom
-    - ${ROOT_FOLDER_HOST}/media/torrents:/media/torrents
+      - ${APP_DATA_DIR}/data/config:/config
+      - ${APP_DATA_DIR}/data/custom:/etc/openvpn/custom
+      - ${ROOT_FOLDER_HOST}/media/torrents:/media/torrents

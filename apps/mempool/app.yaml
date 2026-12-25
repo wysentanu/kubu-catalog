@@ -4,8 +4,8 @@ category: finance
 icon: logo.jpg
 version: v3.3.3
 arch:
-- amd64
-- arm64
+  - amd64
+  - arm64
 source: https://github.com/mempool/mempool
 website: https://mempool.space/
 expose:

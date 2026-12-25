@@ -3,4 +3,4 @@ services:
     image: inspircd/inspircd-docker:4.12.1
     restart: unless-stopped
     volumes:
-    - ${APP_DATA_DIR}/data:/inspircd/conf
+      - ${APP_DATA_DIR}/data:/inspircd/conf

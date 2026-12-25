@@ -5,9 +5,9 @@ services:
     command: ${NETWORK_ID}
     network_mode: host
     devices:
-    - /dev/net/tun
+      - /dev/net/tun
     cap_add:
-    - NET_ADMIN
-    - SYS_ADMIN
+      - NET_ADMIN
+      - SYS_ADMIN
     healthcheck:
       test: 'true'

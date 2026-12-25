@@ -4,8 +4,8 @@ category: security
 icon: logo.jpg
 version: 9.1.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/Bubka/2FAuth
 website: https://docs.2fauth.app/
 expose:

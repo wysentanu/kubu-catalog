@@ -3,4 +3,4 @@ services:
     image: ghcr.io/pomdtr/smallweb:0.28.4
     restart: unless-stopped
     volumes:
-    - ${APP_DATA_DIR}/data/:/smallweb
+      - ${APP_DATA_DIR}/data/:/smallweb

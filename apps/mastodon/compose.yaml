@@ -34,7 +34,7 @@ services:
       ACTIVE_RECORD_ENCRYPTION_KEY_DERIVATION_SALT: ${MASTODON_ACTIVE_RECORD_ENCRYPTION_KEY_DERIVATION_SALT}
       ACTIVE_RECORD_ENCRYPTION_PRIMARY_KEY: ${MASTODON_ACTIVE_RECORD_ENCRYPTION_PRIMARY_KEY}
     volumes:
-    - ${APP_DATA_DIR}/data/mastodon-config:/config
+      - ${APP_DATA_DIR}/data/mastodon-config:/config
     depends_on:
       mastodon-db:
         condition: service_healthy
@@ -51,7 +51,7 @@ services:
       PG_DATA: /var/lib/postgresql/data
       POSTGRES_HOST_AUTH_METHOD: trust
     volumes:
-    - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data
     healthcheck:
       test: pg_isready -U tipi -d mastodon
   mastodon-redis:
@@ -59,6 +59,6 @@ services:
     restart: unless-stopped
     command: redis-server --appendonly yes --replica-read-only no --requirepass "${MASTODON_REDIS_PASSWORD}"
     volumes:
-    - ${APP_DATA_DIR}/data/redis:/data
+      - ${APP_DATA_DIR}/data/redis:/data
     healthcheck:
       test: redis-cli ping

@@ -18,4 +18,4 @@ services:
       SECRETKEY_PATH: /root/.flowise
       LOG_PATH: /root/.flowise/logs
     volumes:
-    - ${APP_DATA_DIR}/data/flowise:/root/.flowise
+      - ${APP_DATA_DIR}/data/flowise:/root/.flowise

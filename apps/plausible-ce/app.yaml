@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: 2.1.5
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/plausible/community-edition
 website: https://plausible.io/blog/community-edition
 expose:

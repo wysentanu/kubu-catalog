@@ -13,7 +13,7 @@ services:
       POSTGRES_HOST: db-joplin
       MAX_TIME_DRIFT: '0'
     depends_on:
-    - db-joplin
+      - db-joplin
   db-joplin:
     image: postgres:14.2
     restart: unless-stopped
@@ -22,4 +22,4 @@ services:
       POSTGRES_USER: tipi
       POSTGRES_DB: joplin
     volumes:
-    - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data

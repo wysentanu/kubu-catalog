@@ -4,8 +4,8 @@ category: development
 icon: logo.jpg
 version: 1.2.1
 arch:
-- amd64
-- arm64
+  - amd64
+  - arm64
 source: https://github.com/axeleroy/self-host-planning-poker
 expose:
   service: planning-poker

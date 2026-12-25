@@ -4,7 +4,7 @@ category: social
 icon: logo.jpg
 version: 4.12.1
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/inspircd/inspircd
 website: https://www.inspircd.org

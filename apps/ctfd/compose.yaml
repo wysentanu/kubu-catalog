@@ -13,28 +13,28 @@ services:
       REVERSE_PROXY: 'true'
       SECRET_KEY: ${CTFD_SECRET_KEY}
     volumes:
-    - ${APP_DATA_DIR}/data/uploads:/var/log/CTFd
-    - ${APP_DATA_DIR}/data/uploads:/var/uploads
+      - ${APP_DATA_DIR}/data/uploads:/var/log/CTFd
+      - ${APP_DATA_DIR}/data/uploads:/var/uploads
     depends_on:
-    - ctfd-db
+      - ctfd-db
   ctfd-db:
     image: mariadb:10.4.12
     restart: unless-stopped
     command:
-    - mysqld
-    - --character-set-server=utf8mb4
-    - --collation-server=utf8mb4_unicode_ci
-    - --wait_timeout=28800
-    - --log-warnings=0
+      - mysqld
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+      - --wait_timeout=28800
+      - --log-warnings=0
     environment:
       MYSQL_ROOT_PASSWORD: ${CTFD_MYSQL_ROOT_PASSWORD}
       MYSQL_USER: tipi
       MYSQL_PASSWORD: ${CTFD_MYSQL_DB_PASSWORD}
       MYSQL_DATABASE: ctfd
     volumes:
-    - ${APP_DATA_DIR}/data/db:/var/lib/mysql
+      - ${APP_DATA_DIR}/data/db:/var/lib/mysql
   ctfd-redis:
     image: redis:4
     restart: unless-stopped
     volumes:
-    - ${APP_DATA_DIR}/data/redis:/data
+      - ${APP_DATA_DIR}/data/redis:/data

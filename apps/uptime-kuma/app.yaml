@@ -4,8 +4,8 @@ category: utilities
 icon: logo.jpg
 version: '2'
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/louislam/uptime-kuma
 website: https://uptime.kuma.pet/
 expose:

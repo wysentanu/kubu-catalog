@@ -9,4 +9,4 @@ services:
       MINIO_BROWSER_REDIRECT_URL: ${APP_PROTOCOL:-http}://${APP_DOMAIN}
       MINIO_DOMAIN: ${APP_DOMAIN}
     volumes:
-    - ${APP_DATA_DIR}/data/minio/data:/data
+      - ${APP_DATA_DIR}/data/minio/data:/data

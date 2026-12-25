@@ -4,8 +4,8 @@ category: social
 icon: logo.jpg
 version: latest
 arch:
-- amd64
-- arm64
+  - amd64
+  - arm64
 source: https://github.com/havenweb/haven
 website: https://havenweb.org
 expose:

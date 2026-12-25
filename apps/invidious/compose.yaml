@@ -31,7 +31,7 @@ services:
     image: quay.io/invidious/invidious-companion:latest
     restart: unless-stopped
     security_opt:
-    - no-new-privileges:true
+      - no-new-privileges:true
     environment:
       SERVER_SECRET_KEY: ${INVIDIOUS_COMPANION_KEY}
   invidious-db:
@@ -42,8 +42,8 @@ services:
       POSTGRES_USER: tipi
       POSTGRES_PASSWORD: tipi
     volumes:
-    - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data
-    - ${APP_DATA_DIR}/data/init/sql:/config/sql
-    - ${APP_DATA_DIR}/data/init/init-invidious-db.sh:/docker-entrypoint-initdb.d/init-invidious-db.sh
+      - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/init/sql:/config/sql
+      - ${APP_DATA_DIR}/data/init/init-invidious-db.sh:/docker-entrypoint-initdb.d/init-invidious-db.sh
     healthcheck:
       test: pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB

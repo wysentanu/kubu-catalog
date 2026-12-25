@@ -9,4 +9,4 @@ services:
       LOGOUT_AFTER_DAYS: '60'
       ADMIN_PASSWORD: ${DAILYTXT_ADMIN_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/data/dailytxt:/data/
+      - ${APP_DATA_DIR}/data/dailytxt:/data/

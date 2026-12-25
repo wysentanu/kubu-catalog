@@ -8,7 +8,7 @@ services:
       POSTGRES_PASSWORD: ${ODOO_POSTGRES_PASSWORD}
       POSTGRES_DB: postgres
     volumes:
-    - ${APP_DATA_DIR}/data/postgresql:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/postgresql:/var/lib/postgresql/data
   odoo:
     image: odoo:20
     restart: unless-stopped
@@ -19,9 +19,9 @@ services:
       USER: odoo
       PASSWORD: ${ODOO_POSTGRES_PASSWORD}
     volumes:
-    - ${APP_DATA_DIR}/data/addons:/mnt/extra-addons
-    - ${APP_DATA_DIR}/data/etc:/etc/odoo
-    - ${APP_DATA_DIR}/data/odoo-web-data:/var/lib/odoo
-    - ${APP_DATA_DIR}/data/filestore:/root/.local/share
+      - ${APP_DATA_DIR}/data/addons:/mnt/extra-addons
+      - ${APP_DATA_DIR}/data/etc:/etc/odoo
+      - ${APP_DATA_DIR}/data/odoo-web-data:/var/lib/odoo
+      - ${APP_DATA_DIR}/data/filestore:/root/.local/share
     depends_on:
-    - odoodb
+      - odoodb

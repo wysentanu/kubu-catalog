@@ -4,6 +4,6 @@ category: utilities
 icon: logo.jpg
 version: 8.1.0
 arch:
-- arm64
-- amd64
+  - arm64
+  - amd64
 source: https://github.com/home-assistant-libs/python-matter-server

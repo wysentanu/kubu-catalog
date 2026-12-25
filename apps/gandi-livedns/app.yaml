@@ -4,7 +4,7 @@ category: network
 icon: logo.jpg
 version: latest
 arch:
-- amd64
+  - amd64
 source: https://github.com/jbbodart/gandi-livedns
 website: http://doc.livedns.gandi.net/
 env:

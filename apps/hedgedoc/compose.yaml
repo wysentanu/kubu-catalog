@@ -7,9 +7,9 @@ services:
       CMD_DOMAIN: ${APP_DOMAIN}
       CMD_URL_ADDPORT: ${HEDGEDOC_ADDPORT}
     volumes:
-    - ${APP_DATA_DIR}/data/hedgedoc-uploads:/hedgedoc/public/uploads
+      - ${APP_DATA_DIR}/data/hedgedoc-uploads:/hedgedoc/public/uploads
     depends_on:
-    - hedgedoc-db
+      - hedgedoc-db
   hedgedoc-db:
     image: postgres:13.4-alpine
     restart: unless-stopped
@@ -18,4 +18,4 @@ services:
       POSTGRES_PASSWORD: ${HEDGEDOC_DB_PASSWORD}
       POSTGRES_DB: hedgedoc
     volumes:
-    - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data

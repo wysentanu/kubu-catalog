@@ -5,5 +5,5 @@ services:
     environment:
       SB_USER: ${SB_USER}:${SB_PASSWORD}
     volumes:
-    - /etc/localtime:/etc/localtime:ro
-    - ${APP_DATA_DIR}/space:/space
+      - /etc/localtime:/etc/localtime:ro
+      - ${APP_DATA_DIR}/space:/space

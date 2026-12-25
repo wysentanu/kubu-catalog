@@ -18,7 +18,7 @@ services:
       SEMAPHORE_LDAP_ACTIVATED: no
       TZ: ${TZ}
     volumes:
-    - ${APP_DATA_DIR}/data/repositories:/repositories
+      - ${APP_DATA_DIR}/data/repositories:/repositories
   semaphore-db:
     image: postgres:14
     restart: unless-stopped
@@ -27,4 +27,4 @@ services:
       POSTGRES_PASSWORD: ${SEMAPHORE_DB_PASSWORD}
       POSTGRES_DB: semaphore
     volumes:
-    - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
